@@ -1,0 +1,4950 @@
+This is XeTeX, Version 3.141592653-2.6-0.999995 (MiKTeX 24.1) (preloaded format=xelatex 2025.5.20)  18 APR 2026 07:31
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**d:/phiphat/my_workbook.tex
+(d:/phiphat/my_workbook.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/base\report.cls
+Document Class: report 2024/06/29 v1.4n Standard LaTeX document class
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/base\size10.clo
+File: size10.clo 2024/06/29 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count192
+\c@chapter=\count193
+\c@section=\count194
+\c@subsection=\count195
+\c@subsubsection=\count196
+\c@paragraph=\count197
+\c@subparagraph=\count198
+\c@figure=\count199
+\c@table=\count266
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen141
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: xetex.def on input line 274.
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/graphics-def\xetex.def
+File: xetex.def 2022/09/22 v5.0n Graphics/color driver for xetex
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/graphics\mathcolor.ltx
+)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/geometry\geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/generic/iftex\iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count267
+\Gm@cntv=\count268
+\c@Gm@tempcnt=\count269
+\Gm@bindingoffset=\dimen142
+\Gm@wd@mp=\dimen143
+\Gm@odd@mp=\dimen144
+\Gm@even@mp=\dimen145
+\Gm@layoutwidth=\dimen146
+\Gm@layoutheight=\dimen147
+\Gm@layouthoffset=\dimen148
+\Gm@layoutvoffset=\dimen149
+\Gm@dimlist=\toks18
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/geometry\geometry.cfg)
+) (C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2024/11/05 v2.17t AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/amsmath\amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks19
+\ex@=\dimen150
+))
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen151
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count270
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count271
+\leftroot@=\count272
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count273
+\DOTSCASE@=\count274
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box52
+\strutbox@=\box53
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen152
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count275
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count276
+\dotsspace@=\muskip17
+\c@parentequation=\count277
+\dspbrk@lvl=\count278
+\tag@help=\toks20
+\row@=\count279
+\column@=\count280
+\maxfields@=\count281
+\andhelp@=\toks21
+\eqnshift@=\dimen153
+\alignsep@=\dimen154
+\tagshift@=\dimen155
+\tagwidth@=\dimen156
+\totwidth@=\dimen157
+\lineht@=\dimen158
+\@envbody=\toks22
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks23
+LaTeX Info: Redefining \[ on input line 2953.
+LaTeX Info: Redefining \] on input line 2954.
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/unicode-math\unicode-m
+ath.sty
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/l3kernel\expl3.sty
+Package: expl3 2025-01-18 L3 programming layer (loader) 
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/l3backend\l3backend-xe
+tex.def
+File: l3backend-xetex.def 2024-05-08 L3 backend support: XeTeX
+\g__graphics_track_int=\count282
+\l__pdf_internal_box=\box54
+\g__pdf_backend_annotation_int=\count283
+\g__pdf_backend_link_int=\count284
+))
+Package: unicode-math 2023/08/13 v0.8r Unicode maths in XeLaTeX and LuaLaTeX
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/unicode-math\unicode-m
+ath-xetex.sty
+Package: unicode-math-xetex 2023/08/13 v0.8r Unicode maths in XeLaTeX and LuaLa
+TeX
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/l3packages/xparse\xpar
+se.sty
+Package: xparse 2024-08-16 L3 Experimental document command parser
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/l3packages/l3keys2e\l3
+keys2e.sty
+Package: l3keys2e 2024-08-16 LaTeX2e option processing using LaTeX3 keys
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/fontspec\fontspec.sty
+Package: fontspec 2024/05/11 v2.9e Font selection for XeLaTeX and LuaLaTeX
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/fontspec\fontspec-xete
+x.sty
+Package: fontspec-xetex 2024/05/11 v2.9e Font selection for XeLaTeX and LuaLaTe
+X
+\l__fontspec_script_int=\count285
+\l__fontspec_language_int=\count286
+\l__fontspec_strnum_int=\count287
+\l__fontspec_tmp_int=\count288
+\l__fontspec_tmpa_int=\count289
+\l__fontspec_tmpb_int=\count290
+\l__fontspec_tmpc_int=\count291
+\l__fontspec_em_int=\count292
+\l__fontspec_emdef_int=\count293
+\l__fontspec_strong_int=\count294
+\l__fontspec_strongdef_int=\count295
+\l__fontspec_tmpa_dim=\dimen159
+\l__fontspec_tmpb_dim=\dimen160
+\l__fontspec_tmpc_dim=\dimen161
+ (C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/base\fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/fontspec\fontspec.cfg)
+)) (C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/base\fix-cm.sty
+Package: fix-cm 2020/11/24 v1.1t fixes to LaTeX
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/base\ts1enc.def
+File: ts1enc.def 2001/06/05 v3.0e (jk/car/fm) Standard LaTeX file
+LaTeX Font Info:    Redeclaring font encoding TS1 on input line 47.
+))
+\g__um_fam_int=\count296
+\g__um_fonts_used_int=\count297
+\l__um_primecount_int=\count298
+\g__um_primekern_muskip=\muskip18
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/unicode-math\unicode-m
+ath-table.tex)))
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/lm\lmodern.sty
+Package: lmodern 2015/05/01 v1.6.1 Latin Modern Fonts
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> OT1/lmr/m/n on input line 22.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `normal'
+(Font)                  OML/cmm/m/it --> OML/lmm/m/it on input line 23.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
+(Font)                  OMS/cmsy/m/n --> OMS/lmsy/m/n on input line 24.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
+(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 25.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 26.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `bold'
+(Font)                  OML/cmm/b/it --> OML/lmm/b/it on input line 27.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
+(Font)                  OMS/cmsy/b/n --> OMS/lmsy/b/n on input line 28.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
+(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 29.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 31.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> OT1/lmss/m/n on input line 32.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> OT1/lmr/m/it on input line 33.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 34.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 35.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> OT1/lmss/bx/n on input line 36.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> OT1/lmr/bx/it on input line 37.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 38.
+)
+
+Package fontspec Info: 
+(fontspec)             Tahoma scale = 0.790228317400634.
+
+
+Package fontspec Info: 
+(fontspec)             Tahoma scale = 1.
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Tahoma/I" (it probably doesn't
+(fontspec)             exist).
+
+
+Package fontspec Info: 
+(fontspec)             Tahoma scale = 0.790228317400634.
+
+
+Package fontspec Info: 
+(fontspec)             Tahoma scale = 1.
+
+
+Package fontspec Info: 
+(fontspec)             Tahoma/B scale = 0.7860062722443449.
+
+
+Package fontspec Info: 
+(fontspec)             Tahoma/B scale = 1.
+
+
+Package fontspec Info: 
+(fontspec)             Tahoma/BI scale = 0.7860062722443449.
+
+
+Package fontspec Info: 
+(fontspec)             Tahoma/BI scale = 1.
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'Tahoma(0)' created for font 'Tahoma' with
+(fontspec)             options [Scale=MatchLowercase,Ligatures=TeX,Scale=1].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->s*[1]"Tahoma/OT:script=latn;language=dflt;mapping=tex
+-text;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[1]"Tahoma/B/OT:script=latn;language=dflt;mapping=t
+ex-text;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->s*[1]"Tahoma/BI/OT:script=latn;language=dflt;mapping=
+tex-text;"
+
+LaTeX Font Info:    Font shape `TU/Tahoma(0)/m/n' will be
+(Font)              scaled to size 10.0pt on input line 25.
+
+Package fontspec Info: 
+(fontspec)             Tahoma scale = 0.9999972023354904.
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Tahoma/I" (it probably doesn't
+(fontspec)             exist).
+
+
+Package fontspec Info: 
+(fontspec)             Tahoma scale = 0.9999972023354904.
+
+
+Package fontspec Info: 
+(fontspec)             Tahoma/B scale = 0.9946544004496872.
+
+
+Package fontspec Info: 
+(fontspec)             Tahoma/BI scale = 0.9946544004496872.
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'Tahoma(1)' created for font 'Tahoma' with
+(fontspec)             options [Scale=MatchLowercase].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->s*[0.9999972023354904]"Tahoma/OT:script=latn;language
+=dflt;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[0.9946544004496872]"Tahoma/B/OT:script=latn;langua
+ge=dflt;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->s*[0.9946544004496872]"Tahoma/BI/OT:script=latn;langu
+age=dflt;"
+
+LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `normal'
+(Font)                  OT1/lmr/m/n --> TU/Tahoma(1)/m/n on input line 25.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/lmr/m/it --> TU/Tahoma(1)/m/it on input line 25.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/lmr/bx/n --> TU/Tahoma(1)/b/n on input line 25.
+
+Package fontspec Info: 
+(fontspec)             Consolas scale = 1.11254633794093.
+
+
+Package fontspec Info: 
+(fontspec)             Consolas scale = 1.11254633794093.
+
+
+Package fontspec Info: 
+(fontspec)             Consolas/B scale = 1.099406067279567.
+
+
+Package fontspec Info: 
+(fontspec)             Consolas/I scale = 1.11254633794093.
+
+
+Package fontspec Info: 
+(fontspec)             Consolas/BI scale = 1.099406067279567.
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'Consolas(0)' created for font 'Consolas'
+(fontspec)             with options
+(fontspec)             [Scale=MatchLowercase,WordSpace={1,0,0},HyphenChar=None,
+PunctuationSpace=WordSpace].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->s*[1.11254633794093]"Consolas/OT:script=latn;language
+=dflt;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[1.099406067279567]"Consolas/B/OT:script=latn;langu
+age=dflt;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->s*[1.11254633794093]"Consolas/I/OT:script=latn;langua
+ge=dflt;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->s*[1.099406067279567]"Consolas/BI/OT:script=latn;lang
+uage=dflt;"
+
+
+Package fontspec Info: 
+(fontspec)             Consolas scale = 1.11254633794093.
+
+
+Package fontspec Info: 
+(fontspec)             Consolas scale = 1.11254633794093.
+
+
+Package fontspec Info: 
+(fontspec)             Consolas/B scale = 1.099406067279567.
+
+
+Package fontspec Info: 
+(fontspec)             Consolas/I scale = 1.11254633794093.
+
+
+Package fontspec Info: 
+(fontspec)             Consolas/BI scale = 1.099406067279567.
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'Consolas(1)' created for font 'Consolas'
+(fontspec)             with options [Scale=MatchLowercase].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->s*[1.11254633794093]"Consolas/OT:script=latn;language
+=dflt;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[1.099406067279567]"Consolas/B/OT:script=latn;langu
+age=dflt;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->s*[1.11254633794093]"Consolas/I/OT:script=latn;langua
+ge=dflt;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->s*[1.099406067279567]"Consolas/BI/OT:script=latn;lang
+uage=dflt;"
+
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/lmtt/m/n --> TU/Consolas(1)/m/n on input line 26.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/lmtt/m/n --> TU/Consolas(1)/b/n on input line 26.
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/upquote\upquote.sty
+Package: upquote 2012/04/19 v1.3 upright-quote and grave-accent glyphs in verba
+tim
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/base\textcomp.sty
+Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
+))
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/microtype\microtype.st
+y
+Package: microtype 2025/07/09 v3.2b Micro-typographical refinements (RS)
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2025/02/11 v2.5l e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count299
+)
+\MT@toks=\toks24
+\MT@tempbox=\box55
+\MT@count=\count300
+LaTeX Info: Redefining \noprotrusionifhmode on input line 1087.
+LaTeX Info: Redefining \leftprotrusion on input line 1088.
+\MT@prot@toks=\toks25
+LaTeX Info: Redefining \rightprotrusion on input line 1107.
+LaTeX Info: Redefining \textls on input line 1449.
+\MT@outer@kern=\dimen162
+LaTeX Info: Redefining \microtypecontext on input line 2053.
+LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
+\MT@listname@count=\count301
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/microtype\microtype-xe
+tex.def
+File: microtype-xetex.def 2025/07/09 v3.2b Definitions specific to xetex (RS)
+LaTeX Info: Redefining \lsstyle on input line 443.
+LaTeX Info: Redefining \lslig on input line 451.
+\MT@outer@space=\skip54
+)
+Package microtype Info: Loading configuration file microtype.cfg.
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/microtype\microtype.cf
+g
+File: microtype.cfg 2025/07/09 v3.2b microtype main configuration file (RS)
+)
+LaTeX Info: Redefining \microtypesetup on input line 3065.
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/parskip\parskip.sty
+Package: parskip 2021-03-14 v2.0h non-zero parskip adjustments
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/kvoptions\kvoptions.st
+y
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/kvsetkeys\kvsetkeys.st
+y
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)))
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/tools\longtable.sty
+Package: longtable 2024-10-27 v4.22 Multi-page Table package (DPC)
+\LTleft=\skip55
+\LTright=\skip56
+\LTpre=\skip57
+\LTpost=\skip58
+\LTchunksize=\count302
+\LTcapwidth=\dimen163
+\LT@head=\box56
+\LT@firsthead=\box57
+\LT@foot=\box58
+\LT@lastfoot=\box59
+\LT@gbox=\box60
+\LT@cols=\count303
+\LT@rows=\count304
+\c@LT@tables=\count305
+\c@LT@chunks=\count306
+\LT@p@ftn=\toks26
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen164
+\lightrulewidth=\dimen165
+\cmidrulewidth=\dimen166
+\belowrulesep=\dimen167
+\belowbottomsep=\dimen168
+\aboverulesep=\dimen169
+\abovetopsep=\dimen170
+\cmidrulesep=\dimen171
+\cmidrulekern=\dimen172
+\defaultaddspace=\dimen173
+\@cmidla=\count307
+\@cmidlb=\count308
+\@aboverulesep=\dimen174
+\@belowrulesep=\dimen175
+\@thisruleclass=\count309
+\@lastruleclass=\count310
+\@thisrulewidth=\dimen176
+) (C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/tools\array.sty
+Package: array 2024/10/17 v2.6g Tabular extension package (FMi)
+\col@sep=\dimen177
+\ar@mcellbox=\box61
+\extrarowheight=\dimen178
+\NC@list=\toks27
+\extratabsurround=\skip59
+\backup@length=\skip60
+\ar@cellbox=\box62
+)
+\c@none=\count311
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/tools\calc.sty
+Package: calc 2023/07/08 v4.3 Infix arithmetic (KKT,FJ)
+\calc@Acount=\count312
+\calc@Bcount=\count313
+\calc@Adimen=\dimen179
+\calc@Bdimen=\dimen180
+\calc@Askip=\skip61
+\calc@Bskip=\skip62
+LaTeX Info: Redefining \setlength on input line 80.
+LaTeX Info: Redefining \addtolength on input line 81.
+\calc@Ccount=\count314
+\calc@Cskip=\skip63
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/footnotehyper\footnote
+hyper.sty
+Package: footnotehyper 2025/11/15 v1.1f hyperref aware footnote.sty (JFB)
+\FNH@notes=\box63
+\FNH@width=\dimen181
+\FNH@toks=\toks28
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/graphics\graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/graphics\graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/graphics-cfg\graphics.
+cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: xetex.def on input line 106.
+)
+\Gin@req@height=\dimen182
+\Gin@req@width=\dimen183
+)
+\pandoc@box=\box64
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/bookmark\bookmark.sty
+Package: bookmark 2023-12-10 v1.31 PDF bookmarks (HO)
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2024-11-05 v7.01l Hypertext links for LaTeX
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/generic/kvdefinekeys\kvdefin
+ekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/generic/pdfescape\pdfescape.
+sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/generic/pdftexcmds\pdftexcmd
+s.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/generic/infwarerr\infwarerr.
+sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode not found.
+))
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/hyperref\nameref.sty
+Package: nameref 2023-11-26 v2.56 Cross-referencing by name of section
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/generic/gettitlestring\getti
+tlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+)
+\c@section@level=\count315
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/generic/stringenc\stringenc.
+sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen184
+\Hy@linkcounter=\count316
+\Hy@pagecounter=\count317
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2024-11-05 v7.01l Hyperref: PDFDocEncoding definition (HO)
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count318
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/hyperref\puenc.def
+File: puenc.def 2024-11-05 v7.01l Hyperref: PDF Unicode definition (HO)
+)
+Package hyperref Info: Option `unicode' set `true' on input line 4040.
+Package hyperref Info: Hyper figures OFF on input line 4157.
+Package hyperref Info: Link nesting OFF on input line 4162.
+Package hyperref Info: Hyper index ON on input line 4165.
+Package hyperref Info: Plain pages OFF on input line 4172.
+Package hyperref Info: Backreferencing OFF on input line 4177.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4424.
+\c@Hy@tempcnt=\count319
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/url\url.sty
+\Urlmuskip=\muskip19
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4763.
+\XeTeXLinkMargin=\dimen185
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/generic/bigintcalc\bigintcal
+c.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count320
+\Field@Width=\dimen186
+\Fld@charsize=\dimen187
+Package hyperref Info: Hyper figures OFF on input line 6042.
+Package hyperref Info: Link nesting OFF on input line 6047.
+Package hyperref Info: Hyper index ON on input line 6050.
+Package hyperref Info: backreferencing OFF on input line 6057.
+Package hyperref Info: Link coloring OFF on input line 6062.
+Package hyperref Info: Link coloring with OCG OFF on input line 6067.
+Package hyperref Info: PDF/A mode OFF on input line 6072.
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/base\atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+\Hy@abspage=\count321
+\c@Item=\count322
+\c@Hfootnote=\count323
+)
+Package hyperref Info: Driver (autodetected): hxetex.
+ (C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/hyperref\hxetex.def
+File: hxetex.def 2024-11-05 v7.01l Hyperref driver for XeTeX
+\pdfm@box=\box65
+\c@Hy@AnnotLevel=\count324
+\HyField@AnnotCount=\count325
+\Fld@listcount=\count326
+\c@bookmark@seq@number=\count327
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/rerunfilecheck\rerunfi
+lecheck.sty
+Package: rerunfilecheck 2022-07-10 v1.10 Rerun checks for auxiliary files (HO)
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/base\atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
+kage
+with kernel methods
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/generic/uniquecounter\unique
+counter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+85.
+)
+\Hy@SectionHShift=\skip64
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/bookmark\bkm-dvipdfm.d
+ef
+File: bkm-dvipdfm.def 2023-12-10 v1.31 bookmark driver for dvipdfm (HO)
+\BKM@id=\count328
+)) (C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/xurl\xurl.sty
+Package: xurl 2022/01/09 v 0.10 modify URL breaks
+)
+(my_workbook.aux)
+\openout1 = `my_workbook.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+*geometry* verbose mode - [ preamble ] result:
+* driver: xetex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(72.26999pt, 452.9679pt, 72.26999pt)
+* v-part:(T,H,B)=(72.26999pt, 700.50687pt, 72.26999pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=452.9679pt
+* \textheight=700.50687pt
+* \oddsidemargin=0.0pt
+* \evensidemargin=0.0pt
+* \topmargin=-37.0pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=57.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/lmss/m/n --> TU/lmss/m/n on input line 82.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/lmss/bx/n --> TU/lmss/b/n on input line 82.
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265449035442061.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265449035442061.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265449035442061.
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'latinmodern-math.otf(0)' created for font
+(fontspec)             'latinmodern-math.otf' with options
+(fontspec)             [Scale=MatchLowercase,BoldItalicFont={},ItalicFont={},Sm
+allCapsFont={},Script=Math,BoldFont={latinmodern-math.otf}].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->s*[1.265449035442061]"[latinmodern-math.otf]/OT:scrip
+t=math;language=dflt;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[1.265449035442061]"[latinmodern-math.otf]/OT:scrip
+t=math;language=dflt;"
+
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(0)/m/n' will be
+(Font)              scaled to size 12.65442pt on input line 82.
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265449035442061.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265449035442061.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265449035442061.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265449035442061.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265449035442061.
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'latinmodern-math.otf(1)' created for font
+(fontspec)             'latinmodern-math.otf' with options
+(fontspec)             [Scale=MatchLowercase,BoldItalicFont={},ItalicFont={},Sm
+allCapsFont={},Script=Math,SizeFeatures={{Size=8.5-},{Size=6-8.5,Font=latinmode
+rn-math.otf,Style=MathScript},{Size=-6,Font=latinmodern-math.otf,Style=MathScri
+ptScript}},BoldFont={latinmodern-math.otf}].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <8.5->s*[1.265449035442061]"[latinmodern-math.otf]/OT:sc
+ript=math;language=dflt;"<6-8.5>s*[1.265449035442061]"[latinmodern-math.otf]/OT
+:script=math;language=dflt;+ssty=0;"<-6>s*[1.265449035442061]"[latinmodern-math
+.otf]/OT:script=math;language=dflt;+ssty=1;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[1.265449035442061]"[latinmodern-math.otf]/OT:scrip
+t=math;language=dflt;"
+
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
+(Font)              scaled to size 12.65442pt on input line 82.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 82.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/lmr/m/n --> TU/latinmodern-math.otf(1)/m/n on input
+ line 82.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 82.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/lmr/bx/n --> TU/latinmodern-math.otf(1)/b/n on inpu
+t line 82.
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265449035442061.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265575580345605.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265449035442061.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265575580345605.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265449035442061.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265575580345605.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265449035442061.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265575580345605.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265449035442061.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265575580345605.
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'latinmodern-math.otf(2)' created for font
+(fontspec)             'latinmodern-math.otf' with options
+(fontspec)             [Scale=MatchLowercase,BoldItalicFont={},ItalicFont={},Sm
+allCapsFont={},Script=Math,SizeFeatures={{Size=8.5-},{Size=6-8.5,Font=latinmode
+rn-math.otf,Style=MathScript},{Size=-6,Font=latinmodern-math.otf,Style=MathScri
+ptScript}},BoldFont={latinmodern-math.otf},ScaleAgain=1.0001,FontAdjustment={\f
+ontdimen
+(fontspec)             8\font =8.56705pt\relax \fontdimen 9\font
+(fontspec)             =4.98584pt\relax \fontdimen 10\font =5.61856pt\relax
+(fontspec)             \fontdimen 11\font =8.68094pt\relax \fontdimen 12\font
+(fontspec)             =4.36577pt\relax \fontdimen 13\font =4.59355pt\relax
+(fontspec)             \fontdimen 14\font =4.59355pt\relax \fontdimen 15\font
+(fontspec)             =3.65712pt\relax \fontdimen 16\font =3.12564pt\relax
+(fontspec)             \fontdimen 17\font =3.12564pt\relax \fontdimen 18\font
+(fontspec)             =3.1636pt\relax \fontdimen 19\font =2.53088pt\relax
+(fontspec)             \fontdimen 22\font =3.1636pt\relax \fontdimen 20\font
+(fontspec)             =0pt\relax \fontdimen 21\font =0pt\relax }].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <8.5->s*[1.265575580345605]"[latinmodern-math.otf]/OT:sc
+ript=math;language=dflt;"<6-8.5>s*[1.265575580345605]"[latinmodern-math.otf]/OT
+:script=math;language=dflt;+ssty=0;"<-6>s*[1.265575580345605]"[latinmodern-math
+.otf]/OT:script=math;language=dflt;+ssty=1;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[1.265575580345605]"[latinmodern-math.otf]/OT:scrip
+t=math;language=dflt;"
+
+LaTeX Font Info:    Encoding `OMS' has changed to `TU' for symbol font
+(Font)              `symbols' in the math version `normal' on input line 82.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
+(Font)                  OMS/lmsy/m/n --> TU/latinmodern-math.otf(2)/m/n on inpu
+t line 82.
+LaTeX Font Info:    Encoding `OMS' has changed to `TU' for symbol font
+(Font)              `symbols' in the math version `bold' on input line 82.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
+(Font)                  OMS/lmsy/b/n --> TU/latinmodern-math.otf(2)/b/n on inpu
+t line 82.
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265449035442061.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265322490538517.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265449035442061.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265322490538517.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265449035442061.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265322490538517.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265449035442061.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265322490538517.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265449035442061.
+
+
+Package fontspec Info: 
+(fontspec)             latinmodern-math scale = 1.265322490538517.
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'latinmodern-math.otf(3)' created for font
+(fontspec)             'latinmodern-math.otf' with options
+(fontspec)             [Scale=MatchLowercase,BoldItalicFont={},ItalicFont={},Sm
+allCapsFont={},Script=Math,SizeFeatures={{Size=8.5-},{Size=6-8.5,Font=latinmode
+rn-math.otf,Style=MathScript},{Size=-6,Font=latinmodern-math.otf,Style=MathScri
+ptScript}},BoldFont={latinmodern-math.otf},ScaleAgain=0.9999,FontAdjustment={\f
+ontdimen
+(fontspec)             8\font =0.50618pt\relax \fontdimen 9\font
+(fontspec)             =2.53088pt\relax \fontdimen 10\font =2.11328pt\relax
+(fontspec)             \fontdimen 11\font =1.40465pt\relax \fontdimen 12\font
+(fontspec)             =7.59265pt\relax \fontdimen 13\font =0pt\relax }].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <8.5->s*[1.265322490538517]"[latinmodern-math.otf]/OT:sc
+ript=math;language=dflt;"<6-8.5>s*[1.265322490538517]"[latinmodern-math.otf]/OT
+:script=math;language=dflt;+ssty=0;"<-6>s*[1.265322490538517]"[latinmodern-math
+.otf]/OT:script=math;language=dflt;+ssty=1;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[1.265322490538517]"[latinmodern-math.otf]/OT:scrip
+t=math;language=dflt;"
+
+LaTeX Font Info:    Encoding `OMX' has changed to `TU' for symbol font
+(Font)              `largesymbols' in the math version `normal' on input line 8
+2.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
+(Font)                  OMX/lmex/m/n --> TU/latinmodern-math.otf(3)/m/n on inpu
+t line 82.
+LaTeX Font Info:    Encoding `OMX' has changed to `TU' for symbol font
+(Font)              `largesymbols' in the math version `bold' on input line 82.
+
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
+(Font)                  OMX/lmex/m/n --> TU/latinmodern-math.otf(3)/b/n on inpu
+t line 82.
+LaTeX Info: Redefining \microtypecontext on input line 82.
+Package microtype Info: Applying patch `item' on input line 82.
+Package microtype Info: Applying patch `toc' on input line 82.
+Package microtype Info: Applying patch `eqnum' on input line 82.
+Package microtype Info: Applying patch `footnote' on input line 82.
+Package microtype Info: Applying patch `verbatim' on input line 82.
+LaTeX Info: Redefining \microtypesetup on input line 82.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using protrusion set `basicmath'.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of spacing.
+Package microtype Info: No adjustment of kerning.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `Tahoma' (encoding: TU).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+Package hyperref Info: Link coloring OFF on input line 82.
+LaTeX Font Info:    Font shape `TU/Tahoma(0)/b/n' will be
+(Font)              scaled to size 10.0pt on input line 86.
+
+Overfull \hbox (186.4234pt too wide) in paragraph at lines 106--113
+[]\TU/Tahoma(0)/m/n/10 มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี ได้ดำเนินการผลิ
+ตน้ำประปาจากน้ำบาดาลเพื่อใช้สำหรับการอุปโภคและบริโภคภายในมหาวิทยาลัยมาอย่างต่อเ
+นื่อง
+ []
+
+
+Overfull \hbox (27.65334pt too wide) in paragraph at lines 106--113
+\TU/Tahoma(0)/m/n/10 นับตั้งแต่เริ่มก่อตั้งมหาวิทยาลัยในปี พ.ศ. 2509 จนถึงปัจจุ
+บัน โดยภารกิจสำคัญนี้อยู่ภายใต้การดูแลของงานสาธารณูปการ
+ []
+
+
+Overfull \hbox (256.23135pt too wide) in paragraph at lines 106--113
+\TU/Tahoma(0)/m/n/10 หน่วยประปา สังกัดกองกายภาพและสิ่งแวดล้อม วิทยาเขตปัตตานี ซ
+ึ่งมีหน้าที่หลักในการผลิตน้ำประปาให้ได้คุณภาพตามมาตรฐานและมีความเพียงพอต่อความต
+้องการของบุคลากร
+ []
+
+
+Overfull \hbox (29.10568pt too wide) in paragraph at lines 114--122
+[]\TU/Tahoma(0)/m/n/10 เนื่องจากการผลิตน้ำประปามีกระบวนการที่ซับซ้อนและประกอบด้
+วยหลายขั้นตอนที่สำคัญ ตั้งแต่การปรับปรุงคุณภาพน้ำดิบ
+ []
+
+
+Overfull \hbox (111.9361pt too wide) in paragraph at lines 114--122
+\TU/Tahoma(0)/m/n/10 และไร้สารพิษเจือปน ผู้จัดทำในฐานะผู้ปฏิบัติงานตำแหน่งวิศวก
+รและหัวหน้าหน่วยประปา จึงได้ตระหนักถึงความสำคัญในการรวบรวมองค์ความรู้
+ []
+
+
+Overfull \hbox (1.70172pt too wide) in paragraph at lines 123--130
+[]\TU/Tahoma(0)/m/n/10 วัตถุประสงค์หลัก ของคู่มือฉบับนี้คือ เพื่อให้บุคลากรที่เ
+กี่ยวข้องได้ใช้เป็นแนวทางปฏิบัติงานที่เป็นมาตรฐานเดียวกัน
+ []
+
+
+Underfull \hbox (badness 6412) in paragraph at lines 123--130
+\TU/Tahoma(0)/m/n/10 สามารถปฏิบัติงานแทนกันได้อย่างมีประสิทธิภาพ และมีความรู้คว
+ามเข้าใจในกฎ ระเบียบ และหลักเกณฑ์ต่างๆ
+ []
+
+
+Overfull \hbox (149.85114pt too wide) in paragraph at lines 123--130
+\TU/Tahoma(0)/m/n/10 อย่างถูกต้อง โดยเนื้อหาภายในคู่มือครอบคลุมตั้งแต่บทบาทหน้า
+ที่ความรับผิดชอบ ขั้นตอนการปฏิบัติงานทั้งในด้านการผลิตและการบำรุงรักษาเครื่องจั
+กร
+ []
+
+
+Overfull \hbox (135.13922pt too wide) in paragraph at lines 123--130
+\TU/Tahoma(0)/m/n/10 เทคนิคการแก้ปัญหาจากประสบการณ์จริง ตลอดจนจรรยาบรรณในการปฏิ
+บัติงาน เพื่อมุ่งเน้นให้การบริการน้ำประปามีคุณภาพและความปลอดภัยสูงสุด 
+ []
+
+
+Overfull \hbox (98.01096pt too wide) in paragraph at lines 131--138
+[]\TU/Tahoma(0)/m/n/10 ในโอกาสนี้ ข้าพเจ้าขอขอบพระคุณโครงการ PAYANA for Staff ป
+ีที่ 6 การพัฒนาคุณภาพงานและสมรรถนะสากลของบุคลากรสายอำนวยการ
+ []
+
+
+Overfull \hbox (111.81076pt too wide) in paragraph at lines 131--138
+\TU/Tahoma(0)/m/n/10 ที่เปิดโอกาสให้ข้าพเจ้าได้พัฒนาผลงานชุดนี้ ขอขอบพระคุณวิทย
+ากรทุกท่านที่กรุณาให้ความรู้และคำแนะนำในการจัดทำและตรวจทานต้นฉบับ
+ []
+
+
+Overfull \hbox (64.20987pt too wide) in paragraph at lines 131--138
+\TU/Tahoma(0)/m/n/10 ขอขอบคุณมหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี กองบริหาร
+ทรัพยากร และกองกายภาพและสิ่งแวดล้อมที่ให้การสนับสนุน
+ []
+
+
+Overfull \hbox (390.75446pt too wide) in paragraph at lines 139--141
+[]\TU/Tahoma(0)/m/n/10 ผู้จัดทำหวังเป็นอย่างยิ่งว่า คู่มือฉบับนี้จะเป็นประโยชน์
+ต่อผู้ปฏิบัติงานและผู้ที่เกี่ยวข้อง เพื่อใช้เป็นเอกสารอ้างอิงในการพัฒนาคุณภาพงา
+นการผลิตน้ำประปาให้ยั่งยืนและสอดคล้องกับนโยบายของมหาวิทยาลัยต่อไป 
+ []
+
+
+Overfull \hbox (45.07736pt too wide) in paragraph at lines 150--154
+[]\TU/Tahoma(0)/m/n/10 คู่มือปฏิบัติงานฉบับนี้สำเร็จลุล่วงด้วยดีเนื่องจากได้รับ
+ความกรุณาและการสนับสนุนจากหลายภาคส่วน ขอขอบพระคุณโครงการ
+ []
+
+
+Overfull \hbox (13.79219pt too wide) in paragraph at lines 150--154
+\TU/Tahoma(0)/m/n/10 PAYANA for Staff ปีที่ 6 : การพัฒนาคุณภาพงานและสมรรถนะสากล
+ของบุคลากรสายอำนวยการ ที่มหาวิทยาลัยจัดขึ้น
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 155--158
+[]\TU/Tahoma(0)/m/n/10 ขอบพระคุณท่านวิทยากรทุกท่าน ที่กรุณาถ่ายทอดองค์ความรู้ ใ
+ห้คำแนะนำที่ทรงคุณค่าในการจัดทำคู่มือ
+ []
+
+
+Overfull \hbox (53.17795pt too wide) in paragraph at lines 155--158
+\TU/Tahoma(0)/m/n/10 รวมถึงการสละเวลาในการตรวจทานและแก้ไขต้นฉบับอย่างละเอียด เพ
+ื่อให้คู่มือเล่มนี้มีความถูกต้องและสมบูรณ์ตามหลักวิชาการ 
+ []
+
+
+Overfull \hbox (158.74112pt too wide) in paragraph at lines 159--164
+[]\TU/Tahoma(0)/m/n/10 ขอขอบพระคุณมหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี และก
+องบริหารทรัพยากร ที่เล็งเห็นความสำคัญและจัดโครงการพัฒนาบุคลากรอย่างต่อเนื่อง
+ []
+
+
+Overfull \hbox (5.0611pt too wide) in paragraph at lines 159--164
+\TU/Tahoma(0)/m/n/10 ขอขอบพระคุณกองกายภาพและสิ่งแวดล้อม วิทยาเขตปัตตานี ที่อนุญ
+าตและสนับสนุนให้ข้าพเจ้าได้เข้าร่วมโครงการ
+ []
+
+
+Overfull \hbox (229.27658pt too wide) in paragraph at lines 165--168
+\TU/Tahoma(0)/m/n/10 และแบ่งปันประสบการณ์การทำงานจริง ซึ่งเป็นส่วนสำคัญที่ทำให้
+เนื้อหาในคู่มือเล่มนี้มีความครบถ้วนและสามารถนำไปประยุกต์ใช้ในการปฏิบัติงานจริงไ
+ด้อย่างมีประสิทธิภาพ 
+ []
+
+
+
+[1
+
+]
+
+[2]
+Overfull \hbox (7.34467pt too wide) in paragraph at lines 303--312
+[]\TU/Tahoma(0)/m/n/10 บทที่ 1 บทนำ นี้ จะกล่าวถึงภาพรวมและพื้นฐานสำคัญในการจัด
+ทำคู่มือปฏิบัติงาน เรื่อง “การจัดการการผลิตน้ำประปา
+ []
+
+
+Overfull \hbox (131.68384pt too wide) in paragraph at lines 303--312
+\TU/Tahoma(0)/m/n/10 มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี” โดยเนื้อหาจะครอบ
+คลุมถึงความเป็นมา ความจำเป็น และความสำคัญที่ต้องมีการจัดทำคู่มือฉบับนี้ขึ้น
+ []
+
+
+Overfull \hbox (176.29645pt too wide) in paragraph at lines 303--312
+\TU/Tahoma(0)/m/n/10 เพื่อแก้ปัญหาหน้างานและส่งเสริมให้การปฏิบัติงานมีประสิทธิภ
+าพสูงสุด นอกจากนี้ ยังมีการระบุวัตถุประสงค์ที่ชัดเจนเพื่อให้การดำเนินงานเป็นมาต
+รฐานเดียวกัน
+ []
+
+
+Overfull \hbox (186.58942pt too wide) in paragraph at lines 303--312
+\TU/Tahoma(0)/m/n/10 สามารถปฏิบัติงานแทนกันได้ รวมถึงชี้แจงประโยชน์ที่คาดว่าจะไ
+ด้รับต่อทั้งผู้ปฏิบัติงานและองค์กร พร้อมทั้งกำหนดขอบเขตของคู่มือให้ครอบคลุมกระบ
+วนการหลัก
+ []
+
+
+Overfull \hbox (210.1376pt too wide) in paragraph at lines 303--312
+\TU/Tahoma(0)/m/n/10 และการอธิบายชี้แจงถึงนิยามศัพท์เฉพาะหรือคำจำกัดความต่าง ๆ 
+ที่ปรากฏในคู่มือ เพื่อสร้างความเข้าใจที่ถูกต้องและตรงกันสำหรับผู้ศึกษาและผู้ใช้
+งานคู่มือฉบับนี้สืบไป 
+ []
+
+
+Overfull \hbox (226.77335pt too wide) in paragraph at lines 315--322
+[]\TU/Tahoma(0)/m/n/10 ความเชื่อมโยงของภารกิจองค์กรกับงานที่ปฏิบัติ มหาวิทยาลัย
+สงขลานครินทร์ วิทยาเขตปัตตานี มีภารกิจสำคัญในการให้บริการทางการศึกษาและดูแลสวัส
+ดิการของบุคลากร
+ []
+
+
+Overfull \hbox (267.65714pt too wide) in paragraph at lines 315--322
+\TU/Tahoma(0)/m/n/10 นักเรียน และนักศึกษา ซึ่งการผลิตน้ำประปาจากน้ำบาดาลเพื่อใช
+้ในการอุปโภคและบริโภค ถือเป็นงานสาธารณูปโภคขั้นพื้นฐานที่มหาวิทยาลัยดำเนินการเอ
+งมาอย่างต่อเนื่องนับตั้งแต่ปี
+ []
+
+
+Overfull \hbox (36.61818pt too wide) in paragraph at lines 315--322
+\TU/Tahoma(0)/m/n/10 พ.ศ. 2509 โดยภาระหน้าที่นี้อยู่ภายใต้การกำกับดูแลของงานสาธ
+ารณูปการ หน่วยประปา สังกัดกองกายภาพและสิ่งแวดล้อม
+ []
+
+
+Overfull \hbox (5.14246pt too wide) in paragraph at lines 315--322
+\TU/Tahoma(0)/m/n/10 ซึ่งต้องบริหารจัดการระบบให้มีความพร้อมและมีน้ำประปาที่เพีย
+งพอต่อความต้องการใช้งานภายในวิทยาเขตอยู่เสมอ 
+ []
+
+
+Overfull \hbox (104.77463pt too wide) in paragraph at lines 323--331
+[]\TU/Tahoma(0)/m/n/10 ความสำคัญของกระบวนการและมาตรฐานการปฏิบัติงาน กระบวนการผล
+ิตน้ำประปามีความซับซ้อนและต้องอาศัยความเชี่ยวชาญทางวิศวกรรม
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 323--331
+\TU/Tahoma(0)/m/n/10 ตั้งแต่การวิเคราะห์คุณภาพน้ำดิบ การปรับปรุงคุณภาพด้วยการเต
+ิมสารเคมีในปริมาณที่เหมาะสม การตกตะกอน
+ []
+
+
+Overfull \hbox (29.98297pt too wide) in paragraph at lines 323--331
+\TU/Tahoma(0)/m/n/10 กระบวนการกรอง ไปจนถึงการฆ่าเชื้อโรคด้วยคลอรีน ซึ่งทุกขั้นต
+อนต้องเป็นไปตามเกณฑ์มาตรฐานคุณภาพน้ำประปาดื่มได้
+ []
+
+
+Overfull \hbox (261.2064pt too wide) in paragraph at lines 323--331
+\TU/Tahoma(0)/m/n/10 กรมอนามัย พ.ศ. 2563 และมาตรฐานน้ำบาดาลเพื่อการบริโภค หากขั
+้นตอนใดขั้นตอนหนึ่งผิดพลาด ย่อมส่งผลกระทบโดยตรงต่อสุขภาพและความปลอดภัยของผู้รับ
+บริการในวงกว้าง
+ []
+
+
+Overfull \hbox (107.17047pt too wide) in paragraph at lines 332--340
+[]\TU/Tahoma(0)/m/n/10 ปัญหาหน้างานและความจำเป็น จากการปฏิบัติงานที่ผ่านมา พบว่
+าหน่วยประปามีบุคลากรจำนวนมากที่ต้องหมุนเวียนปฏิบัติหน้าที่ตามตารางเวร
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 332--340
+\TU/Tahoma(0)/m/n/10 ซึ่งหากขาดแนวทางปฏิบัติที่เป็นลายลักษณ์อักษร อาจนำไปสู่ควา
+มแตกต่างในการตัดสินใจแก้ปัญหาเฉพาะหน้า
+ []
+
+
+Overfull \hbox (153.98526pt too wide) in paragraph at lines 332--340
+\TU/Tahoma(0)/m/n/10 หรือการควบคุมปริมาณสารเคมีที่ไม่คงที่ ซึ่งส่งผลต่อความสม่ำ
+เสมอของคุณภาพน้ำประปา นอกจากนี้ ความรู้และเทคนิคเฉพาะทางมักสะสมอยู่ในตัวบุคคล
+ []
+
+
+Overfull \hbox (235.04318pt too wide) in paragraph at lines 332--340
+\TU/Tahoma(0)/m/n/10 หากมีการเกษียณอายุราชการหรือการผลัดเปลี่ยนบุคลากร อาจทำให้
+เกิดการขาดช่วงขององค์ความรู้ที่สำคัญในการบริหารจัดการระบบผลิตและบำรุงรักษาที่มี
+ความเฉพาะตัวสูง 
+ []
+
+
+Overfull \hbox (35.84723pt too wide) in paragraph at lines 341--349
+[]\TU/Tahoma(0)/m/n/10 บทสรุปความสำคัญของการจัดทำคู่มือ จากเหตุผลความจำเป็นข้าง
+ต้น ผู้จัดทำจึงเห็นความสำคัญในการจัดทำคู่มือปฏิบัติงาน
+ []
+
+
+Overfull \hbox (277.95616pt too wide) in paragraph at lines 341--349
+\TU/Tahoma(0)/m/n/10 “การจัดการการผลิตน้ำประปา มหาวิทยาลัยสงขลานครินทร์ วิทยาเข
+ตปัตตานี” เพื่อเป็นเครื่องมือในการถ่ายทอดประสบการณ์และเทคนิคเฉพาะทางจากงานประจำ
+สู่นวัตกรรมการให้บริการ
+ []
+
+
+Overfull \hbox (62.54318pt too wide) in paragraph at lines 341--349
+\TU/Tahoma(0)/m/n/10 เพื่อให้บุคลากรทุกคนสามารถศึกษาและปฏิบัติงานได้อย่างเป็นมา
+ตรฐานเดียวกัน สามารถปฏิบัติงานแทนกันได้อย่างมีประสิทธิภาพ
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 341--349
+\TU/Tahoma(0)/m/n/10 และลดความเสี่ยงที่อาจเกิดขึ้นในกระบวนการผลิต อันจะนำไปสู่ค
+วามยั่งยืนในการให้บริการน้ำประปาที่สะอาด
+ []
+
+
+
+[3]
+Overfull \hbox (143.18953pt too wide) in paragraph at lines 358--360
+[]\TU/Tahoma(0)/m/n/10 1.2.2 เพื่อให้บุคลากรในหน่วยประปาสามารถศึกษาและปฏิบัติงา
+นแทนกันได้อย่างมีประสิทธิภาพ ลดความเสี่ยงจากการขาดช่วงของข้อมูลหรือตัวบุคคล 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 361--363
+[]\TU/Tahoma(0)/m/n/10 1.2.3 เพื่อให้ผู้ปฏิบัติงานและผู้ที่เกี่ยวข้องมีความรู้ค
+วามเข้าใจ ในกฎ ระเบียบ มาตรฐานคุณภาพน้ำ (เช่น
+ []
+
+
+Overfull \hbox (121.23967pt too wide) in paragraph at lines 364--366
+[]\TU/Tahoma(0)/m/n/10 1.2.4 เพื่อรวบรวมและถ่ายทอดประสบการณ์ รวมถึงเทคนิคเฉพาะท
+าง ในการแก้ปัญหาหน้างานและการดูแลรักษาเครื่องจักรในระบบผลิตน้ำประปา 
+ []
+
+
+Overfull \hbox (122.16235pt too wide) in paragraph at lines 369--371
+[]\TU/Tahoma(0)/m/n/10 คู่มือปฏิบัติงานการจัดการการผลิตน้ำประปา มหาวิทยาลัยสงขล
+านครินทร์ วิทยาเขตปัตตานี ฉบับนี้ มีขอบเขตครอบคลุมเนื้อหาและความรับผิดชอบ
+ []
+
+
+Overfull \hbox (75.87509pt too wide) in paragraph at lines 374--377
+[]\TU/Tahoma(0)/m/n/10 1.1 กระบวนการผลิตน้ำประปา: เริ่มตั้งแต่การบริหารจัดการน้
+ำดิบ (น้ำบาดาล) การวิเคราะห์คุณภาพน้ำ การปรับปรุงคุณภาพด้วยสารเคมี
+ []
+
+
+Overfull \hbox (90.80347pt too wide) in paragraph at lines 378--381
+[]\TU/Tahoma(0)/m/n/10 1.2 กระบวนการบำรุงรักษา: ครอบคลุมทั้งการบำรุงรักษาตามแผน
+ประจำ (รายวัน/รายสัปดาห์/รายปี) และการบำรุงรักษาตามแผนเฉพาะกิจ
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 384--388
+[]\TU/Tahoma(0)/m/n/10 หน่วยงาน: ดำเนินการภายใต้ภารกิจของหน่วยประปา งานสาธารณูป
+การ สังกัดกองกายภาพและสิ่งแวดล้อม
+ []
+
+
+Overfull \hbox (26.89703pt too wide) in paragraph at lines 384--388
+\TU/Tahoma(0)/m/n/10 วิทยาเขตปัตตานี ซึ่งเป็นส่วนงานในสำนักงานวิทยาเขตปัตตานี ต
+ามประกาศการแบ่งโครงสร้างหน่วยงานของมหาวิทยาลัย
+ []
+
+
+Overfull \hbox (94.17082pt too wide) in paragraph at lines 389--391
+[]\TU/Tahoma(0)/m/n/10 บุคลากร: ใช้สำหรับผู้ปฏิบัติงานในตำแหน่งช่างประปา (จำนวน
+ 6 คน) และหัวหน้าหน่วยประปา รวมถึงผู้ที่ได้รับมอบหมายให้ปฏิบัติงานแทน
+ []
+
+
+Overfull \hbox (36.23567pt too wide) in paragraph at lines 392--394
+[]\TU/Tahoma(0)/m/n/10 3. ขอบเขตด้านกฎระเบียบและมาตรฐานอ้างอิง การดำเนินงานตามค
+ู่มือฉบับนี้สอดคล้องกับมาตรฐานและระเบียบที่เกี่ยวข้อง
+ []
+
+Missing character: There is no  in font Tahoma/OT:script=latn;language=dflt;ma
+pping=tex-text;!
+Missing character: There is no  in font Tahoma/OT:script=latn;language=dflt;ma
+pping=tex-text;!
+Missing character: There is no  in font Tahoma/OT:script=latn;language=dflt;ma
+pping=tex-text;!
+
+Overfull \hbox (462.02692pt too wide) in paragraph at lines 397--401
+[]\TU/Tahoma(0)/m/n/10 - มาตรฐานน้ำบาดาลที่จะใช้บริโภคได้ ตามประกาศกระทรวงทรัพย
+ากรธรรมชาติและสิ่งแวดล้อม เรื่อง กำหนดหลักเกณฑและมาตรการในทางวิชาการสำหรับการป
+องกันดานสาธารณสุขและการปองกันในเรื่องสิ่งแวดลอมเป็นพิษ
+ []
+
+
+Overfull \hbox (58.12225pt too wide) in paragraph at lines 404--408
+[]\TU/Tahoma(0)/m/n/10 4. ขอบเขตของเทคนิคและประสบการณ์ คู่มือฉบับนี้ไม่ได้ระบุเ
+พียงขั้นตอนตามระเบียบเท่านั้น แต่ยังครอบคลุมถึงเทคนิคเฉพาะตัว
+ []
+
+
+Overfull \hbox (216.84332pt too wide) in paragraph at lines 404--408
+\TU/Tahoma(0)/m/n/10 กลยุทธ์ในการปฏิบัติงาน และแนวทางการแก้ไขปัญหาหน้างานที่ผู้
+เขียนได้รวบรวมจากประสบการณ์จริง เพื่อใช้ในการรับมือกับความเสี่ยงและพัฒนางานให้ม
+ีคุณภาพยิ่งขึ้น 
+ []
+
+
+Overfull \hbox (4.61841pt too wide) in paragraph at lines 417--423
+[]\TU/Tahoma(0)/m/n/10 บทที่ 2 บทบาทหน้าที่ความรับผิดชอบ ของคู่มือปฏิบัติงานการ
+จัดการการผลิตน้ำประปา มหาวิทยาลัยสงขลานครินทร์
+ []
+
+
+Overfull \hbox (226.28506pt too wide) in paragraph at lines 417--423
+\TU/Tahoma(0)/m/n/10 วิทยาเขตปัตตานี ฉบับนี้ จะนำเสนอรายละเอียดเกี่ยวกับโครงสร้
+างและขอบเขตภาระงานที่ชัดเจน เพื่อให้ผู้ปฏิบัติงานทราบถึงหน้าที่ความรับผิดชอบในต
+ำแหน่งงานที่ครองอยู่
+ []
+
+
+Overfull \hbox (6.46082pt too wide) in paragraph at lines 417--423
+\TU/Tahoma(0)/m/n/10 โดยเนื้อหาจะครอบคลุมตั้งแต่บทบาทหน้าที่ความรับผิดชอบของตำแ
+หน่งตามเกณฑ์มาตรฐานที่มหาวิทยาลัยกำหนด
+ []
+
+
+Underfull \hbox (badness 4726) in paragraph at lines 424--429
+[]\TU/Tahoma(0)/m/n/10 นอกจากนี้ ในบทนี้ยังอธิบายถึงลักษณะงานที่ปฏิบัติ ซึ่งแบ่
+งออกเป็น 4 ด้านหลัก ได้แก่ ด้านการปฏิบัติการ
+ []
+
+
+Overfull \hbox (19.9985pt too wide) in paragraph at lines 424--429
+\TU/Tahoma(0)/m/n/10 (การควบคุมระบบผลิตและคุณภาพน้ำ), ด้านการวางแผน (การจัดทำแผ
+นประจำและแผนเฉพาะกิจ), ด้านการประสานงาน
+ []
+
+
+Overfull \hbox (85.232pt too wide) in paragraph at lines 430--436
+[]\TU/Tahoma(0)/m/n/10 เพื่อให้เห็นภาพรวมของการสั่งการและสายงานบังคับบัญชา บทนี
+้จะนำเสนอโครงสร้างการบริหารจัดการ ซึ่งประกอบด้วยโครงสร้างองค์กร
+ []
+
+
+Overfull \hbox (327.0289pt too wide) in paragraph at lines 430--436
+\TU/Tahoma(0)/m/n/10 มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี, โครงสร้างการบริห
+าร และโครงสร้างการปฏิบัติงาน เพื่อแสดงให้เห็นความเชื่อมโยงของภารกิจหน่วยประปาภา
+ยใต้การกำกับดูแลของงานสาธารณูปการ
+ []
+
+
+
+[4]
+Overfull \hbox (178.05588pt too wide) in paragraph at lines 439--443
+\TU/Tahoma(0)/m/n/10 หัวหน้าหน่วยประปา ซึ่งมีภารกิจหลักในการบริหารจัดการระบบผลิ
+ตน้ำประปาให้ได้คุณภาพตามมาตรฐานและเพียงพอต่อความต้องการของบุคลากรและนักศึกษา
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 446--450
+[]\TU/Tahoma(0)/m/n/10 การวิเคราะห์และคำนวณทางวิศวกรรม: ดำเนินการศึกษาและวิเครา
+ะห์ข้อมูลในกระบวนการผลิตน้ำประปา
+ []
+
+
+Overfull \hbox (35.76587pt too wide) in paragraph at lines 446--450
+\TU/Tahoma(0)/m/n/10 ตั้งแต่การประเมินคุณภาพน้ำดิบจากบ่อบาดาล การวิเคราะห์หาปริ
+มาณสารเคมีที่เหมาะสม (Jar Test) เพื่อใช้ในการตกตะกอน
+ []
+
+
+Overfull \hbox (118.63692pt too wide) in paragraph at lines 451--454
+[]\TU/Tahoma(0)/m/n/10 การควบคุมมาตรฐานความปลอดภัย: ควบคุมกระบวนการฆ่าเชื้อโรคด
+้วยคลอรีนในปริมาณที่เหมาะสมตามเกณฑ์มาตรฐานคุณภาพน้ำประปาดื่มได้
+ []
+
+
+Overfull \hbox (74.66884pt too wide) in paragraph at lines 455--457
+[]\TU/Tahoma(0)/m/n/10 การบริหารจัดการพัสดุและวิศวกรรม: วางแผนและจัดทำเอกสารควา
+มต้องการด้านวัสดุ อุปกรณ์ และสารเคมีที่ใช้ในระบบผลิตน้ำประปา
+ []
+
+
+Underfull \hbox (badness 2012) in paragraph at lines 460--463
+[]\TU/Tahoma(0)/m/n/10 การกำกับดูแลบุคลากร: ควบคุมดูแลและมอบหมายงานให้แก่ผู้ปฏิ
+บัติงานในตำแหน่งช่างประปา จำนวน 7 คน
+ []
+
+
+Overfull \hbox (112.67012pt too wide) in paragraph at lines 464--467
+[]\TU/Tahoma(0)/m/n/10 การวางแผนและบำรุงรักษา: จัดทำแผนการบำรุงรักษาเครื่องจักร
+กลและอาคารในระบบผลิตน้ำประปาทั้งในรูปแบบแผนประจำและแผนเฉพาะกิจ
+ []
+
+
+Overfull \hbox (80.73329pt too wide) in paragraph at lines 468--471
+[]\TU/Tahoma(0)/m/n/10 การถ่ายทอดองค์ความรู้: ให้คำปรึกษา แนะนำ และถ่ายทอดเทคนิ
+คเฉพาะทางในการปฏิบัติงานแก่ผู้ใต้บังคับบัญชาและนักศึกษาฝึกงาน
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 472--474
+[]\TU/Tahoma(0)/m/n/10 3. ความรู้ ทักษะ และสมรรถนะที่จำเป็นของตำแหน่ง เพื่อให้ก
+ารปฏิบัติหน้าที่เป็นไปอย่างมีประสิทธิภาพ
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 475--477
+[]\TU/Tahoma(0)/m/n/10 ความรู้ทางวิชาชีพ: ความรู้ด้านวิศวกรรมโยธาหรือวิศวกรรมที
+่เกี่ยวข้องกับการจัดการน้ำ มาตรฐานคุณภาพน้ำ
+ []
+
+
+Overfull \hbox (102.85078pt too wide) in paragraph at lines 478--480
+[]\TU/Tahoma(0)/m/n/10 ทักษะการแก้ปัญหา: ความสามารถในการวิเคราะห์ปัญหาหน้างานแล
+ะตัดสินใจแก้ไขสถานการณ์ฉุกเฉินในระบบผลิตน้ำประปาได้อย่างรวดเร็ว 
+ []
+
+
+Overfull \hbox (198.8827pt too wide) in paragraph at lines 481--483
+[]\TU/Tahoma(0)/m/n/10 จรรยาบรรณวิชาชีพ: การปฏิบัติหน้าที่ด้วยความซื่อสัตย์สุจร
+ิต รับผิดชอบต่อส่วนรวม และคำนึงถึงประโยชน์ของเพื่อนมนุษย์เป็นกิจที่หนึ่งตามปรัช
+ญาของมหาวิทยาลัย 
+ []
+
+
+Overfull \hbox (35.2043pt too wide) in paragraph at lines 492--494
+[]\TU/Tahoma(0)/m/n/10 การจัดการน้ำดิบ: ศึกษาและวิเคราะห์คุณภาพน้ำบาดาลเพื่อให้
+มั่นใจว่ามีปริมาณเพียงพอและมีคุณภาพเหมาะสมต่อการผลิต 
+ []
+
+
+Overfull \hbox (49.56468pt too wide) in paragraph at lines 495--497
+[]\TU/Tahoma(0)/m/n/10 กระบวนการปรับปรุงคุณภาพน้ำ: ดำเนินการทดสอบหาปริมาณสารเคม
+ีที่เหมาะสม (Jar Test) เพื่อการตกตะกอนที่มีประสิทธิภาพ
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 498--502
+[]\TU/Tahoma(0)/m/n/10 การควบคุมมาตรฐานความปลอดภัย: ควบคุมปริมาณคลอรีนในการฆ่าเ
+ชื้อโรคให้เป็นไปตามเกณฑ์มาตรฐาน
+ []
+
+
+Overfull \hbox (43.8176pt too wide) in paragraph at lines 498--502
+\TU/Tahoma(0)/m/n/10 และนำส่งตัวอย่างน้ำเพื่อวิเคราะห์ตรวจสอบคุณภาพอย่างสม่ำเสม
+อ เพื่อให้น้ำประปาสะอาดและปลอดภัยต่อการอุปโภคบริโภค 
+ []
+
+
+Overfull \hbox (118.80132pt too wide) in paragraph at lines 503--505
+[]\TU/Tahoma(0)/m/n/10 การสูบจ่ายและเก็บข้อมูล: บริหารจัดการแรงดันน้ำให้เหมาะสม
+ต่อการใช้งาน และเก็บข้อมูลต้นทุนรวมถึงสถิติการใช้น้ำเพื่อใช้ในการบริหารจัดการ 
+ []
+
+
+Overfull \hbox (70.2156pt too wide) in paragraph at lines 511--514
+[]\TU/Tahoma(0)/m/n/10 การจัดทำแผนปฏิบัติการ: ครอบคลุมทั้งแผนประจำ (เช่น การล้า
+งสารกรอง, การล้างถังตกตะกอน, การตรวจสอบคุณภาพน้ำรายเดือน)
+ []
+
+
+Overfull \hbox (16.00346pt too wide) in paragraph at lines 515--517
+[]\TU/Tahoma(0)/m/n/10 แผนการบำรุงรักษา: วางแผนซ่อมบำรุงเครื่องจักรกลและอุปกรณ์
+จ่ายสารเคมีเชิงป้องกัน เพื่อให้ระบบทำงานได้ต่อเนื่อง
+ []
+
+
+Overfull \hbox (39.16103pt too wide) in paragraph at lines 518--520
+[]\TU/Tahoma(0)/m/n/10 การบริหารทรัพยากร: วางแผนจัดซื้อวัสดุ อุปกรณ์ และสารเคมี
+ล่วงหน้าให้สอดคล้องกับงบประมาณและปริมาณการใช้งานจริง 
+ []
+
+
+Overfull \hbox (16.60083pt too wide) in paragraph at lines 521--523
+[]\TU/Tahoma(0)/m/n/10 2.2.3 ด้านการประสานงาน ประสานงานร่วมกับหน่วยงานต่าง ๆ เพ
+ื่อบูรณาการการทำงานและยกระดับมาตรฐานน้ำประปา 
+ []
+
+
+
+[5]
+Overfull \hbox (35.82607pt too wide) in paragraph at lines 524--526
+[]\TU/Tahoma(0)/m/n/10 ภายในมหาวิทยาลัย: ประสานงานกับศูนย์เครื่องมือกลาง คณะวิท
+ยาศาสตร์และเทคโนโลยี ในการวิเคราะห์คุณภาพน้ำเชิงลึก 
+ []
+
+
+Overfull \hbox (62.5269pt too wide) in paragraph at lines 527--530
+[]\TU/Tahoma(0)/m/n/10 ภายนอกมหาวิทยาลัย: ประสานงานกับการประปาเทศบาลเมืองปัตตาน
+ี และเครือข่ายผู้ผลิตน้ำประปาในกลุ่มจังหวัดภาคใต้ตอนล่าง
+ []
+
+
+Overfull \hbox (134.37749pt too wide) in paragraph at lines 537--539
+[]\TU/Tahoma(0)/m/n/10 การสนับสนุนข้อมูล: จัดเก็บและให้บริการข้อมูลสถิติที่เกี่
+ยวข้องกับการผลิตน้ำประปา เพื่อสนับสนุนการกำหนดนโยบายและแผนงานของมหาวิทยาลัย 
+ []
+
+
+LaTeX Font Warning: Font shape `TU/Tahoma(0)/m/it' undefined
+(Font)              using `TU/Tahoma(0)/m/n' instead on input line 540.
+
+
+Overfull \hbox (363.45303pt too wide) in paragraph at lines 544--549
+[]\TU/Tahoma(0)/m/n/10 โครงสร้างการบริหารจัดการ ของมหาวิทยาลัยสงขลานครินทร์ วิท
+ยาเขตปัตตานี มีการกำหนดโครงสร้างที่ชัดเจนเพื่อสนับสนุนการดำเนินงานตามวัตถุประสง
+ค์ของวิทยาเขตและภารกิจที่มหาวิทยาลัยมอบหมาย
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 544--549
+\TU/Tahoma(0)/m/n/10 โดยในส่วนของงานด้านการจัดการผลิตน้ำประปานั้น มีลำดับชั้นกา
+รบริหารจัดการที่เชื่อมโยงกันอย่างเป็นระบบ
+ []
+
+
+Overfull \hbox (45.2499pt too wide) in paragraph at lines 550--560
+\TU/Tahoma(0)/m/n/10 โครงสร้างองค์กร มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี: 
+แสดงการแบ่งส่วนราชการภายในสำนักงานวิทยาเขตปัตตานี
+ []
+
+
+Overfull \hbox (152.19325pt too wide) in paragraph at lines 550--560
+\TU/Tahoma(0)/m/n/10 ซึ่งระบุตำแหน่งของกองกายภาพและสิ่งแวดล้อมไว้เป็นหน่วยงานเท
+ียบเท่ากอง, โครงสร้างการบริหาร: แสดงสายงานการบังคับบัญชาตามตำแหน่งบริหาร
+ []
+
+
+Overfull \hbox (143.38303pt too wide) in paragraph at lines 550--560
+\TU/Tahoma(0)/m/n/10 แสดงความเชื่อมโยงในการปฏิบัติงานจริงของบุคลากรภายในหน่วยงา
+น เพื่อให้เห็นภาพการทำงานร่วมกันและการรับผิดชอบในภารกิจการผลิตน้ำประปา
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 563--569
+[]\TU/Tahoma(0)/m/n/10 มหาวิทยาลัยสงขลานครินทร์ มีโครงสร้างการบริหารจัดการ ตามป
+ระกาศมหาวิทยาลัยสงขลานครินทร์ เรื่อง
+ []
+
+
+Overfull \hbox (17.58498pt too wide) in paragraph at lines 563--569
+\TU/Tahoma(0)/m/n/10 การกำหนดวิทยาเขต และการจัดตั้งส่วนงานของมหาวิทยาลัยสงขลานค
+รินทร์ พ.ศ. 2562 โดยกำหนดเขตการศึกษาเป็น
+ []
+
+
+Overfull \hbox (29.09753pt too wide) in paragraph at lines 563--569
+\TU/Tahoma(0)/m/n/10 ได้มีการจัดตั้งสำนักงานวิทยาเขตปัตตานีขึ้นเพื่อทำหน้าที่บร
+ิหารจัดการและสนับสนุนภารกิจตามวัตถุประสงค์ของวิทยาเขต 
+ []
+
+
+Overfull \hbox (5.01877pt too wide) in paragraph at lines 570--586
+\TU/Tahoma(0)/m/n/10 มีภาระหน้าที่ในการดำเนินการตามนโยบายของมหาวิทยาลัย และบริห
+ารจัดการทั้งระดับส่วนกลางและระดับวิทยาเขต
+ []
+
+
+Overfull \hbox (96.38275pt too wide) in paragraph at lines 570--586
+\TU/Tahoma(0)/m/n/10 พัฒนางานบริการวิชาการเพื่อสังคม และทำนุบำรุงศิลปะวัฒนธรรม 
+แบ่งเป็น คณะ วิทยาลัย สถาบัน 3.ส่วนงานอำนวยการและสนับสนุนภารกิจ
+ []
+
+
+Overfull \hbox (242.74014pt too wide) in paragraph at lines 570--586
+\TU/Tahoma(0)/m/n/10 มีภาระหน้าที่ในการ สนับสนุนการดำเนินการ ของมหาวิทยาลัยในกา
+รขับเคลื่อนการพัฒนาแต่ละภารกิจ ในส่วนของวิทยาเขตปัตตานีได้แบ่งส่วนงานออกตามที่ป
+ระกาศกำหนดเป็น
+ []
+
+
+Overfull \hbox (339.57608pt too wide) in paragraph at lines 570--586
+\TU/Tahoma(0)/m/n/10 ในส่วนงานนโยบายและบริหาร คือ สำนักงานวิทยาเขตปัตตานีที่มีภ
+าระหน้าที่ในการบริหารจัดการเพื่อ สนับสนุนการดำเนินการตามวัตถุประสงค์ของวิทยาเขต
+และมีภารกิจอื่นตามที่มหาวิทยาลัยมอบหมาย
+ []
+
+
+Overfull \hbox (115.12619pt too wide) in paragraph at lines 587--589
+[]\TU/Tahoma(0)/m/n/10 โดยผู้เขียนปฏิบัติงานในสังกัดกองกองกายภาพและสิ่งแวดล้อมว
+ิทยาเขตปัตตานี ซึ่งเป็นหนึ่งในหน่วยงานที่อยู่ภายใต้สำนักงานวิทยาเขตปัตตานี
+ []
+
+File: my_workbook_media/media/image1.png Graphic file (type bmp)
+<my_workbook_media/media/image1.png>
+
+Overfull \hbox (68.77295pt too wide) in paragraph at lines 590--591
+[][] 
+ []
+
+
+
+[6]
+Overfull \hbox (12.31696pt too wide) in paragraph at lines 596--599
+[]\TU/Tahoma(0)/m/n/10 กายภาพและสิ่งแวดล้อมวิทยาเขตปัตตานี เป็นหน่วยงานภายใต้สั
+งกัดสำนักงานวิทยาเขตปัตตานี แบ่งส่วนงานออกเป็น
+ []
+
+
+Underfull \hbox (badness 3769) in paragraph at lines 596--599
+\TU/Tahoma(0)/m/n/10 5 งาน คือ งานผังแม่บทและออกแบบก่อสร้าง, งานยานยนต์, งานรัก
+ษาความปลอดภัย, งานสาธารณูปการ
+ []
+
+
+Overfull \hbox (18.21866pt too wide) in paragraph at lines 600--604
+[]\TU/Tahoma(0)/m/n/10 ทั้งนี้ หน่วยประปา ซึ่งเป็นหน่วยงานที่รับผิดชอบการผลิตน้
+ำประปาตามคู่มือฉบับนี้ จัดเป็นส่วนหนึ่งของงานสาธารณูปการ
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 600--604
+\TU/Tahoma(0)/m/n/10 ซึ่งมีภารกิจหลักในการผลิตน้ำประปาให้ได้คุณภาพมาตรฐานและเพี
+ยงพอต่อการให้บริการภายในวิทยาเขตปัตตานี
+ []
+
+
+Overfull \hbox (137.94684pt too wide) in paragraph at lines 605--613
+[]\TU/Tahoma(0)/m/n/10 การบริหารจัดการงานผลิตน้ำประปาของมหาวิทยาลัยสงขลานครินทร
+์ วิทยาเขตปัตตานี มีลำดับชั้นการบริหารเริ่มต้นจากรองอธิการบดีวิทยาเขตปัตตานี
+ []
+
+
+Overfull \hbox (72.68967pt too wide) in paragraph at lines 605--613
+\TU/Tahoma(0)/m/n/10 ในฐานะผู้กำกับดูแลนโยบายและภาพรวมการดำเนินงานของสำนักงานวิ
+ทยาเขต ถัดลงมาคือผู้อำนวยการกองกายภาพและสิ่งแวดล้อม
+ []
+
+
+Overfull \hbox (80.01389pt too wide) in paragraph at lines 605--613
+\TU/Tahoma(0)/m/n/10 ซึ่งรับผิดชอบการบริหารจัดการทรัพยากรและภารกิจด้านกายภาพทั้
+งหมด โดยมีหัวหน้างานสาธารณูปการเป็นผู้กำกับดูแลหน่วยงานย่อย
+ []
+
+
+Overfull \hbox (69.1073pt too wide) in paragraph at lines 605--613
+\TU/Tahoma(0)/m/n/10 และมีหัวหน้าหน่วยประปาเป็นผู้รับผิดชอบหลักในการควบคุมดูแลก
+ารผลิตน้ำประปาให้ได้ตามมาตรฐานและเพียงพอต่อความต้องการ
+ []
+
+File: my_workbook_media/media/image2.png Graphic file (type bmp)
+<my_workbook_media/media/image2.png>
+
+
+[7]
+Overfull \hbox (326.34207pt too wide) in paragraph at lines 620--627
+[]\TU/Tahoma(0)/m/n/10 งานสาธารณูปการ ประกอบด้วย 2 หน่วยงาน ได้แก่ หน่วยไฟฟ้า แ
+ละหน่วยประปา โดยหน่วยประปามีหน้าที่ผลิตน้ำประปาให้ได้มาตรฐานและมีปริมาณเพียงพอต
+่อความต้องการใช้งานของมหาวิทยาลัย
+ []
+
+
+Overfull \hbox (21.30624pt too wide) in paragraph at lines 620--627
+\TU/Tahoma(0)/m/n/10 รวมทั้งดำเนินการสำรวจ ออกแบบ ประมาณการ ควบคุม ดูแล และซ่อม
+บำรุงระบบประปาและระบบสุขาภิบาลอย่างต่อเนื่อง
+ []
+
+
+Overfull \hbox (112.97287pt too wide) in paragraph at lines 620--627
+\TU/Tahoma(0)/m/n/10 นอกจากนี้ยังรับผิดชอบการจดมิเตอร์น้ำและจัดทำใบแจ้งหนี้ค่าน
+้ำประปา ตลอดจนควบคุมและส่งเสริมการใช้น้ำอย่างประหยัดและมีประสิทธิภาพ
+ []
+
+File: my_workbook_media/media/image3.png Graphic file (type bmp)
+<my_workbook_media/media/image3.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 632--634
+[][]\TU/Tahoma(0)/m/n/10 ภาพ 3
+ []
+
+
+
+[8]
+Overfull \hbox (10.91235pt too wide) in paragraph at lines 639--645
+[]\TU/Tahoma(0)/m/n/10 บทที่ 3 จะกล่าวถึงกรอบแนวทางปฏิบัติในการจัดการการผลิตน้ำ
+ประปา มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี
+ []
+
+
+Overfull \hbox (148.41559pt too wide) in paragraph at lines 639--645
+\TU/Tahoma(0)/m/n/10 โดยครอบคลุมถึงหลักเกณฑ์และระเบียบที่เกี่ยวข้องเพื่อใช้เป็น
+เกณฑ์มาตรฐานในการปฏิบัติงาน, รายละเอียดขั้นตอนและวิธีการปฏิบัติงานอย่างเป็นระบบ
+
+ []
+
+
+Overfull \hbox (114.36938pt too wide) in paragraph at lines 639--645
+\TU/Tahoma(0)/m/n/10 ทั้งในส่วนของการผลิตและการบำรุงรักษา, ตลอดจนระบุเงื่อนไข ข
+้อสังเกต และข้อควรระวังที่ผู้ปฏิบัติงานต้องตระหนักเพื่อป้องกันความผิดพลาด
+ []
+
+
+Overfull \hbox (121.95886pt too wide) in paragraph at lines 639--645
+\TU/Tahoma(0)/m/n/10 รวมถึงการรวบรวมแนวคิดและงานวิจัยที่เกี่ยวข้องเพื่อเสริมสร้
+างองค์ความรู้ในการพัฒนางานให้มีประสิทธิภาพและมีความยั่งยืนตามมาตรฐานสากล 
+ []
+
+
+Overfull \hbox (33.47418pt too wide) in paragraph at lines 648--653
+[]\TU/Tahoma(0)/m/n/10 การจัดการการผลิตน้ำประปาของมหาวิทยาลัยสงขลานครินทร์ วิทย
+าเขตปัตตานี จำเป็นต้องดำเนินการภายใต้กรอบกฎหมาย
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 648--653
+\TU/Tahoma(0)/m/n/10 มาตรฐานวิชาการ และระเบียบข้อบังคับที่เกี่ยวข้องอย่างเคร่งค
+รัด เพื่อรับรองว่าน้ำประปาที่ผลิตได้มีคุณภาพ
+ []
+
+
+Overfull \hbox (99.58043pt too wide) in paragraph at lines 654--657
+[]\TU/Tahoma(0)/m/n/10 3.1.1 มาตรฐานคุณภาพน้ำประปา (เกณฑ์กรมอนามัย พ.ศ. 2563) ห
+ัวใจสำคัญของการผลิตน้ำประปาคือการควบคุมคุณภาพน้ำให้เป็นไปตาม
+ []
+
+
+Overfull \hbox (31.27803pt too wide) in paragraph at lines 654--657
+\TU/Tahoma(0)/m/n/10 ประกาศกรมอนามัย เรื่อง เกณฑ์มาตรฐานคุณภาพน้ำประปาดื่มได้ ก
+รมอนามัย พ.ศ. 2563 โดยมีรายละเอียดการควบคุมดังนี้ 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 660--662
+[]\TU/Tahoma(0)/m/n/10 เกณฑ์ทางเคมี: ควบคุมปริมาณสารตกค้างและสารเคมีที่ใช้ในกระ
+บวนการผลิต เช่น คลอรีนอิสระคงเหลือ
+ []
+
+
+Overfull \hbox (114.97319pt too wide) in paragraph at lines 663--665
+[]\TU/Tahoma(0)/m/n/10 เกณฑ์ทางจุลชีววิทยา: ต้องปราศจากเชื้อแบคทีเรียและสิ่งปนเ
+ปื้อนที่เป็นอันตราย ตามเกณฑ์ที่กรมอนามัยกำหนดเพื่อรับรองเป็นน้ำประปาดื่มได้ 
+ []
+
+Missing character: There is no  in font Tahoma/OT:script=latn;language=dflt;ma
+pping=tex-text;!
+Missing character: There is no  in font Tahoma/OT:script=latn;language=dflt;ma
+pping=tex-text;!
+Missing character: There is no  in font Tahoma/OT:script=latn;language=dflt;ma
+pping=tex-text;!
+
+Underfull \hbox (badness 10000) in paragraph at lines 666--671
+[]\TU/Tahoma(0)/m/n/10 3.1.2 มาตรฐานน้ำบาดาลเพื่อการบริโภค เนื่องจากวิทยาเขตปัต
+ตานีใช้น้ำบาดาลเป็นวัตถุดิบหลักในการผลิต
+ []
+
+
+Overfull \hbox (434.09268pt too wide) in paragraph at lines 666--671
+\TU/Tahoma(0)/m/n/10 การปฏิบัติงานจึงต้องสอดคล้องกับ ประกาศกระทรวงทรัพยากรธรรมช
+าติและสิ่งแวดล้อม เรื่อง กำหนดหลักเกณฑและมาตรการในทางวิชาการสำหรับการปองกันด้
+านสาธารณสุขและการปองกันในเรื่องสิ่งแวดล้อมเป็นพิษ
+ []
+
+
+
+[9]
+Overfull \hbox (163.65645pt too wide) in paragraph at lines 672--674
+[]\TU/Tahoma(0)/m/n/10 คุณลักษณะทางกายภาพและเคมี: น้ำดิบจากบ่อบาดาลต้องมีคุณลัก
+ษณะไม่เกินเกณฑ์อนุโลมสูงสุดที่กฎหมายกำหนดก่อนเข้าสู่กระบวนการปรับปรุงคุณภาพ 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 675--678
+[]\TU/Tahoma(0)/m/n/10 การบริหารจัดการบ่อบาดาล: ต้องมีการควบคุมปริมาณการสูบน้ำด
+ิบให้สัมพันธ์กับขีดความสามารถของบ่อ
+ []
+
+
+Overfull \hbox (68.80789pt too wide) in paragraph at lines 679--682
+\TU/Tahoma(0)/m/n/10 อุปกรณ์ และสารเคมี (เช่น สารส้ม คลอรีน สารกรองน้ำ) ต้องถือ
+ปฏิบัติตาม พระราชบัญญัติการจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ
+ []
+
+
+Overfull \hbox (6.37617pt too wide) in paragraph at lines 683--685
+[]\TU/Tahoma(0)/m/n/10 ความคุ้มค่าและโปร่งใส: การเลือกซื้อสารเคมีและอุปกรณ์ต้อง
+คำนึงถึงคุณภาพมาตรฐานวิศวกรรมในราคาที่เหมาะสม 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 686--689
+[]\TU/Tahoma(0)/m/n/10 การตรวจรับพัสดุ: ต้องมีการตรวจสอบความถูกต้องของสารเคมีแล
+ะวัสดุอุปกรณ์ก่อนนำเข้าสู่กระบวนการผลิต
+ []
+
+
+Overfull \hbox (119.73288pt too wide) in paragraph at lines 690--694
+[]\TU/Tahoma(0)/m/n/10 3.1.4 มาตรฐานจรรยาบรรณและระเบียบปฏิบัติของบุคลากร (ข้อบั
+งคับ ม.อ. พ.ศ. 2559) เพื่อให้การปฏิบัติงานเป็นไปอย่างมืออาชีพและน่าเชื่อถือ
+ []
+
+
+Overfull \hbox (40.4582pt too wide) in paragraph at lines 695--697
+[]\TU/Tahoma(0)/m/n/10 ความรับผิดชอบต่อหน้าที่: ปฏิบัติงานผลิตน้ำประปาตามตารางเ
+วรที่ได้รับมอบหมายอย่างเต็มกำลังความสามารถและรอบคอบ 
+ []
+
+
+Overfull \hbox (196.64311pt too wide) in paragraph at lines 698--700
+[]\TU/Tahoma(0)/m/n/10 การคำนึงถึงประโยชน์ส่วนรวม: ยึดถือประโยชน์ของเพื่อนมนุษย
+์เป็นกิจที่หนึ่ง โดยมุ่งเน้นการผลิตน้ำที่สะอาดและเพียงพอต่อความต้องการของนักศึก
+ษาและบุคลากร 
+ []
+
+
+Overfull \hbox (199.21149pt too wide) in paragraph at lines 701--704
+[]\TU/Tahoma(0)/m/n/10 3.1.5 มาตรฐานความปลอดภัยและอาชีวอนามัยในการทำงาน การปฏิบ
+ัติงานในระบบผลิตน้ำประปาต้องมีแผนการดำเนินการด้านมาตรฐานความปลอดภัยในการทำงาน
+ []
+
+
+Overfull \hbox (43.90059pt too wide) in paragraph at lines 705--707
+[]\TU/Tahoma(0)/m/n/10 การจัดการสารเคมี: ต้องมีขั้นตอนการเก็บรักษาและใช้งานสารเ
+คมีที่ถูกต้องเพื่อป้องกันอันตรายต่อผู้ปฏิบัติงานและสิ่งแวดล้อม 
+ []
+
+
+Overfull \hbox (49.31076pt too wide) in paragraph at lines 710--712
+[]\TU/Tahoma(0)/m/n/10 การดำเนินงานตามคู่มือฉบับนี้ครอบคลุมภารกิจหลักของหน่วยปร
+ะปา ซึ่งประกอบด้วยขั้นตอนการปฏิบัติงานหลักและขั้นตอนรอง
+ []
+
+
+Overfull \hbox (59.93579pt too wide) in paragraph at lines 715--717
+[]\TU/Tahoma(0)/m/n/10 กระบวนการบำรุงรักษาระบบผลิตและอาคารสถานที่ แบ่งออกเป็น 4
+ ขั้นตอนสำคัญ เพื่อให้เครื่องจักรและอุปกรณ์พร้อมใช้งานตลอด
+ []
+
+
+Overfull \hbox (171.66264pt too wide) in paragraph at lines 721--724
+[]\TU/Tahoma(0)/m/n/10 การรับแผนการบำรุงรักษา: รับนโยบายและแผนการดำเนินงานจากแผ
+นพัฒนามหาวิทยาลัย และแผนปฏิบัติการประจำปีของกองกายภาพและสิ่งแวดล้อม
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 724--727
+[]\TU/Tahoma(0)/m/n/10 การดำเนินการตามแผนประจำ: ปฏิบัติงานบำรุงรักษาตามรอบระยะเ
+วลาที่กำหนดแน่นอน เช่น รายวัน
+ []
+
+
+Overfull \hbox (73.62715pt too wide) in paragraph at lines 733--736
+[]\TU/Tahoma(0)/m/n/10 การรับเรื่องและประสานงาน: รับเรื่องจากผู้ขอรับบริการและป
+ระสานงานเพื่อทำความเข้าใจความต้องการให้ตรงตามวัตถุประสงค์ 
+ []
+
+
+Overfull \hbox (128.41234pt too wide) in paragraph at lines 738--741
+[]\TU/Tahoma(0)/m/n/10 การพิจารณาความพร้อม: หากมีความพร้อม (วัสดุ/แรงงาน/เวลา) 
+ให้ดำเนินการทันที หากไม่พร้อมให้ดำเนินการจัดหา/จัดซื้อตามระเบียบพัสดุ
+ []
+
+
+Underfull \hbox (badness 4995) in paragraph at lines 761--765
+[]\TU/Tahoma(0)/m/n/10 การตรวจสอบเกณฑ์การผลิต: เริ่มกระบวนการผลิตทันทีเมื่อปริม
+าณน้ำใสในบ่อเก็บน้ำใสลดลงจนน้อยกว่า
+ []
+
+
+
+[10]
+Overfull \hbox (98.87617pt too wide) in paragraph at lines 784--787
+[]\TU/Tahoma(0)/m/n/10 การตรวจสอบคุณภาพน้ำ: น้ำที่ผ่านระบบกรองแล้วต้องได้รับการ
+ตรวจสอบคุณภาพให้ผ่านเกณฑ์มาตรฐานก่อนปล่อยลงสู่บ่อเก็บน้ำใส 
+ []
+
+
+Overfull \hbox (279.03407pt too wide) in paragraph at lines 787--790
+[]\TU/Tahoma(0)/m/n/10 กระบวนการปรับปรุงคุณภาพ (กรณีไม่ผ่าน): หากผลการตรวจสอบคุ
+ณภาพน้ำไม่ผ่านเกณฑ์ ต้องระงับการปล่อยน้ำและดำเนินการปรับปรุงคุณภาพใหม่จนกว่าจะผ
+่านเกณฑ์มาตรฐาน 
+ []
+
+
+Overfull \hbox (43.22191pt too wide) in paragraph at lines 790--793
+[]\TU/Tahoma(0)/m/n/10 การกักเก็บน้ำใส: รักษาระดับน้ำในบ่อเก็บน้ำใสให้ไม่น้อยกว
+่า 75 เปอร์เซ็นต์ อยู่เสมอเพื่อเตรียมพร้อมสำหรับการสูบจ่าย 
+ []
+
+
+Overfull \hbox (45.54121pt too wide) in paragraph at lines 793--795
+[]\TU/Tahoma(0)/m/n/10 การสูบจ่ายน้ำ: สูบน้ำจากบ่อเก็บน้ำใสขึ้นสู่ถังสูงเพื่อใช
+้แรงดันในการจ่ายน้ำให้แก่บุคลากรและนักศึกษาภายในวิทยาเขต 
+ []
+
+
+Overfull \hbox (62.80034pt too wide) in paragraph at lines 797--799
+[]\TU/Tahoma(0)/m/n/10 การสรุปผลประจำวัน: บันทึกปัญหาและอุปสรรคที่พบในแต่ละวัน 
+พร้อมทั้งรายงานปริมาณการจ่ายน้ำประปาประจำวันอย่างเป็นระบบ 
+ []
+
+
+Overfull \hbox (143.1861pt too wide) in paragraph at lines 802--805
+[]\TU/Tahoma(0)/m/n/10 เพื่อให้กระบวนการผลิตน้ำประปามีประสิทธิภาพสูงสุด น้ำประป
+ามีคุณภาพสม่ำเสมอตามมาตรฐาน และมีความปลอดภัยต่อทั้งผู้ปฏิบัติงานและผู้รับบริการ
+
+ []
+
+
+Overfull \hbox (13.32118pt too wide) in paragraph at lines 808--812
+[]\TU/Tahoma(0)/m/n/10 การวิเคราะห์จาร์เทส (Jar Test): เป็นขั้นตอนที่สำคัญที่สุ
+ดในการกำหนดปริมาณสารเคมีและระยะเวลาในการตกตะกอน
+ []
+
+
+Overfull \hbox (54.18219pt too wide) in paragraph at lines 808--812
+\TU/Tahoma(0)/m/n/10 ผู้ปฏิบัติงานต้องสังเกตลักษณะของตะกอนที่เกิดขึ้น หากตะกอนม
+ีขนาดเล็กหรือตกตัวช้าเกินไป ต้องปรับปรุงปริมาณสารเคมีทันที
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 813--816
+[]\TU/Tahoma(0)/m/n/10 ระดับน้ำในบ่อเก็บน้ำใส: เงื่อนไขวิกฤตที่ต้องเริ่มเดินระบ
+บผลิตคือเมื่อระดับน้ำน้อยกว่า 75% ของความจุบ่อ
+ []
+
+
+Overfull \hbox (196.70499pt too wide) in paragraph at lines 813--816
+\TU/Tahoma(0)/m/n/10 และต้องรักษาระดับน้ำให้ไม่น้อยกว่า 75% อยู่เสมอ เพื่อให้มี
+ความเพียงพอต่อการสูบจ่ายและรองรับความต้องการใช้น้ำที่อาจพุ่งสูงขึ้นอย่างกะทันหั
+นภายในวิทยาเขต 
+ []
+
+
+Overfull \hbox (126.55196pt too wide) in paragraph at lines 817--821
+[]\TU/Tahoma(0)/m/n/10 การตรวจสอบคุณภาพน้ำก่อนปล่อย: น้ำที่ผ่านระบบกรองต้องได้ร
+ับการตรวจสอบให้ผ่านเกณฑ์มาตรฐานกรมอนามัยก่อนปล่อยลงบ่อเก็บน้ำใสเสมอ
+ []
+
+
+Overfull \hbox (18.02823pt too wide) in paragraph at lines 817--821
+\TU/Tahoma(0)/m/n/10 หากพบความผิดปกติ เช่น น้ำมีความขุ่นหรือมีกลิ่นผิดปกติ ให้ร
+ะงับการปล่อยน้ำและดำเนินการปรับปรุงคุณภาพใหม่ทันที 
+ []
+
+
+Overfull \hbox (30.90254pt too wide) in paragraph at lines 824--828
+[]\TU/Tahoma(0)/m/n/10 ความพร้อมของเครื่องจักร: ต้องมีการตรวจสอบสภาพเครื่องจักร
+กลและเครื่องจ่ายสารเคมีให้อยู่ในสภาพพร้อมใช้งานตลอด
+ []
+
+
+Overfull \hbox (114.58423pt too wide) in paragraph at lines 824--828
+\TU/Tahoma(0)/m/n/10 24 ชั่วโมง ข้อสังเกตสำคัญคือเสียงที่ผิดปกติของปั๊มน้ำ หรือ
+การทำงานที่ติดขัดของเครื่องจ่ายสารเคมี ซึ่งอาจส่งผลให้คุณภาพน้ำไม่ได้มาตรฐาน 
+ []
+
+
+Overfull \hbox (101.71635pt too wide) in paragraph at lines 829--832
+[]\TU/Tahoma(0)/m/n/10 การล้างสารกรองน้ำ: ต้องดำเนินการตามแผนการล้างที่กำหนดไว้
+อย่างเคร่งครัด เพื่อป้องกันการอุดตันและการสะสมของสิ่งสกปรกในถังกรอง
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 835--839
+[]\TU/Tahoma(0)/m/n/10 การจัดการสารเคมี: ผู้ปฏิบัติงานต้องคำนึงถึงมาตรฐานความปล
+อดภัยในการทำงานกับสารเคมี เช่น สารส้ม
+ []
+
+
+Overfull \hbox (101.71149pt too wide) in paragraph at lines 835--839
+\TU/Tahoma(0)/m/n/10 และคลอรีน ต้องใช้อุปกรณ์ป้องกันอันตรายส่วนบุคคลที่เหมาะสม 
+และจัดเก็บสารเคมีในที่ปลอดภัยตามหลักความปลอดภัยด้านห้องปฏิบัติการ
+ []
+
+
+Overfull \hbox (121.97514pt too wide) in paragraph at lines 846--849
+[]\TU/Tahoma(0)/m/n/10 การประสานงานเมื่อเกิดปัญหา: ในกรณีที่ระบบขัดข้องหรือคุณภ
+าพน้ำไม่ผ่านเกณฑ์ ต้องรีบประสานงานกับผู้บังคับบัญชาและหน่วยงานที่เกี่ยวข้อง
+ []
+
+
+Overfull \hbox (221.02953pt too wide) in paragraph at lines 850--852
+[]\TU/Tahoma(0)/m/n/10 การบันทึกข้อมูล: ต้องบันทึกปัญหา อุปสรรค และปริมาณการจ่า
+ยน้ำประจำวันอย่างละเอียด เพื่อใช้เป็นฐานข้อมูลในการวิเคราะห์แนวโน้มและวางแผนปรั
+บปรุงงานในอนาคต 
+ []
+
+
+Overfull \hbox (14.1301pt too wide) in paragraph at lines 855--859
+\TU/Tahoma(0)/m/n/10 เพื่อให้ผู้ปฏิบัติงานมีความรอบรู้และสามารถปฏิบัติงานได้อย่
+างมีคุณภาพตามหลักวิชาการ โดยครอบคลุมประเด็นสำคัญ
+ []
+
+
+Overfull \hbox (50.37848pt too wide) in paragraph at lines 860--863
+[]\TU/Tahoma(0)/m/n/10 3.4.1 แนวคิดเกี่ยวกับกระบวนการผลิตและปรับปรุงคุณภาพน้ำ เ
+พื่อให้การผลิตน้ำประปาจากน้ำบาดาลได้มาตรฐานตามที่กำหนด
+ []
+
+
+Overfull \hbox (205.41429pt too wide) in paragraph at lines 864--866
+[]\TU/Tahoma(0)/m/n/10 ทฤษฎีการตกตะกอน: ศึกษาเกี่ยวกับปฏิกิริยาทางเคมีในการใช้ส
+ารเคมี (เช่น สารส้ม) เพื่อทำให้สิ่งสกปรกในน้ำดิบรวมตัวเป็นตะกอนขนาดใหญ่และตกตะก
+อนได้ง่ายขึ้น 
+ []
+
+
+Overfull \hbox (157.42274pt too wide) in paragraph at lines 867--870
+[]\TU/Tahoma(0)/m/n/10 แนวคิดการวิเคราะห์จาร์เทส (Jar Test): เป็นเครื่องมือสำคั
+ญในงานวิศวกรรมประปาเพื่อหาปริมาณสารเคมีและระยะเวลาที่เหมาะสมที่สุดในกระบวนการผล
+ิต
+ []
+
+
+Overfull \hbox (30.12456pt too wide) in paragraph at lines 871--873
+[]\TU/Tahoma(0)/m/n/10 ทฤษฎีการกรอง: ศึกษาประสิทธิภาพของสารกรองประเภทต่างๆ ในกา
+รดักจับตะกอนขนาดเล็กที่หลุดรอดจากบ่อตกตะกอน 
+ []
+
+
+Overfull \hbox (117.85405pt too wide) in paragraph at lines 874--876
+[]\TU/Tahoma(0)/m/n/10 แนวคิดการฆ่าเชื้อโรค: ศึกษาการใช้คลอรีนในปริมาณที่เหมาะส
+มเพื่อกำจัดเชื้อโรค โดยต้องคำนึงถึงค่าคลอรีนอิสระคงเหลือตามเกณฑ์มาตรฐาน 
+ []
+
+
+
+[11]
+Overfull \hbox (34.31891pt too wide) in paragraph at lines 877--879
+[]\TU/Tahoma(0)/m/n/10 3.4.2 มาตรฐานและเกณฑ์อ้างอิงที่เกี่ยวข้อง การทบทวนมาตรฐา
+นช่วยให้งานมีทิศทางที่ถูกต้องและอ้างอิงได้ในระดับสากล 
+ []
+
+
+Overfull \hbox (26.64746pt too wide) in paragraph at lines 880--882
+[]\TU/Tahoma(0)/m/n/10 เกณฑ์มาตรฐานคุณภาพน้ำประปาดื่มได้ กรมอนามัย พ.ศ. 2563: เ
+พื่อใช้เป็นฐานในการตรวจวัดผลสัมฤทธิ์ของการผลิตน้ำ 
+ []
+
+Missing character: There is no  in font Tahoma/OT:script=latn;language=dflt;ma
+pping=tex-text;!
+Missing character: There is no  in font Tahoma/OT:script=latn;language=dflt;ma
+pping=tex-text;!
+Missing character: There is no  in font Tahoma/OT:script=latn;language=dflt;ma
+pping=tex-text;!
+
+Overfull \hbox (294.93414pt too wide) in paragraph at lines 883--886
+[]\TU/Tahoma(0)/m/n/10 ประกาศกระทรวงทรัพยากรธรรมชาติและสิ่งแวดล้อม เรื่อง กำหนด
+หลักเกณฑและมาตรการในทางวิชาการสำหรับการปองกันด้านสาธารณสุขและการปองกันในเรื่
+องสิ่งแวดล้อมเป็นพิษ
+ []
+
+
+Overfull \hbox (24.7753pt too wide) in paragraph at lines 887--891
+\TU/Tahoma(0)/m/n/10 คู่มือนี้ประยุกต์ใช้แนวคิด PAYANA for Staff (จรงค์ศักดิ์ พ
+ุมนวน และคณะ, 2566) และการถอดบทเรียนจากปัญหาหน้างาน
+ []
+
+
+Overfull \hbox (48.71504pt too wide) in paragraph at lines 892--896
+[]\TU/Tahoma(0)/m/n/10 การจัดการองค์ความรู้: การนำองค์ความรู้จากประสบการณ์การทำ
+งานของบุคลากรมาจัดทำเป็นมาตรฐานการปฏิบัติงานหรือคู่มือ
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 892--896
+\TU/Tahoma(0)/m/n/10 เพื่อให้สามารถถ่ายทอดและใช้ประโยชน์ในองค์กรได้อย่างต่อเนื่
+อง เพื่อให้บุคลากรสามารถทำงานแทนกันได้
+ []
+
+
+Overfull \hbox (117.97127pt too wide) in paragraph at lines 897--900
+[]\TU/Tahoma(0)/m/n/10 การวิเคราะห์งานเชิงระบบ: การมองภาพรวมตั้งแต่ต้นน้ำ (น้ำด
+ิบ) จนถึงปลายน้ำ (ผู้รับบริการ) เพื่อหาทางเลือกและแนวทางการตัดสินใจที่ทันสมัย
+ []
+
+
+Overfull \hbox (25.09688pt too wide) in paragraph at lines 903--905
+[]\TU/Tahoma(0)/m/n/10 การศึกษาสถิติการใช้น้ำ: ทบทวนข้อมูลย้อนหลังเพื่อวิเคราะห
+์แนวโน้มความต้องการใช้น้ำในอนาคตของวิทยาเขตปัตตานี 
+ []
+
+
+Overfull \hbox (21.47221pt too wide) in paragraph at lines 906--908
+[]\TU/Tahoma(0)/m/n/10 งานวิจัยด้านประสิทธิภาพสารเคมี: ศึกษาผลการวิจัยเกี่ยวกับ
+การใช้สารเคมีชนิดใหม่ๆ หรือเทคโนโลยีการกรองที่ทันสมัย
+ []
+
+
+Overfull \hbox (6.65619pt too wide) in paragraph at lines 913--929
+[]\TU/Tahoma(0)/m/n/10 บทที่ 4 เทคนิคในการปฏิบัติงาน ของคู่มือปฏิบัติงาน เรื่อง
+ “การจัดการการผลิตน้ำประปา มหาวิทยาลัยสงขลานครินทร์
+ []
+
+
+Overfull \hbox (255.99698pt too wide) in paragraph at lines 913--929
+\TU/Tahoma(0)/m/n/10 วิทยาเขตปัตตานี” ฉบับนี้ ถือเป็นหัวใจสำคัญของคู่มือปฏิบัติ
+งาน โดยมีวัตถุประสงค์เพื่อถ่ายทอดรายละเอียดการปฏิบัติงานและเทคนิคเฉพาะตัวจากประ
+สบการณ์จริงของผู้ปฏิบัติงาน
+ []
+
+
+Overfull \hbox (5.05457pt too wide) in paragraph at lines 913--929
+\TU/Tahoma(0)/m/n/10 เพื่อให้บุคลากรในหน่วยงานหรือผู้ที่ได้รับมอบหมายสามารถใช้เ
+ป็นแนวทางในการดำเนินงานที่เป็นมาตรฐานเดียวกัน
+ []
+
+
+Overfull \hbox (56.9426pt too wide) in paragraph at lines 913--929
+\TU/Tahoma(0)/m/n/10 และสามารถปฏิบัติงานแทนกันได้อย่างมีประสิทธิภาพ เนื้อหาภายใ
+นบทนี้จะนำเสนอรายละเอียดการดำเนินงานอย่างเป็นระบบผ่าน
+ []
+
+
+Overfull \hbox (7.17174pt too wide) in paragraph at lines 913--929
+\TU/Tahoma(0)/m/n/10 4 หัวข้อสำคัญ ได้แก่ 1. กิจกรรมหรือแผนการปฏิบัติงาน/กลยุทธ
+์: ซึ่งจะอธิบายถึงเป้าหมายและตัวชี้วัดการปฏิบัติงาน
+ []
+
+
+Overfull \hbox (84.96289pt too wide) in paragraph at lines 913--929
+\TU/Tahoma(0)/m/n/10 เพื่อให้กระบวนการผลิตน้ำประปาบรรลุผลสำเร็จตามพันธกิจของหน่
+วยงาน, 2. ขั้นตอนการปฏิบัติงาน: นำเสนอผ่านแผนผังการปฏิบัติงาน
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 913--929
+\TU/Tahoma(0)/m/n/10 (Flow Chart) และรายละเอียดการทำงานเชิงบรรยายที่ครอบคลุมทุก
+กระบวนการ ตั้งแต่การรับเกณฑ์การผลิต
+ []
+
+
+Overfull \hbox (34.897pt too wide) in paragraph at lines 913--929
+\TU/Tahoma(0)/m/n/10 การปรับปรุงคุณภาพน้ำดิบ ไปจนถึงการสูบจ่ายและการบำรุงรักษาเ
+ครื่องจักร, 3. วิธีการติดตามและประเมินผลการปฏิบัติงาน:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 913--929
+\TU/Tahoma(0)/m/n/10 เพื่อตรวจสอบความถูกต้องและประสิทธิภาพในการปฏิบัติงานให้สอด
+คล้องกับเป้าหมายที่กำหนดไว้ และ 4.
+ []
+
+
+Overfull \hbox (9.0243pt too wide) in paragraph at lines 913--929
+\TU/Tahoma(0)/m/n/10 จรรยาบรรณ คุณธรรม และจริยธรรมในการปฏิบัติงาน: เพื่อให้ผู้ป
+ฏิบัติงานยึดถือหลักการประพฤติปฏิบัติที่ถูกต้องดีงาม
+ []
+
+
+Overfull \hbox (100.85373pt too wide) in paragraph at lines 932--943
+[]\TU/Tahoma(0)/m/n/10 การกำหนดกิจกรรมและแผนปฏิบัติงานสำหรับการจัดการการผลิตน้ำ
+ประปา ได้พัฒนาขึ้นจากการวิเคราะห์กระบวนการทำงานของหน่วยประปา
+ []
+
+
+Overfull \hbox (3.19586pt too wide) in paragraph at lines 932--943
+\TU/Tahoma(0)/m/n/10 โดยอาศัยข้อมูลจากแผนผังการปฏิบัติงาน (Flowchart) ประกอบกับ
+หลักการบริหารจัดการตามแนวทางของโครงการ
+ []
+
+
+Overfull \hbox (22.60565pt too wide) in paragraph at lines 932--943
+\TU/Tahoma(0)/m/n/10 PAYANA ซึ่งมุ่งเน้นการพัฒนาระบบงานให้มีประสิทธิภาพอย่างต่อ
+เนื่อง ทั้งในมิติของ งานประจำ และการดำเนินงานเชิงรุก
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 932--943
+\TU/Tahoma(0)/m/n/10 แนวคิดดังกล่าวมีเป้าหมายเพื่อให้ระบบผลิตน้ำประปาของมหาวิทย
+าลัยสามารถดำเนินงานได้อย่างมีเสถียรภาพ
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 932--943
+\TU/Tahoma(0)/m/n/10 มีคุณภาพตามมาตรฐาน และรองรับความต้องการใช้น้ำภายในวิทยาเขต
+ได้อย่างต่อเนื่องตลอด 24 ชั่วโมง
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 932--943
+\TU/Tahoma(0)/m/n/10 โดยกิจกรรมหลักของหน่วยประปาถูกแบ่งออกเป็น 2 ด้านสำคัญ ได้แ
+ก่ แผนด้านการบำรุงรักษาระบบผลิตน้ำ
+ []
+
+
+Overfull \hbox (145.76422pt too wide) in paragraph at lines 946--949
+[]\TU/Tahoma(0)/m/n/10 การบำรุงรักษาระบบผลิตน้ำประปาเป็นกระบวนการสำคัญที่ช่วยให
+้เครื่องจักร อุปกรณ์ และระบบจ่ายน้ำสามารถทำงานได้อย่างมีประสิทธิภาพและต่อเนื่อง
+
+ []
+
+
+Overfull \hbox (188.5751pt too wide) in paragraph at lines 950--953
+[]\TU/Tahoma(0)/m/n/10 เป้าหมายหลักของแผนบำรุงรักษา คือ การรักษาความพร้อมใช้งาน
+ของระบบผลิตน้ำให้อยู่ในระดับสูงสุด และลดโอกาสการหยุดทำงานของเครื่องจักรโดยไม่คา
+ดคิด 
+ []
+
+
+Overfull \hbox (12.8047pt too wide) in paragraph at lines 954--967
+[]\TU/Tahoma(0)/m/n/10 กิจกรรมสำคัญประกอบด้วย 1. การวางแผนบำรุงรักษาเชิงป้องกัน
+ คือ กำหนดแผนการตรวจสอบและบำรุงรักษาอุปกรณ์
+ []
+
+
+Underfull \hbox (badness 4686) in paragraph at lines 954--967
+\TU/Tahoma(0)/m/n/10 เช่น เครื่องสูบน้ำ เครื่องจ่ายสารเคมี ระบบท่อ และระบบไฟฟ้า
+ โดยจัดทำตารางการตรวจสอบในระดับรายวัน
+ []
+
+
+Overfull \hbox (3.15791pt too wide) in paragraph at lines 954--967
+\TU/Tahoma(0)/m/n/10 รายสัปดาห์ รายเดือน และรายปี เพื่อให้เกิดการดูแลระบบอย่างเ
+ป็นระบบ, 2. การดำเนินการตรวจสอบตามแผนประจำ
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 954--967
+\TU/Tahoma(0)/m/n/10 คือ ผู้ปฏิบัติงานดำเนินการตรวจสอบสภาพการทำงานของอุปกรณ์ในร
+ะบบผลิตน้ำตามตารางเวรปฏิบัติงาน เช่น
+ []
+
+
+Overfull \hbox (245.09692pt too wide) in paragraph at lines 954--967
+\TU/Tahoma(0)/m/n/10 การตรวจสอบแรงดันน้ำ สภาพปั๊ม การทำงานของเครื่องจ่ายสารเคมี
+ และการรั่วซึมของระบบท่อ พร้อมทั้งบันทึกข้อมูลเพื่อใช้ในการติดตามและวิเคราะห์สภ
+าพการทำงานของระบบ
+ []
+
+
+Overfull \hbox (8.28322pt too wide) in paragraph at lines 954--967
+\TU/Tahoma(0)/m/n/10 และ 3. การจัดการเหตุขัดข้องหรือการบำรุงรักษาเฉพาะกิจ คือ ใ
+นกรณีที่เกิดความเสียหายหรือความผิดปกติของระบบ
+ []
+
+
+Underfull \hbox (badness 5091) in paragraph at lines 954--967
+\TU/Tahoma(0)/m/n/10 ผู้ปฏิบัติงานต้องดำเนินการประสานงานเพื่อจัดสรรทรัพยากรที่จ
+ำเป็น เช่น แรงงาน เครื่องมือ และวัสดุอุปกรณ์
+ []
+
+
+
+[12]
+Overfull \hbox (85.85864pt too wide) in paragraph at lines 968--971
+[]\TU/Tahoma(0)/m/n/10 ตัวชี้วัดความสำเร็จของแผนบำรุงรักษา ได้แก่ ระบบผลิตน้ำสา
+มารถใช้งานได้อย่างต่อเนื่อง, ลดจำนวนเหตุขัดข้องของเครื่องจักรนอกแผน
+ []
+
+
+Overfull \hbox (26.39491pt too wide) in paragraph at lines 985--986
+ []\TU/Tahoma(0)/b/n/10 ขั้นตอนการดำเนินงาน 
+ []
+
+
+Overfull \hbox (28.35612pt too wide) in paragraph at lines 989--990
+ []\TU/Tahoma(0)/b/n/10 ความถี่การดำเนินงาน 
+ []
+
+
+Overfull \hbox (19.48573pt too wide) in paragraph at lines 997--997
+[]|\TU/Tahoma(0)/m/n/10 การวางแผนบำรุงรักษา|  
+ []
+
+
+Overfull \hbox (45.26923pt too wide) in paragraph at lines 998--999
+[]|\TU/Tahoma(0)/m/n/10 มีแผนบำรุงรักษาประจำปีครบถ้วน|  
+ []
+
+
+Overfull \hbox (23.2455pt too wide) in paragraph at lines 999--999
+[]|\TU/Tahoma(0)/m/n/10 การตรวจสอบเครื่องจักร|  
+ []
+
+
+Overfull \hbox (34.85683pt too wide) in paragraph at lines 1001--1001
+[]|\TU/Tahoma(0)/m/n/10 การตรวจสอบระบบสารเคมี|  
+ []
+
+
+Overfull \hbox (137.06717pt too wide) in paragraph at lines 1002--1002
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบการทำงานของเครื่องจ่ายสารเคมีและปริมาณสารเคมีคงเ
+หลือ|  
+ []
+
+
+Overfull \hbox (47.10028pt too wide) in paragraph at lines 1003--1004
+[]|\TU/Tahoma(0)/m/n/10 ระบบจ่ายสารเคมีทำงานสม่ำเสมอ|  
+ []
+
+
+Overfull \hbox (20.04726pt too wide) in paragraph at lines 1004--1004
+[]|\TU/Tahoma(0)/m/n/10 การบำรุงรักษาตามรอบ|  
+ []
+
+
+Overfull \hbox (45.88934pt too wide) in paragraph at lines 1005--1006
+[]|\TU/Tahoma(0)/m/n/10 ระบบมีประสิทธิภาพการทำงานสูง|  
+ []
+
+
+Overfull \hbox (12.18105pt too wide) in paragraph at lines 1006--1006
+[]|\TU/Tahoma(0)/m/n/10 การแก้ไขเหตุขัดข้อง|  
+ []
+
+
+Overfull \hbox (20.27518pt too wide) in paragraph at lines 1006--1006
+[]|\TU/Tahoma(0)/m/n/10 ดำเนินการซ่อมแซมเมื่อเกิดความเสียหาย|  
+ []
+
+
+Overfull \hbox (23.58954pt too wide) in paragraph at lines 1007--1008
+[]|\TU/Tahoma(0)/m/n/10 ระยะเวลาแก้ไขปัญหาลดลง|  
+ []
+
+
+Overfull \hbox (165.28406pt too wide) in paragraph at lines 1013--1015
+[]\TU/Tahoma(0)/m/n/10 การผลิตน้ำประปาของหน่วยประปามีเป้าหมายเพื่อจัดหาน้ำที่มี
+คุณภาพตามมาตรฐานสุขาภิบาลและมีปริมาณเพียงพอต่อความต้องการใช้งานภายในวิทยาเขต
+ []
+
+
+Overfull \hbox (135.6503pt too wide) in paragraph at lines 1016--1027
+[]\TU/Tahoma(0)/m/n/10 กิจกรรมหลักของแผนการผลิตน้ำประปา ประกอบด้วย การติดตามควา
+มต้องการใช้น้ำ ผู้ปฏิบัติงานต้องตรวจสอบระดับน้ำในบ่อเก็บน้ำใสอย่างสม่ำเสมอ
+ []
+
+
+Overfull \hbox (50.96321pt too wide) in paragraph at lines 1016--1027
+\TU/Tahoma(0)/m/n/10 เพื่อประเมินปริมาณน้ำสำรอง หากระดับน้ำต่ำกว่าค่าที่กำหนดต้
+องเริ่มกระบวนการผลิตน้ำทันที เพื่อให้มีน้ำเพียงพอต่อการใช้งาน,
+ []
+
+
+Underfull \hbox (badness 3557) in paragraph at lines 1016--1027
+\TU/Tahoma(0)/m/n/10 การปรับปรุงคุณภาพน้ำดิบ ดำเนินการทดสอบ Jar Test เพื่อกำหนด
+ปริมาณสารเคมีที่เหมาะสมก่อนใช้ในระบบ
+ []
+
+
+Overfull \hbox (79.5126pt too wide) in paragraph at lines 1016--1027
+\TU/Tahoma(0)/m/n/10 ช่วยเพิ่มประสิทธิภาพการตกตะกอนและลดการใช้สารเคมีเกินความจำ
+เป็น, การควบคุมคุณภาพน้ำประปา ก่อนจ่ายน้ำเข้าสู่ระบบจำหน่าย
+ []
+
+
+Overfull \hbox (3.76553pt too wide) in paragraph at lines 1016--1027
+\TU/Tahoma(0)/m/n/10 ต้องตรวจสอบค่าคุณภาพน้ำ เช่น ความขุ่นและค่าคลอรีนอิสระคงเห
+ลือ เพื่อให้เป็นไปตามมาตรฐานคุณภาพน้ำประปา
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1016--1027
+\TU/Tahoma(0)/m/n/10 และการสรุปผลและปรับปรุงกระบวนการผลิต รวบรวมข้อมูลการผลิตน้
+ำ สถิติการใช้น้ำ และปัญหาที่เกิดขึ้น
+ []
+
+
+Overfull \hbox (151.18091pt too wide) in paragraph at lines 1028--1031
+[]\TU/Tahoma(0)/m/n/10 ตัวชี้วัดความสำเร็จของแผนการผลิต ได้แก่ คุณภาพน้ำประปาเป
+็นไปตามมาตรฐานที่กำหนด, มีปริมาณน้ำเพียงพอต่อความต้องการใช้งานภายในวิทยาเขต
+ []
+
+
+Overfull \hbox (16.79843pt too wide) in paragraph at lines 1045--1046
+ []\TU/Tahoma(0)/b/n/10 ขั้นตอนการดำเนินงาน 
+ []
+
+
+Overfull \hbox (1.54688pt too wide) in paragraph at lines 1049--1050
+ []\TU/Tahoma(0)/b/n/10 เครื่องมือ/วิธีการ 
+ []
+
+
+Overfull \hbox (7.80635pt too wide) in paragraph at lines 1057--1057
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบระดับน้ำในบ่อเก็บน้ำใส|  
+ []
+
+
+Overfull \hbox (4.1103pt too wide) in paragraph at lines 1058--1059
+[]|\TU/Tahoma(0)/m/n/10 ระดับน้ำสำรองไม่ต่ำกว่า 
+ []
+
+
+Overfull \hbox (27.62569pt too wide) in paragraph at lines 1059--1059
+[]|\TU/Tahoma(0)/m/n/10 เริ่มเดินระบบผลิตน้ำเมื่อระดับน้ำลดลง|  
+ []
+
+
+Overfull \hbox (0.85352pt too wide) in paragraph at lines 1059--1059
+[]|\TU/Tahoma(0)/m/n/10 ระบบควบคุมปั๊มน้ำ|  
+ []
+
+
+Overfull \hbox (8.42671pt too wide) in paragraph at lines 1060--1061
+[]|\TU/Tahoma(0)/m/n/10 ระบบผลิตทำงานทันเวลา|  
+ []
+
+
+Overfull \hbox (22.66269pt too wide) in paragraph at lines 1061--1061
+[]|\TU/Tahoma(0)/m/n/10 การปรับปรุงคุณภาพน้ำดิบ|  
+ []
+
+
+Overfull \hbox (9.72041pt too wide) in paragraph at lines 1061--1061
+\TU/Tahoma(0)/m/n/10 เพื่อหาปริมาณสารเคมีที่เหมาะสม|  
+ []
+
+
+Overfull \hbox (21.76656pt too wide) in paragraph at lines 1062--1063
+[]|\TU/Tahoma(0)/m/n/10 การตกตะกอนมีประสิทธิภาพ|  
+ []
+
+
+Overfull \hbox (7.25253pt too wide) in paragraph at lines 1063--1063
+[]|\TU/Tahoma(0)/m/n/10 การควบคุมคุณภาพน้ำ|  
+ []
+
+
+Overfull \hbox (26.92256pt too wide) in paragraph at lines 1063--1063
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบค่าความขุ่นและคลอรีนอิสระ|  
+ []
+
+
+Overfull \hbox (6.20996pt too wide) in paragraph at lines 1063--1063
+[]|\TU/Tahoma(0)/m/n/10 เครื่องวัดคุณภาพน้ำ|  
+ []
+
+
+Overfull \hbox (6.95699pt too wide) in paragraph at lines 1064--1065
+[]|\TU/Tahoma(0)/m/n/10 น้ำผ่านมาตรฐานคุณภาพ|  
+ []
+
+
+Overfull \hbox (2.93613pt too wide) in paragraph at lines 1065--1065
+[]|\TU/Tahoma(0)/m/n/10 การจ่ายน้ำเข้าสู่ระบบ|  
+ []
+
+
+Overfull \hbox (46.3415pt too wide) in paragraph at lines 1065--1065
+[]|\TU/Tahoma(0)/m/n/10 ปล่อยน้ำจากบ่อเก็บน้ำใสเข้าสู่ระบบจ่ายน้ำ|  
+ []
+
+
+Overfull \hbox (23.15816pt too wide) in paragraph at lines 1066--1067
+[]|\TU/Tahoma(0)/m/n/10 น้ำจ่ายเพียงพอต่อการใช้งาน|  
+ []
+
+
+Overfull \hbox (20.70956pt too wide) in paragraph at lines 1067--1067
+[]|\TU/Tahoma(0)/m/n/10 การสรุปผลการดำเนินงาน|  
+ []
+
+
+Overfull \hbox (22.51826pt too wide) in paragraph at lines 1067--1067
+[]|\TU/Tahoma(0)/m/n/10 วิเคราะห์ข้อมูลการผลิตและการใช้น้ำ|  
+ []
+
+
+Overfull \hbox (4.62793pt too wide) in paragraph at lines 1067--1068
+[]|\TU/Tahoma(0)/m/n/10 รายงานประจำเดือน|  
+ []
+
+
+Overfull \hbox (2.78706pt too wide) in paragraph at lines 1068--1069
+[]|\TU/Tahoma(0)/m/n/10 มีข้อมูลเพื่อพัฒนาระบบ|  
+ []
+
+
+Overfull \hbox (61.82379pt too wide) in paragraph at lines 1072--1081
+[]\TU/Tahoma(0)/m/n/10 เพื่อให้การดำเนินงานผลิตน้ำประปามีความต่อเนื่อง มีประสิท
+ธิภาพ และสามารถควบคุมคุณภาพน้ำให้เป็นไปตามมาตรฐานที่กำหนด
+ []
+
+
+Underfull \hbox (badness 2443) in paragraph at lines 1072--1081
+\TU/Tahoma(0)/m/n/10 การบริหารจัดการระบบผลิตน้ำจำเป็นต้องอาศัยทั้ง การบำรุงรักษ
+าเครื่องจักรและอุปกรณ์อย่างเป็นระบบ ควบคู่กับ
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1072--1081
+\TU/Tahoma(0)/m/n/10 การควบคุมและตรวจสอบคุณภาพน้ำอย่างสม่ำเสมอ เนื่องจากกระบวนก
+ารผลิตน้ำประปาประกอบด้วยเครื่องจักร
+ []
+
+
+Overfull \hbox (19.90973pt too wide) in paragraph at lines 1072--1081
+\TU/Tahoma(0)/m/n/10 อุปกรณ์ และระบบควบคุมหลายส่วนที่ทำงานเชื่อมโยงกัน หากอุปกร
+ณ์ส่วนใดส่วนหนึ่งเกิดความชำรุดหรือทำงานผิดปกติ
+ []
+
+
+Overfull \hbox (211.565pt too wide) in paragraph at lines 1082--1088
+[]\TU/Tahoma(0)/m/n/10 ดังนั้น หน่วยประปาจึงกำหนดแนวทางการดำเนินงานด้านการบำรุง
+รักษาเชิงป้องกัน เพื่อให้เครื่องจักรและอุปกรณ์ในระบบผลิตน้ำสามารถทำงานได้อย่างเ
+ต็มประสิทธิภาพ
+ []
+
+
+Overfull \hbox (173.81271pt too wide) in paragraph at lines 1082--1088
+\TU/Tahoma(0)/m/n/10 ลดโอกาสการเกิดเหตุขัดข้องที่อาจทำให้การผลิตน้ำหยุดชะงัก พร
+้อมทั้งกำหนดระบบการตรวจสอบและควบคุมคุณภาพน้ำในแต่ละขั้นตอนของกระบวนการผลิต
+ []
+
+
+Overfull \hbox (227.54318pt too wide) in paragraph at lines 1082--1088
+\TU/Tahoma(0)/m/n/10 เพื่อให้มั่นใจว่าน้ำประปาที่ผลิตได้มีคุณภาพเป็นไปตามเกณฑ์ม
+าตรฐานด้านสาธารณสุข และมีความปลอดภัยต่อการอุปโภคบริโภคของบุคลากรและนักศึกษาภายใ
+นวิทยาเขต 
+ []
+
+
+Overfull \hbox (11.56503pt too wide) in paragraph at lines 1089--1093
+[]\TU/Tahoma(0)/m/n/10 ในการนี้ จึงได้จัดทำ แผนบำรุงรักษาเครื่องจักรระบบผลิตน้ำ
+ (ดังแสดงในตารางที่ 3) เพื่อกำหนดแนวทางการตรวจสอบ
+ []
+
+
+Overfull \hbox (22.86548pt too wide) in paragraph at lines 1089--1093
+\TU/Tahoma(0)/m/n/10 บำรุงรักษา และซ่อมแซมเครื่องจักรตามระยะเวลาที่เหมาะสม และ 
+แผนการควบคุมคุณภาพน้ำประปา (ดังแสดงในตารางที่
+ []
+
+
+Overfull \hbox (5.1258pt too wide) in paragraph at lines 1108--1109
+ []\TU/Tahoma(0)/b/n/10 อุปกรณ์/เครื่องจักร 
+ []
+
+
+Overfull \hbox (97.3673pt too wide) in paragraph at lines 1123--1123
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบสภาพการทำงานและบันทึกค่าแรงดัน|  
+ []
+
+
+Overfull \hbox (71.65929pt too wide) in paragraph at lines 1125--1125
+[]|\TU/Tahoma(0)/m/n/10 ทำความสะอาดและตรวจสอบการสึกหรอ|  
+ []
+
+
+Overfull \hbox (86.86101pt too wide) in paragraph at lines 1126--1126
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบการทำงานของมอเตอร์และใบพัด|  
+ []
+
+
+Overfull \hbox (65.24327pt too wide) in paragraph at lines 1127--1127
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบความเร็วรอบและสภาพใบพัด|  
+ []
+
+
+Overfull \hbox (37.92058pt too wide) in paragraph at lines 1128--1128
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบอัตราการจ่ายสารเคมี|  
+ []
+
+
+Overfull \hbox (64.62315pt too wide) in paragraph at lines 1129--1129
+[]|\TU/Tahoma(0)/m/n/10 ปรับตั้งปริมาณการจ่ายตามค่าที่กำหนด|  
+ []
+
+
+Overfull \hbox (67.67644pt too wide) in paragraph at lines 1130--1130
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบการรั่วซึมและแรงดันในระบบ|  
+ []
+
+
+Overfull \hbox (53.30968pt too wide) in paragraph at lines 1131--1131
+[]|\TU/Tahoma(0)/m/n/10 สำรวจแนวท่อและบันทึกค่าความดัน|  
+ []
+
+
+Overfull \hbox (38.08171pt too wide) in paragraph at lines 1132--1132
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบการสะสมของตะกอน|  
+ []
+
+
+Overfull \hbox (6.4005pt too wide) in paragraph at lines 1132--1132
+[]|\TU/Tahoma(0)/m/n/10 ล้างบ่อและกำจัดตะกอน|  
+ []
+
+
+Overfull \hbox (42.75945pt too wide) in paragraph at lines 1134--1134
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบประสิทธิภาพการกรอง|  
+ []
+
+
+Overfull \hbox (1.70511pt too wide) in paragraph at lines 1135--1135
+[]|\TU/Tahoma(0)/m/n/10 รายสัปดาห์|  
+ []
+
+
+Overfull \hbox (85.26433pt too wide) in paragraph at lines 1136--1136
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบสภาพโครงสร้างและความสะอาด|  
+ []
+
+
+Overfull \hbox (9.1544pt too wide) in paragraph at lines 1136--1136
+[]|\TU/Tahoma(0)/m/n/10 ทำความสะอาดถังเก็บน้ำ|  
+ []
+
+
+Overfull \hbox (15.79962pt too wide) in paragraph at lines 1138--1138
+[]|\TU/Tahoma(0)/m/n/10 ระบบไฟฟ้าและตู้ควบคุม|  
+ []
+
+
+Overfull \hbox (50.88933pt too wide) in paragraph at lines 1138--1138
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบระบบควบคุมและสายไฟ|  
+ []
+
+
+Overfull \hbox (70.3751pt too wide) in paragraph at lines 1139--1139
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบความปลอดภัยของระบบไฟฟ้า|  
+ []
+
+
+
+[13]
+Overfull \hbox (39.13104pt too wide) in paragraph at lines 1158--1159
+ []\TU/Tahoma(0)/b/n/10 รายการตรวจสอบคุณภาพน้ำ 
+ []
+
+
+Overfull \hbox (23.47227pt too wide) in paragraph at lines 1160--1161
+ []\TU/Tahoma(0)/b/n/10 ค่าเกณฑ์มาตรฐาน 
+ []
+
+
+Overfull \hbox (30.7498pt too wide) in paragraph at lines 1164--1165
+ []\TU/Tahoma(0)/b/n/10 ความถี่ในการตรวจ 
+ []
+
+
+Overfull \hbox (49.32309pt too wide) in paragraph at lines 1178--1178
+[]|\TU/Tahoma(0)/m/n/10 การตรวจสอบด้วยสายตา/เครื่องมือ|  
+ []
+
+
+Overfull \hbox (38.96176pt too wide) in paragraph at lines 1180--1180
+[]|\TU/Tahoma(0)/m/n/10 การตรวจสอบทางประสาทสัมผัส|  
+ []
+
+
+Overfull \hbox (28.02914pt too wide) in paragraph at lines 1182--1182
+[]|\TU/Tahoma(0)/m/n/10 การวิเคราะห์ในห้องปฏิบัติการ|  
+ []
+
+
+Overfull \hbox (8.49301pt too wide) in paragraph at lines 1184--1184
+[]|\TU/Tahoma(0)/m/n/10 การตรวจทางจุลชีววิทยา|  
+ []
+
+
+Overfull \hbox (101.27527pt too wide) in paragraph at lines 1189--1197
+[]\TU/Tahoma(0)/m/n/10 การบริหารจัดการระบบผลิตน้ำประปาของมหาวิทยาลัยต้องคำนึงถึ
+งความสมดุลระหว่างกำลังการผลิตและความต้องการใช้น้ำภายในวิทยาเขต
+ []
+
+
+Overfull \hbox (189.78116pt too wide) in paragraph at lines 1189--1197
+\TU/Tahoma(0)/m/n/10 เพื่อให้สามารถจัดสรรน้ำได้อย่างเพียงพอ มีประสิทธิภาพ และให
+้บริการได้อย่างต่อเนื่อง การวิเคราะห์กำลังการผลิตควบคู่กับการประเมินปริมาณการใช
+้น้ำของอาคาร
+ []
+
+
+Overfull \hbox (73.35214pt too wide) in paragraph at lines 1189--1197
+\TU/Tahoma(0)/m/n/10 หน่วยงาน และกิจกรรมต่าง ๆ จึงเป็นข้อมูลสำคัญในการวางแผนการ
+ผลิต การจัดการน้ำสำรอง และการเตรียมรองรับช่วงที่มีการใช้น้ำสูง
+ []
+
+
+Overfull \hbox (87.18835pt too wide) in paragraph at lines 1189--1197
+\TU/Tahoma(0)/m/n/10 ตารางกำลังการผลิตน้ำประปาและความต้องการใช้น้ำของวิทยาเขตจึ
+งจัดทำขึ้นเพื่อเปรียบเทียบศักยภาพการผลิตกับปริมาณการใช้น้ำจริง
+ []
+
+
+Overfull \hbox (60.96442pt too wide) in paragraph at lines 1189--1197
+\TU/Tahoma(0)/m/n/10 ช่วยประเมินความเพียงพอของระบบ วิเคราะห์แนวโน้มการใช้น้ำ แล
+ะใช้เป็นข้อมูลประกอบการวางแผนพัฒนาระบบประปาในอนาคต
+ []
+
+
+Overfull \hbox (15.2604pt too wide) in paragraph at lines 1213--1214
+ []\TU/Tahoma(0)/b/n/10 ค่าปริมาณโดยประมาณ 
+ []
+
+
+Overfull \hbox (19.85611pt too wide) in paragraph at lines 1223--1223
+[]|\TU/Tahoma(0)/m/n/10 กำลังการผลิตสูงสุดของระบบผลิตน้ำ|  
+ []
+
+
+Overfull \hbox (4.06529pt too wide) in paragraph at lines 1223--1223
+[]|\TU/Tahoma(0)/m/n/10 ลูกบาศก์เมตร/วัน|  
+ []
+
+
+Overfull \hbox (20.89459pt too wide) in paragraph at lines 1224--1225
+[]|\TU/Tahoma(0)/m/n/10 กำลังผลิตตามการออกแบบ|  
+ []
+
+
+Overfull \hbox (4.06529pt too wide) in paragraph at lines 1225--1225
+[]|\TU/Tahoma(0)/m/n/10 ลูกบาศก์เมตร/วัน|  
+ []
+
+
+Overfull \hbox (2.36588pt too wide) in paragraph at lines 1226--1226
+[]|\TU/Tahoma(0)/m/n/10 ปริมาณการใช้น้ำของอาคารเรียน|  
+ []
+
+
+Overfull \hbox (4.06529pt too wide) in paragraph at lines 1226--1226
+[]|\TU/Tahoma(0)/m/n/10 ลูกบาศก์เมตร/วัน|  
+ []
+
+
+Overfull \hbox (1.7442pt too wide) in paragraph at lines 1226--1227
+[]|\TU/Tahoma(0)/m/n/10 รวมคณะและสำนักวิชา|  
+ []
+
+
+Overfull \hbox (18.89908pt too wide) in paragraph at lines 1227--1227
+[]|\TU/Tahoma(0)/m/n/10 ปริมาณการใช้น้ำของหอพักนักศึกษา|  
+ []
+
+
+Overfull \hbox (4.06529pt too wide) in paragraph at lines 1227--1227
+[]|\TU/Tahoma(0)/m/n/10 ลูกบาศก์เมตร/วัน|  
+ []
+
+
+Overfull \hbox (51.54556pt too wide) in paragraph at lines 1229--1229
+[]|\TU/Tahoma(0)/m/n/10 ปริมาณการใช้น้ำของสำนักงานและหน่วยงาน|  
+ []
+
+
+Overfull \hbox (4.06529pt too wide) in paragraph at lines 1229--1229
+[]|\TU/Tahoma(0)/m/n/10 ลูกบาศก์เมตร/วัน|  
+ []
+
+
+Overfull \hbox (21.34048pt too wide) in paragraph at lines 1231--1231
+[]|\TU/Tahoma(0)/m/n/10 ปริมาณการใช้น้ำเพื่อภูมิทัศน์และสวน|  
+ []
+
+
+Overfull \hbox (4.06529pt too wide) in paragraph at lines 1231--1231
+[]|\TU/Tahoma(0)/m/n/10 ลูกบาศก์เมตร/วัน|  
+ []
+
+
+Overfull \hbox (4.06529pt too wide) in paragraph at lines 1232--1232
+[]|\TU/Tahoma(0)/m/n/10 ลูกบาศก์เมตร/วัน|  
+ []
+
+
+Overfull \hbox (24.12521pt too wide) in paragraph at lines 1237--1242
+[]\TU/Tahoma(0)/m/n/10 ในการผลิตน้ำประปาให้มีคุณภาพตามมาตรฐานที่กำหนด จำเป็นต้อ
+งมีการใช้สารเคมีในกระบวนการปรับปรุงคุณภาพน้ำดิบ
+ []
+
+
+Overfull \hbox (69.996pt too wide) in paragraph at lines 1237--1242
+\TU/Tahoma(0)/m/n/10 เพื่อช่วยให้กระบวนการตกตะกอน การกรอง และการฆ่าเชื้อโรคมีปร
+ะสิทธิภาพมากยิ่งขึ้น สารเคมีที่ใช้ในระบบผลิตน้ำประปาโดยทั่วไป
+ []
+
+
+Overfull \hbox (74.82022pt too wide) in paragraph at lines 1237--1242
+\TU/Tahoma(0)/m/n/10 ได้แก่ สารส้มสำหรับช่วยการตกตะกอน ปูนขาวหรือโซดาแอชสำหรับป
+รับค่าความเป็นกรด–ด่าง และคลอรีนสำหรับการฆ่าเชื้อโรคในน้ำ
+ []
+
+
+
+[14]
+Overfull \hbox (290.60959pt too wide) in paragraph at lines 1243--1248
+[]\TU/Tahoma(0)/m/n/10 การควบคุมปริมาณการใช้สารเคมีจึงเป็นขั้นตอนสำคัญในกระบวนก
+ารผลิตน้ำประปา เนื่องจากการใช้สารเคมีในปริมาณที่เหมาะสมจะช่วยให้สามารถปรับปรุงค
+ุณภาพน้ำได้อย่างมีประสิทธิภาพ
+ []
+
+
+Overfull \hbox (191.15973pt too wide) in paragraph at lines 1243--1248
+\TU/Tahoma(0)/m/n/10 ข้อมูลปริมาณการใช้สารเคมียังสามารถนำไปใช้ในการวางแผนการจัด
+ซื้อ การควบคุมต้นทุนการผลิต และการติดตามประสิทธิภาพของกระบวนการผลิตน้ำในระยะยาว
+ 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1249--1255
+\TU/Tahoma(0)/m/n/10 ปริมาณการใช้ต่อวัน รวมถึงวัตถุประสงค์ในการใช้งานในแต่ละขั้
+นตอนของกระบวนการผลิตน้ำประปา ทั้งนี้
+ []
+
+
+Overfull \hbox (337.68478pt too wide) in paragraph at lines 1249--1255
+\TU/Tahoma(0)/m/n/10 ข้อมูลดังกล่าวจะช่วยให้ผู้ปฏิบัติงานสามารถควบคุมการใช้สารเ
+คมีได้อย่างเหมาะสม และเป็นแนวทางในการบริหารจัดการระบบผลิตน้ำประปาของมหาวิทยาลัย
+ให้มีประสิทธิภาพและความปลอดภัยยิ่งขึ้น
+ []
+
+
+Overfull \hbox (11.43416pt too wide) in paragraph at lines 1272--1273
+ []\TU/Tahoma(0)/b/n/10 วัตถุประสงค์ในการใช้ 
+ []
+
+
+Overfull \hbox (27.94064pt too wide) in paragraph at lines 1274--1275
+ []\TU/Tahoma(0)/b/n/10 อัตราการใช้โดยประมาณ 
+ []
+
+
+Overfull \hbox (24.67146pt too wide) in paragraph at lines 1284--1284
+[]|\TU/Tahoma(0)/m/n/10 ช่วยตกตะกอนสิ่งแขวนลอย|  
+ []
+
+
+Overfull \hbox (3.78279pt too wide) in paragraph at lines 1288--1288
+[]|\TU/Tahoma(0)/m/n/10 ช่วยรวมตัวของตะกอน|  
+ []
+
+
+Overfull \hbox (23.30002pt too wide) in paragraph at lines 1289--1290
+[]|\TU/Tahoma(0)/m/n/10 เพิ่มประสิทธิภาพตกตะกอน|  
+ []
+
+
+Overfull \hbox (19.05731pt too wide) in paragraph at lines 1290--1290
+[]|\TU/Tahoma(0)/m/n/10 โซเดียมไฮโปคลอไรต์|  
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1294--1299
+[]\TU/Tahoma(0)/m/n/10 ระบบผลิตน้ำประปาเป็นระบบสาธารณูปโภคพื้นฐานที่มีความสำคัญ
+ต่อการดำเนินกิจกรรมภายในมหาวิทยาลัย
+ []
+
+
+Underfull \hbox (badness 1546) in paragraph at lines 1294--1299
+\TU/Tahoma(0)/m/n/10 ทั้งด้านการอุปโภคบริโภค การเรียนการสอน การวิจัย และการดำเน
+ินงานของหน่วยงานต่าง ๆ ภายในวิทยาเขต
+ []
+
+
+Overfull \hbox (123.57672pt too wide) in paragraph at lines 1300--1305
+[]\TU/Tahoma(0)/m/n/10 ผู้จัดทำคู่มือเล็งเห็นว่าการดำเนินงานของระบบผลิตน้ำประปา
+อาจเผชิญกับความเสี่ยงหลายประการ เช่น การเปลี่ยนแปลงคุณภาพน้ำดิบตามฤดูกาล
+ []
+
+
+Underfull \hbox (badness 2941) in paragraph at lines 1300--1305
+\TU/Tahoma(0)/m/n/10 ความขัดข้องของเครื่องจักรและอุปกรณ์ ความคลาดเคลื่อนในการคว
+บคุมกระบวนการผลิต การขาดแคลนสารเคมี
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1300--1305
+\TU/Tahoma(0)/m/n/10 รวมถึงปัญหาด้านพลังงานไฟฟ้า ซึ่งปัจจัยเหล่านี้อาจส่งผลกระท
+บต่อประสิทธิภาพการผลิต ปริมาณน้ำสำรอง
+ []
+
+
+Overfull \hbox (62.19489pt too wide) in paragraph at lines 1306--1310
+[]\TU/Tahoma(0)/m/n/10 ด้วยเหตุนี้ ผู้จัดทำจึงได้ดำเนินการวิเคราะห์และประเมินคว
+ามเสี่ยงของระบบผลิตน้ำประปา เพื่อใช้เป็นแนวทางในการระบุปัจจัยเสี่ยง
+ []
+
+
+Overfull \hbox (151.69357pt too wide) in paragraph at lines 1311--1317
+[]\TU/Tahoma(0)/m/n/10 ตารางวิเคราะห์ความเสี่ยงของระบบผลิตน้ำประปาที่ปรากฏในคู่
+มือฉบับนี้ จัดทำขึ้นเพื่อเป็นเครื่องมือสนับสนุนการบริหารจัดการความเสี่ยงของหน่ว
+ยประปา
+ []
+
+
+Overfull \hbox (114.94229pt too wide) in paragraph at lines 1311--1317
+\TU/Tahoma(0)/m/n/10 งานสาธารณูปการ กองกายภาพและสิ่งแวดล้อม วิทยาเขตปัตตานี โดย
+ครอบคลุมความเสี่ยงที่อาจเกิดขึ้นในแต่ละขั้นตอนของกระบวนการผลิตน้ำ
+ []
+
+
+Overfull \hbox (4.34335pt too wide) in paragraph at lines 1311--1317
+\TU/Tahoma(0)/m/n/10 ตั้งแต่แหล่งน้ำดิบ ระบบสูบน้ำ กระบวนการปรับปรุงคุณภาพน้ำ ร
+ะบบกรองน้ำ ระบบฆ่าเชื้อโรค และระบบจ่ายน้ำประปา
+ []
+
+
+Overfull \hbox (36.69334pt too wide) in paragraph at lines 1332--1333
+ []\TU/Tahoma(0)/b/n/10 ความเสี่ยงที่อาจเกิดขึ้น 
+ []
+
+
+Overfull \hbox (21.7841pt too wide) in paragraph at lines 1338--1339
+ []\TU/Tahoma(0)/b/n/10 ระดับความเสี่ยง 
+ []
+
+
+Overfull \hbox (19.2405pt too wide) in paragraph at lines 1340--1341
+ []\TU/Tahoma(0)/b/n/10 แนวทางป้องกัน/แก้ไข 
+ []
+
+
+Overfull \hbox (11.83495pt too wide) in paragraph at lines 1346--1346
+[]|\TU/Tahoma(0)/m/n/10 เครื่องสูบน้ำขัดข้อง|  
+ []
+
+
+Overfull \hbox (16.48846pt too wide) in paragraph at lines 1346--1346
+[]|\TU/Tahoma(0)/m/n/10 การสึกหรอของอุปกรณ์|  
+ []
+
+
+Overfull \hbox (8.42401pt too wide) in paragraph at lines 1346--1346
+[]|\TU/Tahoma(0)/m/n/10 ระบบผลิตน้ำหยุดทำงาน|  
+ []
+
+
+Overfull \hbox (4.48952pt too wide) in paragraph at lines 1347--1348
+[]|\TU/Tahoma(0)/m/n/10 จัดทำแผนบำรุงรักษา|  
+ []
+
+
+Overfull \hbox (7.59198pt too wide) in paragraph at lines 1348--1348
+[]|\TU/Tahoma(0)/m/n/10 การจัดซื้อไม่ทันเวลา|  
+ []
+
+
+Overfull \hbox (14.88397pt too wide) in paragraph at lines 1348--1348
+[]|\TU/Tahoma(0)/m/n/10 คุณภาพน้ำไม่ได้มาตรฐาน|  
+ []
+
+
+Overfull \hbox (18.19069pt too wide) in paragraph at lines 1349--1350
+[]|\TU/Tahoma(0)/m/n/10 จัดทำระบบควบคุมสต๊อก|  
+ []
+
+
+Overfull \hbox (9.06639pt too wide) in paragraph at lines 1350--1350
+[]|\TU/Tahoma(0)/m/n/10 น้ำดิบมีความขุ่นสูง|  
+ []
+
+
+Overfull \hbox (42.01776pt too wide) in paragraph at lines 1350--1350
+[]|\TU/Tahoma(0)/m/n/10 ประสิทธิภาพการตกตะกอนลดลง|  
+ []
+
+
+Overfull \hbox (2.15448pt too wide) in paragraph at lines 1352--1352
+[]|\TU/Tahoma(0)/m/n/10 ระบบผลิตน้ำหยุดชะงัก|  
+ []
+
+
+Overfull \hbox (46.1155pt too wide) in paragraph at lines 1353--1354
+[]|\TU/Tahoma(0)/m/n/10 เตรียมเครื่องกำเนิดไฟฟ้าสำรอง|  
+ []
+
+
+Overfull \hbox (15.16034pt too wide) in paragraph at lines 1354--1354
+[]|\TU/Tahoma(0)/m/n/10 การเสื่อมสภาพของท่อ|  
+ []
+
+
+Overfull \hbox (31.44753pt too wide) in paragraph at lines 1355--1356
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบระบบท่อสม่ำเสมอ|  
+ []
+
+
+Overfull \hbox (31.6787pt too wide) in paragraph at lines 1356--1356
+[]|\TU/Tahoma(0)/m/n/10 การปนเปื้อนของเชื้อโรค|  
+ []
+
+
+Overfull \hbox (31.65448pt too wide) in paragraph at lines 1356--1356
+[]|\TU/Tahoma(0)/m/n/10 ระบบฆ่าเชื้อทำงานผิดปกติ|  
+ []
+
+
+Overfull \hbox (4.8205pt too wide) in paragraph at lines 1356--1356
+[]|\TU/Tahoma(0)/m/n/10 ส่งผลต่อสุขภาพผู้ใช้น้ำ|  
+ []
+
+
+Overfull \hbox (20.58815pt too wide) in paragraph at lines 1357--1358
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบคลอรีนคงเหลือ|  
+ []
+
+
+Overfull \hbox (142.75153pt too wide) in paragraph at lines 1363--1368
+[]\TU/Tahoma(0)/m/n/10 การดำเนินงานระบบผลิตน้ำประปาของมหาวิทยาลัยจำเป็นต้องมี ข
+ั้นตอนการปฏิบัติงานที่เป็นมาตรฐาน เพื่อให้การผลิตและจ่ายน้ำประปามีความต่อเนื่อง
+
+ []
+
+
+Overfull \hbox (58.9234pt too wide) in paragraph at lines 1363--1368
+\TU/Tahoma(0)/m/n/10 ปลอดภัย และมีคุณภาพเป็นไปตามมาตรฐานที่กำหนด รวมทั้งช่วยให้
+บุคลากรสามารถปฏิบัติงานทดแทนกันได้อย่างมีประสิทธิภาพ
+ []
+
+
+Overfull \hbox (95.84396pt too wide) in paragraph at lines 1369--1374
+[]\TU/Tahoma(0)/m/n/10 ขั้นตอนการปฏิบัติงานที่กำหนดไว้ในคู่มือฉบับนี้ครอบคลุมกร
+ะบวนการสำคัญของระบบผลิตน้ำประปา ตั้งแต่การกำหนดเกณฑ์การเริ่มผลิตน้ำ
+ []
+
+
+Overfull \hbox (42.39835pt too wide) in paragraph at lines 1369--1374
+\TU/Tahoma(0)/m/n/10 การควบคุมกระบวนการผลิต การตรวจสอบคุณภาพน้ำ การกักเก็บและสู
+บจ่ายน้ำ ตลอดจนการบำรุงรักษาเครื่องจักรและอุปกรณ์
+ []
+
+
+Overfull \hbox (47.8573pt too wide) in paragraph at lines 1369--1374
+\TU/Tahoma(0)/m/n/10 เพื่อให้ระบบประปาของมหาวิทยาลัยสามารถให้บริการน้ำประปาแก่ผ
+ู้ใช้งานภายในวิทยาเขตได้อย่างเพียงพอและต่อเนื่องตลอด
+ []
+
+
+
+[15]
+Underfull \hbox (badness 10000) in paragraph at lines 1375--1385
+[]\TU/Tahoma(0)/m/n/10 ผู้จัดทำจึงได้รวบรวมและจัดทำคำอธิบายกระบวนการดำเนินงานที
+่สำคัญของระบบผลิตน้ำประปา ประกอบด้วย
+ []
+
+
+Overfull \hbox (18.41559pt too wide) in paragraph at lines 1375--1385
+\TU/Tahoma(0)/m/n/10 กระบวนการผลิตน้ำประปา กระบวนการบำรุงรักษาระบบผลิตจ่ายน้ำปร
+ะปา และแผนการบำรุงรักษาเครื่องจักรและอุปกรณ์
+ []
+
+
+Overfull \hbox (26.71149pt too wide) in paragraph at lines 1375--1385
+\TU/Tahoma(0)/m/n/10 เพื่อใช้เป็นแนวทางในการปฏิบัติงานของเจ้าหน้าที่ที่เกี่ยวข้
+อง ให้สามารถดำเนินงานได้อย่างถูกต้อง เป็นมาตรฐานเดียวกัน
+ []
+
+
+Overfull \hbox (180.09854pt too wide) in paragraph at lines 1375--1385
+\TU/Tahoma(0)/m/n/10 และสามารถติดตาม ตรวจสอบ และประเมินผลการดำเนินงานของระบบผลิ
+ตน้ำประปาได้อย่างเป็นระบบ ทั้งนี้รายละเอียดของแต่ละกระบวนการดังแสดงในตารางที่
+ []
+
+
+Underfull \hbox (badness 1888) in paragraph at lines 1375--1385
+\TU/Tahoma(0)/m/n/10 8 รายละเอียดขั้นตอนการปฏิบัติงาน กระบวนการผลิตน้ำประปา, ตา
+รางที่ 9 รายละเอียดขั้นตอนการปฏิบัติงาน
+ []
+
+
+Overfull \hbox (31.38167pt too wide) in paragraph at lines 1398--1399
+ []\TU/Tahoma(0)/b/n/10 ลำดับขั้นตอน 
+ []
+
+
+Overfull \hbox (11.94704pt too wide) in paragraph at lines 1402--1403
+ []\TU/Tahoma(0)/b/n/10 รายละเอียดการดำเนินงาน 
+ []
+
+
+Overfull \hbox (6.21246pt too wide) in paragraph at lines 1404--1405
+ []\TU/Tahoma(0)/b/n/10 ผู้รับผิดชอบ 
+ []
+
+
+Overfull \hbox (9.91295pt too wide) in paragraph at lines 1406--1407
+ []\TU/Tahoma(0)/b/n/10 จุดควบคุมสำคัญ 
+ []
+
+
+Overfull \hbox (33.29147pt too wide) in paragraph at lines 1408--1409
+ []\TU/Tahoma(0)/b/n/10 เอกสาร/แบบบันทึก 
+ []
+
+
+Overfull \hbox (27.37672pt too wide) in paragraph at lines 1414--1415
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบระดับน้ำในบ่อเก็บน้ำใส 
+ []
+
+
+Overfull \hbox (18.36794pt too wide) in paragraph at lines 1414--1415
+\TU/Tahoma(0)/m/n/10 ให้เริ่มดำเนินการผลิตน้ำประปา|  
+ []
+
+
+Overfull \hbox (28.12096pt too wide) in paragraph at lines 1415--1415
+[]|\TU/Tahoma(0)/m/n/10 ระดับน้ำในบ่อเก็บน้ำใส|  
+ []
+
+
+Overfull \hbox (59.04343pt too wide) in paragraph at lines 1416--1417
+[]|\TU/Tahoma(0)/m/n/10 แบบบันทึกระดับน้ำประจำวัน|  
+ []
+
+
+Overfull \hbox (87.01051pt too wide) in paragraph at lines 1417--1418
+[]|\TU/Tahoma(0)/m/n/10 เปิดปั๊มน้ำบาดาลเพื่อสูบน้ำดิบเข้าสู่ระบบผลิตน้ำ 
+ []
+
+
+Overfull \hbox (129.7986pt too wide) in paragraph at lines 1417--1418
+\TU/Tahoma(0)/m/n/10 พร้อมตรวจสอบการทำงานของปั๊มและอัตราการไหลของน้ำ|  
+ []
+
+
+Overfull \hbox (30.8358pt too wide) in paragraph at lines 1419--1419
+[]|\TU/Tahoma(0)/m/n/10 อัตราการไหลของน้ำดิบ 
+ []
+
+
+Overfull \hbox (69.06784pt too wide) in paragraph at lines 1419--1420
+[]|\TU/Tahoma(0)/m/n/10 แบบบันทึกการเดินเครื่องสูบน้ำ|  
+ []
+
+
+Overfull \hbox (113.41676pt too wide) in paragraph at lines 1420--1421
+[]|\TU/Tahoma(0)/m/n/10 วิเคราะห์จาร์เทสเพื่อกำหนดปริมาณสารเคมีที่เหมาะสม 
+ []
+
+
+Overfull \hbox (20.44313pt too wide) in paragraph at lines 1420--1421
+\TU/Tahoma(0)/m/n/10 และประสิทธิภาพการตกตะกอน|  
+ []
+
+
+Overfull \hbox (30.98785pt too wide) in paragraph at lines 1421--1421
+\TU/Tahoma(0)/m/n/10 หัวหน้าหน่วยประปา|  
+ []
+
+
+Overfull \hbox (41.3192pt too wide) in paragraph at lines 1421--1422
+[]|\TU/Tahoma(0)/m/n/10 ปริมาณสารเคมีที่เหมาะสม|  
+ []
+
+
+Overfull \hbox (2.88132pt too wide) in paragraph at lines 1422--1423
+[]|\TU/Tahoma(0)/m/n/10 แบบบันทึกผล 
+ []
+
+
+Overfull \hbox (143.69997pt too wide) in paragraph at lines 1423--1424
+\TU/Tahoma(0)/m/n/10 เพื่อช่วยให้สารแขวนลอยรวมตัวและตกตะกอนในบ่อตกตะกอน|  
+ []
+
+
+Overfull \hbox (13.89244pt too wide) in paragraph at lines 1424--1425
+\TU/Tahoma(0)/m/n/10 และลักษณะตะกอน 
+ []
+
+
+Overfull \hbox (46.86569pt too wide) in paragraph at lines 1425--1426
+[]|\TU/Tahoma(0)/m/n/10 แบบบันทึกการใช้สารเคมี|  
+ []
+
+
+Overfull \hbox (61.85426pt too wide) in paragraph at lines 1426--1427
+[]|\TU/Tahoma(0)/m/n/10 น้ำที่เติมสารเคมีจะไหลเข้าสู่บ่อตกตะกอน 
+ []
+
+
+Overfull \hbox (86.78102pt too wide) in paragraph at lines 1426--1427
+\TU/Tahoma(0)/m/n/10 เพื่อให้ตะกอนตกลงสู่ก้นบ่อก่อนเข้าสู่ระบบกรอง|  
+ []
+
+
+Overfull \hbox (43.80943pt too wide) in paragraph at lines 1427--1427
+[]|\TU/Tahoma(0)/m/n/10 ประสิทธิภาพการตกตะกอน|  
+ []
+
+
+Overfull \hbox (122.78366pt too wide) in paragraph at lines 1427--1428
+[]|\TU/Tahoma(0)/m/n/10 แบบบันทึกการควบคุมกระบวนการตกตะกอน|  
+ []
+
+
+Overfull \hbox (204.25172pt too wide) in paragraph at lines 1428--1428
+[]|\TU/Tahoma(0)/m/n/10 สูบน้ำที่ผ่านการตกตะกอนเข้าสู่ระบบกรองทรายเพื่อกำจัดสิ่
+งสกปรกที่เหลืออยู่|  
+ []
+
+
+Overfull \hbox (37.06139pt too wide) in paragraph at lines 1429--1429
+[]|\TU/Tahoma(0)/m/n/10 ความขุ่นของน้ำหลังกรอง|  
+ []
+
+
+Overfull \hbox (35.48874pt too wide) in paragraph at lines 1429--1430
+[]|\TU/Tahoma(0)/m/n/10 แบบบันทึกค่าความขุ่น|  
+ []
+
+
+Overfull \hbox (49.4568pt too wide) in paragraph at lines 1430--1431
+[]|\TU/Tahoma(0)/m/n/10 ตรวจวิเคราะห์คุณภาพน้ำหลังการกรอง 
+ []
+
+
+Overfull \hbox (119.73512pt too wide) in paragraph at lines 1430--1431
+\TU/Tahoma(0)/m/n/10 โดยต้องผ่านเกณฑ์มาตรฐานก่อนปล่อยลงสู่บ่อเก็บน้ำใส|  
+ []
+
+
+Overfull \hbox (34.18991pt too wide) in paragraph at lines 1432--1433
+[]|\TU/Tahoma(0)/m/n/10 แบบบันทึกคุณภาพน้ำ|  
+ []
+
+
+Overfull \hbox (45.0818pt too wide) in paragraph at lines 1433--1434
+[]|\TU/Tahoma(0)/m/n/10 หากผลตรวจคุณภาพน้ำไม่ผ่านเกณฑ์ 
+ []
+
+
+Overfull \hbox (52.97243pt too wide) in paragraph at lines 1433--1434
+\TU/Tahoma(0)/m/n/10 ต้องดำเนินการปรับปรุงกระบวนการผลิต 
+ []
+
+
+Overfull \hbox (30.98785pt too wide) in paragraph at lines 1434--1435
+[]|\TU/Tahoma(0)/m/n/10 หัวหน้าหน่วยประปา 
+ []
+
+
+Overfull \hbox (45.69908pt too wide) in paragraph at lines 1435--1435
+[]|\TU/Tahoma(0)/m/n/10 ค่าคุณภาพน้ำตามมาตรฐาน|  
+ []
+
+
+Overfull \hbox (36.25534pt too wide) in paragraph at lines 1435--1436
+[]|\TU/Tahoma(0)/m/n/10 บันทึกการแก้ไขปัญหา|  
+ []
+
+
+Overfull \hbox (126.26833pt too wide) in paragraph at lines 1436--1437
+[]|\TU/Tahoma(0)/m/n/10 ปล่อยน้ำที่ผ่านการตรวจสอบคุณภาพแล้วลงสู่บ่อเก็บน้ำใส 
+ []
+
+
+Overfull \hbox (26.66872pt too wide) in paragraph at lines 1436--1437
+\TU/Tahoma(0)/m/n/10 และควบคุมปริมาณน้ำให้มากกว่า 
+ []
+
+
+Overfull \hbox (28.12096pt too wide) in paragraph at lines 1437--1437
+[]|\TU/Tahoma(0)/m/n/10 ระดับน้ำในบ่อเก็บน้ำใส|  
+ []
+
+
+Overfull \hbox (22.59323pt too wide) in paragraph at lines 1437--1438
+[]|\TU/Tahoma(0)/m/n/10 แบบบันทึกระดับน้ำ|  
+ []
+
+
+Overfull \hbox (45.72633pt too wide) in paragraph at lines 1438--1438
+[]|\TU/Tahoma(0)/m/n/10 สูบน้ำจากบ่อเก็บน้ำใสขึ้นถังเก็บน้ำสูง 
+ []
+
+
+Overfull \hbox (89.91579pt too wide) in paragraph at lines 1438--1438
+\TU/Tahoma(0)/m/n/10 เพื่อจ่ายน้ำเข้าสู่ระบบท่อประปาของมหาวิทยาลัย|  
+ []
+
+
+Overfull \hbox (22.58385pt too wide) in paragraph at lines 1439--1439
+[]|\TU/Tahoma(0)/m/n/10 แรงดันน้ำในระบบจ่าย|  
+ []
+
+
+Overfull \hbox (32.66159pt too wide) in paragraph at lines 1439--1440
+[]|\TU/Tahoma(0)/m/n/10 แบบบันทึกการจ่ายน้ำ|  
+ []
+
+
+Overfull \hbox (50.02809pt too wide) in paragraph at lines 1440--1441
+\TU/Tahoma(0)/m/n/10 และรายงานผลการดำเนินงานประจำวัน|  
+ []
+
+
+Overfull \hbox (30.98785pt too wide) in paragraph at lines 1441--1441
+\TU/Tahoma(0)/m/n/10 หัวหน้าหน่วยประปา|  
+ []
+
+
+Overfull \hbox (32.7401pt too wide) in paragraph at lines 1442--1442
+[]|\TU/Tahoma(0)/m/n/10 ความครบถ้วนของข้อมูล|  
+ []
+
+
+Overfull \hbox (58.32077pt too wide) in paragraph at lines 1442--1443
+[]|\TU/Tahoma(0)/m/n/10 รายงานการผลิตน้ำประจำวัน|  
+ []
+
+
+Overfull \hbox (29.6128pt too wide) in paragraph at lines 1458--1459
+ []\TU/Tahoma(0)/b/n/10 ลำดับขั้นตอน 
+ []
+
+
+Overfull \hbox (1.38635pt too wide) in paragraph at lines 1460--1461
+ []\TU/Tahoma(0)/b/n/10 แผนผังการปฏิบัติงาน 
+ []
+
+
+Overfull \hbox (11.51532pt too wide) in paragraph at lines 1462--1463
+ []\TU/Tahoma(0)/b/n/10 รายละเอียดการดำเนินงาน 
+ []
+
+
+Overfull \hbox (76.35579pt too wide) in paragraph at lines 1466--1467
+ []\TU/Tahoma(0)/b/n/10 เอกสาร/แบบฟอร์มที่เกี่ยวข้อง 
+ []
+
+
+Overfull \hbox (25.63048pt too wide) in paragraph at lines 1468--1469
+ []\TU/Tahoma(0)/b/n/10 ผลลัพธ์ที่คาดหวัง 
+ []
+
+
+Overfull \hbox (151.47137pt too wide) in paragraph at lines 1474--1474
+[]|\TU/Tahoma(0)/m/n/10 เริ่มดำเนินการตรวจสอบอุปกรณ์ตามแผนการบำรุงรักษาที่กำหนด
+|  
+ []
+
+
+Overfull \hbox (23.9543pt too wide) in paragraph at lines 1474--1475
+\TU/Tahoma(0)/m/n/10 หัวหน้าหน่วยประปา|  
+ []
+
+
+Overfull \hbox (50.86263pt too wide) in paragraph at lines 1475--1475
+[]|\TU/Tahoma(0)/m/n/10 แผนบำรุงรักษาประจำเดือน|  
+ []
+
+
+Overfull \hbox (59.44884pt too wide) in paragraph at lines 1475--1476
+[]|\TU/Tahoma(0)/m/n/10 เริ่มต้นกระบวนการตรวจสอบ|  
+ []
+
+
+Overfull \hbox (59.58173pt too wide) in paragraph at lines 1476--1477
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบสภาพการทำงานของเครื่องจักร 
+ []
+
+
+Overfull \hbox (3.60516pt too wide) in paragraph at lines 1476--1477
+\TU/Tahoma(0)/m/n/10 หรือค่าการทำงานที่กำหนด|  
+ []
+
+
+Overfull \hbox (54.52962pt too wide) in paragraph at lines 1478--1478
+[]|\TU/Tahoma(0)/m/n/10 แบบฟอร์มตรวจสอบอุปกรณ์ 
+ []
+
+
+Overfull \hbox (85.13731pt too wide) in paragraph at lines 1478--1479
+[]|\TU/Tahoma(0)/m/n/10 ทราบสภาพการทำงานของอุปกรณ์|  
+ []
+
+
+Overfull \hbox (124.62079pt too wide) in paragraph at lines 1479--1479
+\TU/Tahoma(0)/m/n/10 วิเคราะห์ผลการตรวจสอบว่าอุปกรณ์มีความผิดปกติหรือไม่|  
+ []
+
+
+Overfull \hbox (34.87141pt too wide) in paragraph at lines 1480--1480
+[]|\TU/Tahoma(0)/m/n/10 บันทึกผลการตรวจสอบ|  
+ []
+
+
+Overfull \hbox (37.7838pt too wide) in paragraph at lines 1480--1481
+[]|\TU/Tahoma(0)/m/n/10 ระบุสถานะของอุปกรณ์|  
+ []
+
+
+Overfull \hbox (176.237pt too wide) in paragraph at lines 1481--1482
+\TU/Tahoma(0)/m/n/10 บันทึกผลการตรวจสอบและยืนยันว่าอุปกรณ์ยังอยู่ในสภาพพร้อมใช้
+งาน|  
+ []
+
+
+Overfull \hbox (40.90657pt too wide) in paragraph at lines 1482--1482
+[]|\TU/Tahoma(0)/m/n/10 แบบบันทึกการตรวจสอบ|  
+ []
+
+
+Overfull \hbox (82.88634pt too wide) in paragraph at lines 1482--1483
+[]|\TU/Tahoma(0)/m/n/10 มีข้อมูลการตรวจสอบเป็นหลักฐาน|  
+ []
+
+
+Overfull \hbox (158.27802pt too wide) in paragraph at lines 1483--1483
+[]|\TU/Tahoma(0)/m/n/10 ดำเนินการตามแผนบำรุงรักษาในรอบถัดไปตามระยะเวลาที่กำหนด|
+  
+ []
+
+
+Overfull \hbox (3.83626pt too wide) in paragraph at lines 1484--1484
+[]|\TU/Tahoma(0)/m/n/10 แผนบำรุงรักษา|  
+ []
+
+
+Overfull \hbox (67.78868pt too wide) in paragraph at lines 1484--1485
+[]|\TU/Tahoma(0)/m/n/10 การบำรุงรักษาเป็นไปตามแผน|  
+ []
+
+
+Overfull \hbox (97.25262pt too wide) in paragraph at lines 1485--1485
+\TU/Tahoma(0)/m/n/10 รายงานและประเมินระดับความเสียหายของอุปกรณ์|  
+ []
+
+
+Overfull \hbox (23.9543pt too wide) in paragraph at lines 1485--1486
+\TU/Tahoma(0)/m/n/10 หัวหน้าหน่วยประปา|  
+ []
+
+
+Overfull \hbox (18.08919pt too wide) in paragraph at lines 1486--1486
+[]|\TU/Tahoma(0)/m/n/10 แบบรายงานปัญหา|  
+ []
+
+
+Overfull \hbox (81.68028pt too wide) in paragraph at lines 1486--1487
+[]|\TU/Tahoma(0)/m/n/10 ทราบระดับความรุนแรงของปัญหา|  
+ []
+
+
+Overfull \hbox (24.44989pt too wide) in paragraph at lines 1487--1487
+[]|\TU/Tahoma(0)/m/n/10 ประเมินความสามารถในการซ่อม 
+ []
+
+
+Overfull \hbox (92.21356pt too wide) in paragraph at lines 1487--1487
+\TU/Tahoma(0)/m/n/10 วิเคราะห์ว่าสามารถดำเนินการซ่อมได้ทันทีหรือไม่|  
+ []
+
+
+Overfull \hbox (19.00227pt too wide) in paragraph at lines 1488--1488
+[]|\TU/Tahoma(0)/m/n/10 รายงานการประเมิน|  
+ []
+
+
+Overfull \hbox (49.5172pt too wide) in paragraph at lines 1488--1489
+[]|\TU/Tahoma(0)/m/n/10 ตัดสินใจแนวทางการซ่อม|  
+ []
+
+
+Overfull \hbox (8.37727pt too wide) in paragraph at lines 1490--1490
+[]|\TU/Tahoma(0)/m/n/10 ใบงานซ่อมบำรุง|  
+ []
+
+
+Overfull \hbox (52.89122pt too wide) in paragraph at lines 1490--1491
+[]|\TU/Tahoma(0)/m/n/10 อุปกรณ์ได้รับการซ่อมแซม|  
+ []
+
+
+Overfull \hbox (67.98993pt too wide) in paragraph at lines 1491--1491
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบการทำงานของระบบหลังการซ่อม 
+ []
+
+
+Overfull \hbox (48.69954pt too wide) in paragraph at lines 1492--1492
+[]|\TU/Tahoma(0)/m/n/10 บันทึกผลการทดสอบระบบ|  
+ []
+
+
+Overfull \hbox (52.48595pt too wide) in paragraph at lines 1492--1493
+[]|\TU/Tahoma(0)/m/n/10 ยืนยันการทำงานของระบบ|  
+ []
+
+
+Overfull \hbox (18.45868pt too wide) in paragraph at lines 1493--1494
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบความพร้อมของระบบ 
+ []
+
+
+Overfull \hbox (19.35223pt too wide) in paragraph at lines 1493--1494
+\TU/Tahoma(0)/m/n/10 ประเมินว่าระบบทำงานเป็นปกติ  
+ []
+
+
+Overfull \hbox (33.36263pt too wide) in paragraph at lines 1495--1495
+[]|\TU/Tahoma(0)/m/n/10 แบบบันทึกการทดสอบ|  
+ []
+
+
+Overfull \hbox (18.56993pt too wide) in paragraph at lines 1495--1496
+[]|\TU/Tahoma(0)/m/n/10 ระบบพร้อมใช้งาน|  
+ []
+
+
+Overfull \hbox (31.10677pt too wide) in paragraph at lines 1497--1497
+[]|\TU/Tahoma(0)/m/n/10 แบบรายงานซ่อมบำรุง|  
+ []
+
+
+Overfull \hbox (54.04845pt too wide) in paragraph at lines 1497--1498
+[]|\TU/Tahoma(0)/m/n/10 มีฐานข้อมูลประวัติการซ่อม|  
+ []
+
+
+Overfull \hbox (6.77899pt too wide) in paragraph at lines 1498--1499
+\TU/Tahoma(0)/m/n/10 หากไม่สามารถซ่อมได้ทันที 
+ []
+
+
+Overfull \hbox (57.78973pt too wide) in paragraph at lines 1498--1499
+\TU/Tahoma(0)/m/n/10 ให้เตรียมรายการวัสดุและอะไหล่ที่จำเป็น|  
+ []
+
+
+Overfull \hbox (63.2086pt too wide) in paragraph at lines 1499--1500
+[]|\TU/Tahoma(0)/m/n/10 ทราบรายการอะไหล่ที่ต้องใช้|  
+ []
+
+
+Overfull \hbox (107.88739pt too wide) in paragraph at lines 1500--1500
+[]|\TU/Tahoma(0)/m/n/10 ดำเนินการตามขั้นตอนการจัดซื้อจัดจ้างของหน่วยงาน|  
+ []
+
+
+Overfull \hbox (2.92891pt too wide) in paragraph at lines 1500--1501
+[]|\TU/Tahoma(0)/m/n/10 เจ้าหน้าที่พัสดุ 
+ []
+
+
+Overfull \hbox (28.48067pt too wide) in paragraph at lines 1500--1501
+\TU/Tahoma(0)/m/n/10 หน่วยงานที่เกี่ยวข้อง|  
+ []
+
+
+Overfull \hbox (24.62239pt too wide) in paragraph at lines 1501--1501
+[]|\TU/Tahoma(0)/m/n/10 เอกสารจัดซื้อจัดจ้าง|  
+ []
+
+
+Overfull \hbox (31.59239pt too wide) in paragraph at lines 1501--1502
+[]|\TU/Tahoma(0)/m/n/10 ได้รับวัสดุหรืออะไหล่|  
+ []
+
+
+Overfull \hbox (162.86786pt too wide) in paragraph at lines 1502--1502
+[]|\TU/Tahoma(0)/m/n/10 ดำเนินการซ่อมแซมอุปกรณ์และทดสอบการทำงานของระบบอีกครั้ง|
+  
+ []
+
+
+Overfull \hbox (35.77208pt too wide) in paragraph at lines 1503--1504
+[]|\TU/Tahoma(0)/m/n/10 ระบบกลับมาใช้งานได้|  
+ []
+
+
+Overfull \hbox (15.12372pt too wide) in paragraph at lines 1504--1504
+\TU/Tahoma(0)/m/n/10 และแนวทางป้องกันในอนาคต|  
+ []
+
+
+Overfull \hbox (23.9543pt too wide) in paragraph at lines 1504--1505
+\TU/Tahoma(0)/m/n/10 หัวหน้าหน่วยประปา|  
+ []
+
+
+Overfull \hbox (40.16438pt too wide) in paragraph at lines 1505--1505
+[]|\TU/Tahoma(0)/m/n/10 รายงานผลการซ่อมบำรุง|  
+ []
+
+
+Overfull \hbox (74.61485pt too wide) in paragraph at lines 1505--1506
+[]|\TU/Tahoma(0)/m/n/10 มีข้อมูลสำหรับการปรับปรุงระบบ|  
+ []
+
+
+Overfull \hbox (81.78876pt too wide) in paragraph at lines 1506--1506
+[]|\TU/Tahoma(0)/m/n/10 ปิดงานซ่อมบำรุงและบันทึกเข้าระบบฐานข้อมูล|  
+ []
+
+
+Overfull \hbox (13.71907pt too wide) in paragraph at lines 1506--1506
+[]|\TU/Tahoma(0)/m/n/10 ระบบบันทึกข้อมูล|  
+ []
+
+
+Overfull \hbox (44.83458pt too wide) in paragraph at lines 1507--1508
+[]|\TU/Tahoma(0)/m/n/10 กระบวนการเสร็จสมบูรณ์|  
+ []
+
+[16]
+Overfull \hbox (5.65443pt too wide) in paragraph at lines 1524--1525
+ []\TU/Tahoma(0)/b/n/10 ลำดับ 
+ []
+
+
+Overfull \hbox (21.86838pt too wide) in paragraph at lines 1526--1527
+ []\TU/Tahoma(0)/b/n/10 เครื่องจักร/อุปกรณ์ 
+ []
+
+
+Overfull \hbox (18.41959pt too wide) in paragraph at lines 1528--1529
+ []\TU/Tahoma(0)/b/n/10 รายการบำรุงรักษา 
+ []
+
+
+Overfull \hbox (51.78177pt too wide) in paragraph at lines 1532--1533
+ []\TU/Tahoma(0)/b/n/10 ความถี่ในการตรวจสอบ 
+ []
+
+
+Overfull \hbox (0.93208pt too wide) in paragraph at lines 1534--1535
+ []\TU/Tahoma(0)/b/n/10 ผู้รับผิดชอบ 
+ []
+
+
+Overfull \hbox (16.99854pt too wide) in paragraph at lines 1536--1537
+ []\TU/Tahoma(0)/b/n/10 เอกสารบันทึก 
+ []
+
+
+Overfull \hbox (10.50119pt too wide) in paragraph at lines 1542--1542
+[]|\TU/Tahoma(0)/m/n/10 เครื่องสูบน้ำบาดาล 
+ []
+
+
+Overfull \hbox (59.0397pt too wide) in paragraph at lines 1542--1542
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบการทำงานของปั๊มน้ำ|  
+ []
+
+
+Overfull \hbox (36.61768pt too wide) in paragraph at lines 1544--1545
+[]|\TU/Tahoma(0)/m/n/10 บันทึกการเดินเครื่อง|  
+ []
+
+
+Overfull \hbox (26.44205pt too wide) in paragraph at lines 1545--1545
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบกระแสไฟฟ้า|  
+ []
+
+
+Overfull \hbox (21.9223pt too wide) in paragraph at lines 1545--1546
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบการกินกระแสไฟ 
+ []
+
+
+Overfull \hbox (3.62152pt too wide) in paragraph at lines 1545--1546
+\TU/Tahoma(0)/m/n/10 ความร้อนของมอเตอร์ 
+ []
+
+
+Overfull \hbox (59.49854pt too wide) in paragraph at lines 1546--1547
+[]|\TU/Tahoma(0)/m/n/10 บันทึกการตรวจสอบไฟฟ้า|  
+ []
+
+
+Overfull \hbox (2.46408pt too wide) in paragraph at lines 1547--1547
+[]|\TU/Tahoma(0)/m/n/10 ระบบจ่ายสารเคมี 
+ []
+
+
+Overfull \hbox (112.15005pt too wide) in paragraph at lines 1547--1547
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบและทำความสะอาดหัวจ่ายสารเคมี|  
+ []
+
+
+Overfull \hbox (178.62152pt too wide) in paragraph at lines 1548--1548
+[]|\TU/Tahoma(0)/m/n/10 ล้างหัวจ่ายสารเคมีและตรวจสอบอัตราการจ่ายสารเคมีให้เหมาะ
+สม|  
+ []
+
+
+Overfull \hbox (37.76025pt too wide) in paragraph at lines 1549--1550
+[]|\TU/Tahoma(0)/m/n/10 บันทึกการใช้สารเคมี|  
+ []
+
+
+Overfull \hbox (1.2092pt too wide) in paragraph at lines 1550--1550
+[]|\TU/Tahoma(0)/m/n/10 ถังเตรียมสารเคมี|  
+ []
+
+
+Overfull \hbox (39.42545pt too wide) in paragraph at lines 1550--1550
+[]|\TU/Tahoma(0)/m/n/10 ทำความสะอาดถังสารเคมี|  
+ []
+
+
+Overfull \hbox (143.95355pt too wide) in paragraph at lines 1551--1551
+[]|\TU/Tahoma(0)/m/n/10 ล้างทำความสะอาดถังและตรวจสอบการสะสมของตะกอน|  
+ []
+
+
+Overfull \hbox (39.28369pt too wide) in paragraph at lines 1552--1553
+[]|\TU/Tahoma(0)/m/n/10 บันทึกการบำรุงรักษา|  
+ []
+
+
+Overfull \hbox (62.56021pt too wide) in paragraph at lines 1553--1553
+[]|\TU/Tahoma(0)/m/n/10 ทำความสะอาดระบบเติมอากาศ|  
+ []
+
+
+Overfull \hbox (115.14984pt too wide) in paragraph at lines 1554--1554
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบและล้างท่อกระจายน้ำหรือหัวเติมอากาศ|  
+ []
+
+
+Overfull \hbox (35.57275pt too wide) in paragraph at lines 1555--1556
+[]|\TU/Tahoma(0)/m/n/10 บันทึกการตรวจสอบ|  
+ []
+
+
+Overfull \hbox (2.29166pt too wide) in paragraph at lines 1556--1556
+[]|\TU/Tahoma(0)/m/n/10 ล้างย้อนถังกรอง 
+ []
+
+
+Overfull \hbox (99.26117pt too wide) in paragraph at lines 1557--1557
+[]|\TU/Tahoma(0)/m/n/10 เปิดระบบล้างย้อนเพื่อกำจัดตะกอนในชั้นกรอง|  
+ []
+
+
+Overfull \hbox (36.9429pt too wide) in paragraph at lines 1557--1557
+\TU/Tahoma(0)/m/n/10 หรือเมื่อค่าความขุ่นสูง|  
+ []
+
+
+Overfull \hbox (44.21045pt too wide) in paragraph at lines 1558--1559
+[]|\TU/Tahoma(0)/m/n/10 บันทึกการล้างถังกรอง|  
+ []
+
+
+Overfull \hbox (49.50357pt too wide) in paragraph at lines 1559--1559
+[]|\TU/Tahoma(0)/m/n/10 ทำความสะอาดถังตกตะกอน|  
+ []
+
+
+Overfull \hbox (93.61176pt too wide) in paragraph at lines 1559--1560
+[]|\TU/Tahoma(0)/m/n/10 ระบายตะกอนออกและล้างทำความสะอาดถัง|  
+ []
+
+
+Overfull \hbox (28.38525pt too wide) in paragraph at lines 1560--1561
+[]|\TU/Tahoma(0)/m/n/10 รายงานการล้างถัง|  
+ []
+
+
+Overfull \hbox (51.21255pt too wide) in paragraph at lines 1561--1561
+[]|\TU/Tahoma(0)/m/n/10 ล้างทำความสะอาดถังเก็บน้ำ|  
+ []
+
+
+Overfull \hbox (28.38525pt too wide) in paragraph at lines 1562--1563
+[]|\TU/Tahoma(0)/m/n/10 รายงานการล้างถัง|  
+ []
+
+
+Overfull \hbox (69.48404pt too wide) in paragraph at lines 1563--1563
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบการรั่วไหลของระบบท่อ|  
+ []
+
+
+Overfull \hbox (21.13617pt too wide) in paragraph at lines 1563--1564
+[]|\TU/Tahoma(0)/m/n/10 สำรวจแนวท่อและประตูน้ำ 
+ []
+
+
+Overfull \hbox (41.97601pt too wide) in paragraph at lines 1563--1564
+\TU/Tahoma(0)/m/n/10 หากพบรอยรั่วให้ซ่อมแซมทันที|  
+ []
+
+
+Overfull \hbox (40.86572pt too wide) in paragraph at lines 1564--1565
+[]|\TU/Tahoma(0)/m/n/10 รายงานการตรวจสอบ|  
+ []
+
+
+Overfull \hbox (26.9465pt too wide) in paragraph at lines 1565--1565
+[]|\TU/Tahoma(0)/m/n/10 ระบบเครื่องจักรทั้งหมด|  
+ []
+
+
+Overfull \hbox (23.74673pt too wide) in paragraph at lines 1565--1565
+[]|\TU/Tahoma(0)/m/n/10 สรุปผลการบำรุงรักษา|  
+ []
+
+
+Overfull \hbox (9.04144pt too wide) in paragraph at lines 1565--1566
+[]|\TU/Tahoma(0)/m/n/10 บันทึกผลการตรวจสอบ 
+ []
+
+
+Overfull \hbox (49.18411pt too wide) in paragraph at lines 1566--1566
+[]|\TU/Tahoma(0)/m/n/10 หลังการตรวจสอบทุกครั้ง|  
+ []
+
+
+Overfull \hbox (25.70747pt too wide) in paragraph at lines 1566--1566
+\TU/Tahoma(0)/m/n/10 หัวหน้าหน่วยประปา|  
+ []
+
+
+Overfull \hbox (44.57666pt too wide) in paragraph at lines 1567--1568
+[]|\TU/Tahoma(0)/m/n/10 รายงานการบำรุงรักษา|  
+ []
+
+[17]
+Overfull \hbox (330.8277pt too wide) in paragraph at lines 1573--1577
+[]\TU/Tahoma(0)/m/n/10 การติดตามและประเมินผลการปฏิบัติงาน เป็นกระบวนการสำคัญในก
+ารบริหารจัดการระบบผลิตน้ำประปา เพื่อให้การดำเนินงานด้านการผลิตน้ำประปาและการบำร
+ุงรักษาระบบเป็นไปอย่างมีประสิทธิภาพ
+ []
+
+
+Overfull \hbox (17.87521pt too wide) in paragraph at lines 1578--1581
+[]\TU/Tahoma(0)/m/n/10 การติดตามผลดังกล่าวมีวัตถุประสงค์เพื่อควบคุมคุณภาพการปฏิ
+บัติงาน ตรวจสอบความพร้อมของเครื่องจักรและอุปกรณ์
+ []
+
+
+Overfull \hbox (148.37pt too wide) in paragraph at lines 1578--1581
+\TU/Tahoma(0)/m/n/10 ตลอดจนประเมินประสิทธิภาพของกระบวนการผลิตน้ำประปาให้สามารถใ
+ห้บริการได้อย่างต่อเนื่องและเพียงพอต่อความต้องการใช้น้ำภายในมหาวิทยาลัย 
+ []
+
+
+Overfull \hbox (56.28345pt too wide) in paragraph at lines 1582--1585
+[]\TU/Tahoma(0)/m/n/10 แนวทางการติดตามและประเมินผลการปฏิบัติงานแบ่งออกเป็น 2 ด้
+านหลัก ได้แก่ การติดตามและประเมินผลด้านการผลิตน้ำประปา
+ []
+
+
+Overfull \hbox (28.21863pt too wide) in paragraph at lines 1588--1590
+[]\TU/Tahoma(0)/m/n/10 การติดตามผลด้านการผลิตน้ำประปามุ่งเน้นการควบคุมคุณภาพน้ำ
+และปริมาณน้ำสำรองให้เพียงพอต่อความต้องการใช้งาน
+ []
+
+
+Overfull \hbox (82.74341pt too wide) in paragraph at lines 1595--1598
+[]\TU/Tahoma(0)/m/n/10 วิธีการติดตามผล ได้แก่ ตรวจสอบระดับน้ำในบ่อเก็บน้ำใสเป็น
+ประจำทุกวัน, บันทึกข้อมูลระดับน้ำในแบบฟอร์มการตรวจสอบระบบผลิตน้ำ
+ []
+
+
+Overfull \hbox (96.8905pt too wide) in paragraph at lines 1606--1607
+[]\TU/Tahoma(0)/m/n/10 การควบคุมคุณภาพน้ำประปาเป็นกระบวนการสำคัญในการสร้างความม
+ั่นใจว่าน้ำประปาที่ผลิตได้มีความปลอดภัยและเหมาะสมต่อการบริโภค 
+ []
+
+
+Overfull \hbox (87.61649pt too wide) in paragraph at lines 1608--1611
+[]\TU/Tahoma(0)/m/n/10 วิธีการติดตามผล ได้แก่ ตรวจสอบผลการวิเคราะห์ Jar Test เพ
+ื่อกำหนดปริมาณสารเคมีที่เหมาะสม, ตรวจวิเคราะห์คุณภาพน้ำทางกายภาพ
+ []
+
+
+Overfull \hbox (12.19812pt too wide) in paragraph at lines 1618--1619
+[]\TU/Tahoma(0)/m/n/10 การสรุปบทเรียนจากการดำเนินงานเป็นกระบวนการสำคัญในการพัฒน
+าระบบผลิตน้ำประปาให้มีประสิทธิภาพมากยิ่งขึ้น 
+ []
+
+
+Overfull \hbox (164.88696pt too wide) in paragraph at lines 1620--1623
+[]\TU/Tahoma(0)/m/n/10 วิธีการติดตามผล ได้แก่ จัดทำรายงานสรุปผลการดำเนินงานและป
+ัญหาอุปสรรคประจำเดือน, วิเคราะห์สาเหตุของปัญหาและกำหนดแนวทางป้องกันในอนาคต
+ []
+
+
+Overfull \hbox (137.99731pt too wide) in paragraph at lines 1624--1628
+[]\TU/Tahoma(0)/m/n/10 เกณฑ์การประเมิน ได้แก่ มีการจัดทำรายงานสรุปปัญหาและแนวทา
+งแก้ไขอย่างเป็นระบบ, สามารถนำข้อมูลไปพัฒนาเป็นองค์ความรู้หรือแนวปฏิบัติที่ดี
+ []
+
+
+Overfull \hbox (115.95303pt too wide) in paragraph at lines 1624--1628
+\TU/Tahoma(0)/m/n/10 และมีการพัฒนาคู่มือการปฏิบัติงานหรือ เทคนิค เคล็ดลับ หรือข
+้อแนะนำจากประสบการณ์ในการปฏิบัติงานสำหรับเจ้าหน้าที่ผู้ปฏิบัติงานในอนาคต 
+ []
+
+
+Overfull \hbox (52.3739pt too wide) in paragraph at lines 1631--1635
+[]\TU/Tahoma(0)/m/n/10 การติดตามผลการบำรุงรักษาระบบผลิตน้ำประปามีวัตถุประสงค์เพ
+ื่อให้เครื่องจักรและอุปกรณ์ในระบบมีความพร้อมใช้งานอยู่เสมอ
+ []
+
+
+
+[18]
+Underfull \hbox (badness 10000) in paragraph at lines 1638--1640
+[]\TU/Tahoma(0)/m/n/10 การตรวจสอบความครบถ้วนของการปฏิบัติงานบำรุงรักษาเป็นการติ
+ดตามการดำเนินงานของเจ้าหน้าที่ผู้ปฏิบัติงาน
+ []
+
+
+Overfull \hbox (272.82521pt too wide) in paragraph at lines 1641--1645
+[]\TU/Tahoma(0)/m/n/10 วิธีการติดตามผล ได้แก่ ตรวจสอบจากสมุดบันทึกการตรวจเช็คเค
+รื่องจักรประจำวัน, หัวหน้าหน่วยงานประปาดำเนินการทวนสอบการปฏิบัติงานและลงนามรับร
+องการตรวจสอบทุกสัปดาห์,
+ []
+
+
+Overfull \hbox (39.96997pt too wide) in paragraph at lines 1646--1649
+[]\TU/Tahoma(0)/m/n/10 เกณฑ์การประเมิน ได้แก่ เครื่องจักรและระบบสูบจ่ายน้ำต้องม
+ีความพร้อมใช้งานไม่น้อยกว่าร้อยละ 100 ของแผนการตรวจสอบ
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1652--1655
+[]\TU/Tahoma(0)/m/n/10 ในกรณีที่เกิดเหตุขัดข้องของระบบ เช่น เครื่องสูบน้ำไม่ทำง
+าน ระบบไฟฟ้าขัดข้อง หรือระบบจ่ายน้ำมีปัญหา
+ []
+
+
+Overfull \hbox (157.36743pt too wide) in paragraph at lines 1656--1659
+[]\TU/Tahoma(0)/m/n/10 วิธีการติดตามผล ได้แก่ บันทึกระยะเวลาตั้งแต่ได้รับแจ้งเห
+ตุจนถึงการแก้ไขปัญหาแล้วเสร็จ, ตรวจสอบขั้นตอนการประสานงานระหว่างหน่วยงานที่เกี่
+ยวข้อง
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1660--1664
+[]\TU/Tahoma(0)/m/n/10 เกณฑ์การประเมิน ได้แก่ ระบบต้องสามารถกลับมาใช้งานได้ภายใ
+นระยะเวลาที่กำหนดในแผนปฏิบัติการ,
+ []
+
+
+Overfull \hbox (23.24142pt too wide) in paragraph at lines 1660--1664
+\TU/Tahoma(0)/m/n/10 ผู้รับบริการมีความพึงพอใจต่อการแก้ไขปัญหาในระดับดีถึงดีมาก
+ และไม่มีผลกระทบต่อการให้บริการน้ำประปาในระยะยาว 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1667--1673
+[]\TU/Tahoma(0)/m/n/10 การปฏิบัติงานด้านการจัดการระบบผลิตน้ำประปาในมหาวิทยาลัยจ
+ำเป็นต้องดำเนินงานภายใต้หลักจรรยาบรรณ
+ []
+
+
+Overfull \hbox (86.99146pt too wide) in paragraph at lines 1667--1673
+\TU/Tahoma(0)/m/n/10 คุณธรรม และจริยธรรม เพื่อให้การปฏิบัติงานเป็นไปอย่างโปร่งใ
+ส มีความรับผิดชอบ และสร้างความเชื่อมั่นแก่ผู้รับบริการและสังคมโดยรวม
+ []
+
+
+Overfull \hbox (52.12164pt too wide) in paragraph at lines 1667--1673
+\TU/Tahoma(0)/m/n/10 ผู้ปฏิบัติงานจึงต้องยึดถือแนวทางตาม ข้อบังคับมหาวิทยาลัยสง
+ขลานครินทร์ ว่าด้วยจรรยาบรรณของผู้ปฏิบัติงานในมหาวิทยาลัย
+ []
+
+
+Overfull \hbox (72.53777pt too wide) in paragraph at lines 1667--1673
+\TU/Tahoma(0)/m/n/10 พ.ศ. 2559 รวมทั้งหลักคุณธรรมในการทำงาน เพื่อให้การปฏิบัติง
+านเป็นไปอย่างมีประสิทธิภาพและสอดคล้องกับมาตรฐานขององค์กร 
+ []
+
+
+Overfull \hbox (68.51163pt too wide) in paragraph at lines 1676--1683
+[]\TU/Tahoma(0)/m/n/10 เพื่อให้บุคลากรปฏิบัติงานอย่างซื่อสัตย์สุจริต มีความรับผ
+ิดชอบ ปฏิบัติหน้าที่ด้วยความโปร่งใส มหาวิทยาลัยได้วางข้อบังคับที่เรียกว่า
+ []
+
+
+Overfull \hbox (178.67232pt too wide) in paragraph at lines 1676--1683
+\TU/Tahoma(0)/m/n/10 “ข้อบังคับมหาวิทยาลัยสงขลานครินทร์ ว่าด้วยจรรยาบรรณของ ผู้
+ปฏิบัติงานในมหาวิทยาลัย พ.ศ.2559” เพื่อให้บุคลากรมหาวิทยาลัยต้องรักษาและปฏิบัติ
+ตนตาม
+ []
+
+
+Overfull \hbox (58.20728pt too wide) in paragraph at lines 1676--1683
+\TU/Tahoma(0)/m/n/10 จรรยาบรรณที่กำหนดไว้ตามข้อบังคับโดยเคร่งครัด ซึ่งมีข้อบังค
+ับว่าด้วยจรรยาบรรณ ต่อตนเอง ต่อการ ปฏิบัติงานและต่อหน่วยงาน
+ []
+
+
+Overfull \hbox (74.45906pt too wide) in paragraph at lines 1686--1689
+[]\TU/Tahoma(0)/m/n/10 1.1) ผู้ปฏิบัติงานในมหาวิทยาลัยพึงประพฤติปฏิบัติตามแนวพร
+ะราโชวาทของสมเด็จ พระมหิตลาธิเบศอดุลยเดชวิกรมพระบรมราชชนก
+ []
+
+
+Overfull \hbox (18.07072pt too wide) in paragraph at lines 1690--1693
+[]\TU/Tahoma(0)/m/n/10 1.2) ผู้ปฏิบัติงานในมหาวิทยาลัยพึงใช้วิชาชีพในการปฏิบัติ
+หน้าที่ด้วยความซื่อสัตย์ และ ไม่แสวงหาประโยชน์โดยมิชอบ
+ []
+
+
+Overfull \hbox (35.45354pt too wide) in paragraph at lines 1694--1696
+[]\TU/Tahoma(0)/m/n/10 1.3) ผู้ปฏิบัติงานในมหาวิทยาลัยพึงเป็นผู้มีศีลธรรมอันดี 
+และประพฤติตนให้เหมาะสม กับการเป็นผู้ปฏิบัติงานในมหาวิทยาลัย 
+ []
+
+
+Underfull \hbox (badness 2556) in paragraph at lines 1705--1707
+[]\TU/Tahoma(0)/m/n/10 2.2) ผู้ปฏิบัติงานในมหาวิทยาลัยพึงปฏิบัติหน้าที่อย่างเต็
+มกำลังความสามารถ รอบคอบ รวดเร็ว ขยันหมั่นเพียร
+ []
+
+
+Overfull \hbox (299.5126pt too wide) in paragraph at lines 1708--1710
+[]\TU/Tahoma(0)/m/n/10 2.3) ผู้ปฏิบัติงานในมหาวิทยาลัยพึงดูแลรักษาและใช้ทรัพย์ส
+ินของมหาวิทยาลัยอย่าง ประหยัดคุ้มค่า โดยระมัดระวังมิให้เสียหายหรือสิ้นเปลืองเยี
+่ยงวิญญูชนจะพึงปฏิบัติต่อทรัพย์สินของตนเอง 
+ []
+
+
+Overfull \hbox (6.23135pt too wide) in paragraph at lines 1713--1716
+[]\TU/Tahoma(0)/m/n/10 3.1) ผู้ปฏิบัติงานในมหาวิทยาลัยพึงมีความรับผิดชอบในการปฏ
+ิบัติงาน การให้ความ ร่วมมือช่วยเหลือกลุ่มงานของตน
+ []
+
+
+Overfull \hbox (178.02661pt too wide) in paragraph at lines 1713--1716
+\TU/Tahoma(0)/m/n/10 ทั้งในด้านการให้ความคิดเห็น การช่วยทำงาน และการแก้ปัญหา ร่
+วมกัน รวมทั้งการเสนอแนะในสิ่งที่เห็นว่าจะมีประโยชน์ต่อการพัฒนางานในความรับผิดชอ
+บด้วย 
+ []
+
+
+Overfull \hbox (25.13922pt too wide) in paragraph at lines 1721--1723
+[]\TU/Tahoma(0)/m/n/10 3.3) ผู้ปฏิบัติงานในมหาวิทยาลัยพึงปฏิบัติต่อผู้ร่วมงานตล
+อดจนผู้เกี่ยวข้องด้วยความ สุภาพมีน้ำใจและมนุษยสัมพันธ์อันดี 
+ []
+
+
+Underfull \hbox (badness 1275) in paragraph at lines 1724--1726
+[]\TU/Tahoma(0)/m/n/10 3.4) ผู้ปฏิบัติงานในมหาวิทยาลัยพึงละเว้นจากการนำผลงานของ
+ผู้อื่นมาเป็นของตน 4) จรรยาบรรณต่อนักศึกษา
+ []
+
+
+
+[19]
+Overfull \hbox (64.68044pt too wide) in paragraph at lines 1727--1732
+[]\TU/Tahoma(0)/m/n/10 4.1) ผู้ปฏิบัติงานในมหาวิทยาลัยพึงให้บริการต่อนักศึกษา ป
+ระชาชน และผู้รับบริการ อย่างเต็มกำลังความสามารถด้วยความเป็นธรรม
+ []
+
+
+Overfull \hbox (81.43481pt too wide) in paragraph at lines 1727--1732
+\TU/Tahoma(0)/m/n/10 เอื้อเฟื้อ มีน้ำใจ และใช้กิริยาวาจาที่สุภาพอ่อนโยน เมื่อเห
+็นว่าเรื่องใดไม่สามารถปฏิบัติได้ หรือไม่อยู่ในอำนาจหน้าที่ของตนจะต้องปฏิบัติ
+ []
+
+
+Underfull \hbox (badness 2376) in paragraph at lines 1727--1732
+\TU/Tahoma(0)/m/n/10 ควรชี้แจงเหตุผล หรือแนะนำให้ติดต่อยังหน่วยงานหรือบุคคลซึ่ง
+ตนทราบว่ามีอำนาจหน้าที่เกี่ยวข้องกับเรื่องนั้น ๆ
+ []
+
+
+Overfull \hbox (152.52873pt too wide) in paragraph at lines 1733--1738
+[]\TU/Tahoma(0)/m/n/10 4.2) ผู้ปฏิบัติงานในมหาวิทยาลัยพึงละเว้นการรับทรัพย์สิน 
+หรือประโยชน์อื่นใดซึ่งมี มูลค่าเกินกว่าปกติวิสัยที่วิญญูชนจะให้กันโดยเสน่หาจากผ
+ู้มารับบริการ
+ []
+
+
+Overfull \hbox (79.08292pt too wide) in paragraph at lines 1733--1738
+\TU/Tahoma(0)/m/n/10 หรือผู้ซึ่งอาจได้รับประโยชน์จาก การปฏิบัติหน้าที่นั้นหากได
+้รับไว้แล้ว และทราบภายหลังว่าทรัพย์สิน หรือประโยชน์อื่นใดที่รับไว้มีมูลค่า
+ []
+
+
+Overfull \hbox (5.90437pt too wide) in paragraph at lines 1739--1742
+[]\TU/Tahoma(0)/m/n/10 4.4.2 คุณธรรมและจริยธรรมในการทำงาน การมีคุณธรรมและจริยธร
+รมในการทำงานเป็นการทำงานอย่างมีจิตใจสำนึก
+ []
+
+
+Overfull \hbox (29.39397pt too wide) in paragraph at lines 1743--1746
+[]\TU/Tahoma(0)/m/n/10 1) มีความซื่อสัตย์ ในการทำงานเราจะต้องมีความซื่อสัตย์ต่อ
+หน้าที่และงานที่เราได้รับมอบหมาย ปฏิบัติงานด้วยความจริงใจ
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1747--1751
+[]\TU/Tahoma(0)/m/n/10 2) มีความเสียสละ ในการทำงานร่วมกับผู้อื่น เราจะต้องเห็นแ
+ก่ประโยชน์ส่วนรวมมากกว่า ประโยชน์ส่วนตน
+ []
+
+
+Overfull \hbox (39.28311pt too wide) in paragraph at lines 1747--1751
+\TU/Tahoma(0)/m/n/10 ไม่เห็นแก่ตัว รู้จักการให้และการแบ่งปัน ช่วยเหลือผู้อื่นโด
+ยไม่หวังผลตอบแทน เสียสละความสุขส่วนตัวเพื่อประโยชน์ส่วนรวม
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1752--1755
+[]\TU/Tahoma(0)/m/n/10 3) มีความยุติธรรม ในการทำงานต้องไม่ลำเอียงหรือยืดถือสิ่ง
+ใดสิ่งหนึ่งตามที่เราเชื่อต้องมี ความเป็นกลาง
+ []
+
+
+Overfull \hbox (3.07726pt too wide) in paragraph at lines 1756--1759
+[]\TU/Tahoma(0)/m/n/10 4) มีความประหยัด ในการทำงานเราจะต้องเรียนรู้จักอดออม ไม่
+ฟุ่มเฟือย ต้องคำนึงถึง ความคุ้มค่าในการใช้ทรัพยากร
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1756--1759
+\TU/Tahoma(0)/m/n/10 โดยการนำสิ่งที่เหลือใช้หรือสิ่งที่ไม่มีประโยชน์แล้วมาดัดแป
+ลง ซ่อมแซม หรือแก้ไข เพื่อใช้ในการทำงาน
+ []
+
+
+Overfull \hbox (78.30493pt too wide) in paragraph at lines 1760--1764
+[]\TU/Tahoma(0)/m/n/10 5) มีความขยันและอดทน ในการทำงานเราจะต้องมีความมุ่งมั่นต่
+องานที่เราได้รับ มอบหมาย เพื่อให้งานนั้นบรรลุเป้าหมายตามที่ได้ตั้งไว้
+ []
+
+
+Overfull \hbox (130.34918pt too wide) in paragraph at lines 1760--1764
+\TU/Tahoma(0)/m/n/10 เมื่อพบปัญหาหรืออุปสรรคในการทำงานให้นำ ปัญหาหรืออุปสรรคนั้
+นมาปรับปรุงและแก้ไขให้ดียิ่งขึ้น ซึ่งปัญหาหรืออุปสรรคเหล่านั้นจะเป็นบทเรียนที่
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1765--1768
+[]\TU/Tahoma(0)/m/n/10 6) มีความรับผิดชอบ ในการทำงานต้องมีความรับผิดชอบต่องานที
+่ได้รับมอบหมาย ผู้ร่วมงาน ผู้รับบริการ
+ []
+
+
+Overfull \hbox (75.5626pt too wide) in paragraph at lines 1769--1773
+[]\TU/Tahoma(0)/m/n/10 7) มีความตรงต่อเวลา เป็นวินัยพื้นฐานในการทำงาน มีความตรง
+ต่อเวลา ไม่มาทำงานสาย และต้องส่งงานที่ได้รับมอบหมายตามกำหนด
+ []
+
+
+Overfull \hbox (55.86676pt too wide) in paragraph at lines 1769--1773
+\TU/Tahoma(0)/m/n/10 เพราะถ้าเราไม่ส่งงานตามกำหนดจะทำให้ผู้ที่ทำงานต่อ จากเราได
+้รับผลกระทบ และจะทำให้งานนั้นไม่เสร็จตามเป้าหมายที่วางไว้
+ []
+
+
+Overfull \hbox (72.58386pt too wide) in paragraph at lines 1778--1782
+[]\TU/Tahoma(0)/m/n/10 บทนี้นำเสนอปัญหาและอุปสรรคที่พบจากการปฏิบัติงานจริงในการ
+จัดการผลิตน้ำประปาและการบำรุงรักษาระบบผลิตน้ำของหน่วยงาน
+ []
+
+
+Overfull \hbox (323.12262pt too wide) in paragraph at lines 1778--1782
+\TU/Tahoma(0)/m/n/10 โดยรวบรวมข้อมูลจากประสบการณ์ตรงของผู้ปฏิบัติงาน การบันทึกเ
+หตุการณ์ในสมุดบันทึกการปฏิบัติงาน รวมถึงการวิเคราะห์สาเหตุของปัญหาที่เกิดขึ้นใน
+กระบวนการผลิตและการให้บริการน้ำประปา 
+ []
+
+
+Overfull \hbox (19.39215pt too wide) in paragraph at lines 1783--1789
+[]\TU/Tahoma(0)/m/n/10 เนื้อหาในบทนี้มุ่งเน้นการวิเคราะห์สาเหตุของปัญหา พร้อมทั
+้งเสนอแนวทางในการแก้ไขและพัฒนางาน ทั้งในเชิงเทคนิค
+ []
+
+
+Overfull \hbox (94.53864pt too wide) in paragraph at lines 1783--1789
+\TU/Tahoma(0)/m/n/10 การบริหารจัดการ และการป้องกันปัญหาล่วงหน้า เพื่อให้ผู้ปฏิบ
+ัติงานสามารถใช้เป็นแนวทางในการตัดสินใจและแก้ไขปัญหาได้อย่างถูกต้อง
+ []
+
+
+Overfull \hbox (71.77008pt too wide) in paragraph at lines 1783--1789
+\TU/Tahoma(0)/m/n/10 รวดเร็ว และเป็นไปตามมาตรฐานเดียวกัน ตลอดจนสามารถพัฒนาระบบก
+ารผลิตน้ำประปาให้มีประสิทธิภาพและความยั่งยืนในระยะยาว 
+ []
+
+
+Overfull \hbox (41.77173pt too wide) in paragraph at lines 1792--1796
+\TU/Tahoma(0)/m/n/10 ด้าน ได้แก่ ด้านการผลิตน้ำประปา และด้านการบำรุงรักษา โดยรา
+ยละเอียดปัญหาและแนวทางแก้ไขสามารถสรุปได้ดังตารางที่
+ []
+
+
+Overfull \hbox (61.04195pt too wide) in paragraph at lines 1807--1808
+ []\TU/Tahoma(0)/b/n/10 ปัญหาและอุปสรรคในการปฏิบัติงาน 
+ []
+
+
+Overfull \hbox (46.82808pt too wide) in paragraph at lines 1819--1819
+\TU/Tahoma(0)/b/n/10 ด้านการปฏิบัติงานผลิตน้ำประปา|  
+ []
+
+
+Overfull \hbox (94.42574pt too wide) in paragraph at lines 1820--1820
+[]|\TU/Tahoma(0)/m/n/10 ระดับน้ำในบ่อเก็บน้ำใสลดลงต่ำกว่าเกณฑ์วิกฤต 
+ []
+
+
+Overfull \hbox (47.07008pt too wide) in paragraph at lines 1821--1822
+[]|\TU/Tahoma(0)/m/n/10 ความต้องการใช้น้ำสูงในช่วงเวลาเร่งด่วน 
+ []
+
+
+Overfull \hbox (82.81715pt too wide) in paragraph at lines 1821--1822
+\TU/Tahoma(0)/m/n/10 หรือในช่วงกิจกรรมขนาดใหญ่ภายในมหาวิทยาลัย|  
+ []
+
+
+Overfull \hbox (123.48901pt too wide) in paragraph at lines 1822--1824
+\TU/Tahoma(0)/m/n/10 เพิ่มความถี่ในการตรวจสอบระดับน้ำในช่วงที่มีการใช้น้ำสูง  
+ []
+
+
+Overfull \hbox (150.8523pt too wide) in paragraph at lines 1825--1825
+\TU/Tahoma(0)/m/n/10 วางแผนการเดินเครื่องผลิตน้ำล่วงหน้าเมื่อระดับน้ำใกล้ค่าควบ
+คุม|  
+ []
+
+
+Overfull \hbox (65.2104pt too wide) in paragraph at lines 1826--1828
+[]|\TU/Tahoma(0)/m/n/10 พัฒนาระบบตรวจวัดระดับน้ำแบบอัตโนมัติ 
+ []
+
+
+Overfull \hbox (38.7895pt too wide) in paragraph at lines 1826--1828
+\TU/Tahoma(0)/m/n/10 และระบบแจ้งเตือนผ่านระบบดิจิทัล|  
+ []
+
+
+Overfull \hbox (117.28706pt too wide) in paragraph at lines 1828--1828
+[]|\TU/Tahoma(0)/m/n/10 คุณภาพน้ำหลังผ่านระบบกรองไม่ผ่านเกณฑ์มาตรฐาน 
+ []
+
+
+Overfull \hbox (94.6775pt too wide) in paragraph at lines 1829--1829
+[]|\TU/Tahoma(0)/m/n/10 การปรับปริมาณสารเคมีไม่เหมาะสมกับคุณภาพน้ำดิบ 
+ []
+
+
+Overfull \hbox (19.72633pt too wide) in paragraph at lines 1829--1829
+\TU/Tahoma(0)/m/n/10 หรือประสิทธิภาพระบบกรองลดลง|  
+ []
+
+
+Overfull \hbox (19.36304pt too wide) in paragraph at lines 1829--1831
+\TU/Tahoma(0)/m/n/10 ระงับการจ่ายน้ำเข้าสู่ระบบทันที  
+ []
+
+
+Overfull \hbox (183.27417pt too wide) in paragraph at lines 1832--1832
+\TU/Tahoma(0)/m/n/10 ปรับปรุงกระบวนการผลิตน้ำใหม่จนกว่าคุณภาพน้ำจะผ่านเกณฑ์มาตร
+ฐาน|  
+ []
+
+
+Overfull \hbox (38.9604pt too wide) in paragraph at lines 1833--1835
+[]|\TU/Tahoma(0)/m/n/10 พัฒนาระบบติดตามคุณภาพน้ำแบบ 
+ []
+
+
+Overfull \hbox (53.48824pt too wide) in paragraph at lines 1835--1835
+\TU/Tahoma(0)/m/n/10 เกิดการจับตัวเป็นก้อนหรือเสื่อมสภาพ|  
+ []
+
+
+Overfull \hbox (83.55934pt too wide) in paragraph at lines 1836--1837
+[]|\TU/Tahoma(0)/m/n/10 การจัดเก็บสารเคมีในสภาพแวดล้อมที่ไม่เหมาะสม 
+ []
+
+
+Overfull \hbox (34.91188pt too wide) in paragraph at lines 1836--1837
+\TU/Tahoma(0)/m/n/10 หรือการจัดเก็บเกินระยะเวลาที่กำหนด|  
+ []
+
+
+Overfull \hbox (214.75854pt too wide) in paragraph at lines 1837--1839
+\TU/Tahoma(0)/m/n/10 ปรับปรุงพื้นที่จัดเก็บสารเคมีให้เป็นไปตามมาตรฐานความปลอดภั
+ยห้องปฏิบัติการ 
+ []
+
+
+Overfull \hbox (64.02124pt too wide) in paragraph at lines 1840--1840
+\TU/Tahoma(0)/m/n/10 ตรวจสอบคุณภาพสารเคมีก่อนนำมาใช้งาน|  
+ []
+
+
+Overfull \hbox (18.66255pt too wide) in paragraph at lines 1840--1842
+[]|\TU/Tahoma(0)/m/n/10 จัดทำระบบบริหารคลังสารเคมี 
+ []
+
+
+Overfull \hbox (29.60493pt too wide) in paragraph at lines 1840--1842
+\TU/Tahoma(0)/m/n/10 และฐานข้อมูลการจัดเก็บสารเคมี|  
+ []
+
+
+Overfull \hbox (98.3857pt too wide) in paragraph at lines 1843--1843
+[]|\TU/Tahoma(0)/m/n/10 เครื่องสูบน้ำหรือเครื่องจ่ายสารเคมีชำรุดกะทันหัน 
+ []
+
+
+Overfull \hbox (7.24312pt too wide) in paragraph at lines 1843--1843
+\TU/Tahoma(0)/m/n/10 ทำให้ระบบผลิตหยุดชะงัก|  
+ []
+
+
+Overfull \hbox (12.07985pt too wide) in paragraph at lines 1844--1844
+\TU/Tahoma(0)/m/n/10 หรือการบำรุงรักษาไม่ครอบคลุม|  
+ []
+
+
+Overfull \hbox (106.54077pt too wide) in paragraph at lines 1844--1846
+\TU/Tahoma(0)/m/n/10 ดำเนินการซ่อมบำรุงตามแผนการบำรุงรักษาเฉพาะกิจ  
+ []
+
+
+Overfull \hbox (49.96362pt too wide) in paragraph at lines 1847--1847
+\TU/Tahoma(0)/m/n/10 จัดหาวัสดุอุปกรณ์ทดแทนอย่างเร่งด่วน|  
+ []
+
+
+Overfull \hbox (34.00923pt too wide) in paragraph at lines 1847--1849
+[]|\TU/Tahoma(0)/m/n/10 พัฒนาระบบบำรุงรักษาเชิงป้องกัน 
+ []
+
+
+Overfull \hbox (100.8354pt too wide) in paragraph at lines 1847--1849
+\TU/Tahoma(0)/m/n/10 และการตรวจสอบเครื่องจักรตามรอบอย่างเคร่งครัด|  
+ []
+
+
+Overfull \hbox (182.13081pt too wide) in paragraph at lines 1849--1849
+[]|\TU/Tahoma(0)/m/n/10 ขาดแคลนอะไหล่สำรองเนื่องจากกระบวนการจัดซื้อจัดจ้างใช้เว
+ลานาน|  
+ []
+
+
+Overfull \hbox (23.39333pt too wide) in paragraph at lines 1850--1850
+[]|\TU/Tahoma(0)/m/n/10 การไม่มีแผนสำรองอะไหล่ที่จำเป็น 
+ []
+
+
+Overfull \hbox (38.89626pt too wide) in paragraph at lines 1850--1850
+\TU/Tahoma(0)/m/n/10 หรือไม่มีการวิเคราะห์การใช้งานอะไหล่|  
+ []
+
+
+Overfull \hbox (55.84741pt too wide) in paragraph at lines 1850--1852
+\TU/Tahoma(0)/m/n/10 วิเคราะห์รายการอะไหล่ที่มีการชำรุดบ่อย  
+ []
+
+
+Overfull \hbox (50.01733pt too wide) in paragraph at lines 1853--1853
+\TU/Tahoma(0)/m/n/10 จัดเตรียมรายการอะไหล่สำรองที่จำเป็น|  
+ []
+
+
+Overfull \hbox (78.49654pt too wide) in paragraph at lines 1853--1855
+[]|\TU/Tahoma(0)/m/n/10 พัฒนาระบบฐานข้อมูลพัสดุและอะไหล่สำรอง 
+ []
+
+
+Overfull \hbox (37.93013pt too wide) in paragraph at lines 1853--1855
+\TU/Tahoma(0)/m/n/10 พร้อมจัดทำแผนจัดซื้อประจำปีตาม 
+ []
+
+[20]
+Overfull \hbox (216.75705pt too wide) in paragraph at lines 1860--1862
+[]\TU/Tahoma(0)/m/n/10 เพื่อให้การบริหารจัดการระบบผลิตน้ำประปาของมหาวิทยาลัยมีป
+ระสิทธิภาพและความยั่งยืนมากยิ่งขึ้น จึงเสนอแนวทางการพัฒนาในระดับนโยบายและระดับก
+ารปฏิบัติงาน
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1867--1871
+[]\TU/Tahoma(0)/m/n/10 ควรสนับสนุนให้บุคลากรที่ปฏิบัติงานด้านระบบผลิตน้ำประปาได
+้รับการพัฒนาความรู้และทักษะอย่างต่อเนื่อง
+ []
+
+
+Underfull \hbox (badness 2020) in paragraph at lines 1874--1878
+[]\TU/Tahoma(0)/m/n/10 ควรสนับสนุนการนำเทคโนโลยีดิจิทัลเข้ามาใช้ในการบริหารจัดก
+ารระบบผลิตน้ำ เช่น ระบบ Smart Monitoring
+ []
+
+
+Overfull \hbox (132.89801pt too wide) in paragraph at lines 1881--1884
+[]\TU/Tahoma(0)/m/n/10 ควรส่งเสริมกิจกรรมแลกเปลี่ยนเรียนรู้ระหว่างหน่วยงานที่ดู
+แลระบบสาธารณูปโภคในวิทยาเขตต่าง ๆ เพื่อถอดบทเรียนจากประสบการณ์การปฏิบัติงาน
+ []
+
+
+Overfull \hbox (55.44196pt too wide) in paragraph at lines 1889--1892
+[]\TU/Tahoma(0)/m/n/10 ผู้ปฏิบัติงานควรบันทึกข้อมูลการตรวจสอบระบบ ปัญหาที่พบ แล
+ะแนวทางการแก้ไขลงในสมุดบันทึกการปฏิบัติงานอย่างสม่ำเสมอ
+ []
+
+
+Overfull \hbox (30.38986pt too wide) in paragraph at lines 1895--1898
+[]\TU/Tahoma(0)/m/n/10 ผู้ปฏิบัติงานต้องปฏิบัติตามขั้นตอนและมาตรฐานที่กำหนดไว้ใ
+นคู่มือปฏิบัติงานอย่างเคร่งครัด โดยเฉพาะในจุดควบคุมวิกฤต
+ []
+
+
+Overfull \hbox (290.07248pt too wide) in paragraph at lines 1901--1903
+[]\TU/Tahoma(0)/m/n/10 ผู้ปฏิบัติงานควรนำปัญหาและอุปสรรคที่เกิดขึ้นจากการปฏิบัต
+ิงานมาวิเคราะห์และสรุปบทเรียน เพื่อพัฒนาเป็นแนวทางการแก้ไขปัญหาและปรับปรุงกระบว
+นการทำงานให้มีประสิทธิภาพยิ่งขึ้น 
+ []
+
+
+Overfull \hbox (7.25671pt too wide) in paragraph at lines 1906--1911
+[]\TU/Tahoma(0)/m/n/10 การวิเคราะห์สาเหตุเชิงลึกเป็นกระบวนการสำคัญในการระบุสาเห
+ตุที่แท้จริงของปัญหาที่เกิดขึ้นในระบบผลิตน้ำประปา
+ []
+
+
+
+[21]
+Overfull \hbox (9.15451pt too wide) in paragraph at lines 1924--1925
+[]\TU/Tahoma(0)/b/n/10 ปัญหาที่เกิดขึ้น  
+ []
+
+
+Overfull \hbox (90.634pt too wide) in paragraph at lines 1940--1940
+[]|\TU/Tahoma(0)/m/n/10 ระดับน้ำในบ่อเก็บน้ำใสต่ำกว่ากำหนด|  
+ []
+
+
+Overfull \hbox (79.7164pt too wide) in paragraph at lines 1940--1940
+[]|\TU/Tahoma(0)/m/n/10 การตรวจสอบระดับน้ำไม่สม่ำเสมอ|  
+ []
+
+
+Overfull \hbox (85.3704pt too wide) in paragraph at lines 1941--1941
+[]|\TU/Tahoma(0)/m/n/10 เครื่องสูบน้ำทำงานไม่เต็มประสิทธิภาพ|  
+ []
+
+
+Overfull \hbox (44.43204pt too wide) in paragraph at lines 1941--1941
+[]|\TU/Tahoma(0)/m/n/10 ไม่มีระบบแจ้งเตือนระดับน้ำ|  
+ []
+
+
+Overfull \hbox (76.55634pt too wide) in paragraph at lines 1942--1943
+[]|\TU/Tahoma(0)/m/n/10 ความต้องการใช้น้ำสูงในช่วงเวลาเร่งด่วน|  
+ []
+
+
+Overfull \hbox (52.18674pt too wide) in paragraph at lines 1943--1943
+[]|\TU/Tahoma(0)/m/n/10 คุณภาพน้ำไม่ผ่านมาตรฐาน|  
+ []
+
+
+Overfull \hbox (55.06308pt too wide) in paragraph at lines 1943--1943
+[]|\TU/Tahoma(0)/m/n/10 การปรับสารเคมีไม่เหมาะสม|  
+ []
+
+
+Overfull \hbox (30.09209pt too wide) in paragraph at lines 1943--1943
+[]|\TU/Tahoma(0)/m/n/10 ระบบกรองน้ำเสื่อมสภาพ|  
+ []
+
+
+Overfull \hbox (116.46817pt too wide) in paragraph at lines 1944--1944
+[]|\TU/Tahoma(0)/m/n/10 ขั้นตอนการตรวจสอบคุณภาพน้ำไม่ครอบคลุม|  
+ []
+
+
+Overfull \hbox (24.37082pt too wide) in paragraph at lines 1944--1944
+[]|\TU/Tahoma(0)/m/n/10 สารเคมีเสื่อมคุณภาพ|  
+ []
+
+
+Overfull \hbox (67.53778pt too wide) in paragraph at lines 1945--1946
+[]|\TU/Tahoma(0)/m/n/10 คุณภาพน้ำดิบเปลี่ยนแปลงตามฤดูกาล|  
+ []
+
+
+Overfull \hbox (40.73166pt too wide) in paragraph at lines 1946--1946
+[]|\TU/Tahoma(0)/m/n/10 เครื่องจักรชำรุดกะทันหัน|  
+ []
+
+
+Overfull \hbox (59.04257pt too wide) in paragraph at lines 1946--1946
+[]|\TU/Tahoma(0)/m/n/10 ขาดการตรวจสอบเชิงป้องกัน|  
+ []
+
+
+Overfull \hbox (7.66045pt too wide) in paragraph at lines 1946--1946
+[]|\TU/Tahoma(0)/m/n/10 อุปกรณ์เสื่อมสภาพ|  
+ []
+
+
+Overfull \hbox (48.70938pt too wide) in paragraph at lines 1947--1947
+[]|\TU/Tahoma(0)/m/n/10 ไม่มีแผนบำรุงรักษาระยะยาว|  
+ []
+
+
+Overfull \hbox (28.92648pt too wide) in paragraph at lines 1947--1947
+[]|\TU/Tahoma(0)/m/n/10 อะไหล่ไม่พร้อมใช้งาน|  
+ []
+
+
+Overfull \hbox (65.3161pt too wide) in paragraph at lines 1947--1948
+[]|\TU/Tahoma(0)/m/n/10 ความชื้นและอุณหภูมิส่งผลต่ออุปกรณ์|  
+ []
+
+
+Overfull \hbox (39.63464pt too wide) in paragraph at lines 1953--1956
+[]\TU/Tahoma(0)/m/n/10 การประเมินความเสี่ยงเป็นเครื่องมือสำคัญในการวิเคราะห์โอก
+าสเกิดปัญหาและผลกระทบที่อาจเกิดขึ้นต่อระบบผลิตน้ำประปา
+ []
+
+
+Overfull \hbox (66.96866pt too wide) in paragraph at lines 1953--1956
+\TU/Tahoma(0)/m/n/10 โดยใช้การพิจารณา ระดับความรุนแรงของผลกระทบ และโอกาสเกิดเหต
+ุ เพื่อกำหนดระดับความเสี่ยงและแนวทางควบคุมที่เหมาะสม
+ []
+
+
+Overfull \hbox (31.74646pt too wide) in paragraph at lines 1971--1972
+ []\TU/Tahoma(0)/b/n/10 ความเสี่ยงที่อาจเกิดขึ้น 
+ []
+
+
+Overfull \hbox (4.81473pt too wide) in paragraph at lines 1975--1976
+ []\TU/Tahoma(0)/b/n/10 โอกาสเกิด 
+ []
+
+
+Overfull \hbox (22.76749pt too wide) in paragraph at lines 1977--1978
+ []\TU/Tahoma(0)/b/n/10 ระดับความเสี่ยง 
+ []
+
+
+Overfull \hbox (33.1576pt too wide) in paragraph at lines 1985--1985
+[]|\TU/Tahoma(0)/m/n/10 ระดับน้ำสำรองไม่เพียงพอ|  
+ []
+
+
+Overfull \hbox (7.6206pt too wide) in paragraph at lines 1985--1985
+[]|\TU/Tahoma(0)/m/n/10 การจ่ายน้ำไม่ต่อเนื่อง|  
+ []
+
+
+Overfull \hbox (98.64613pt too wide) in paragraph at lines 1986--1987
+[]|\TU/Tahoma(0)/m/n/10 เพิ่มการตรวจสอบระดับน้ำและวางแผนการผลิตล่วงหน้า|  
+ []
+
+
+Overfull \hbox (39.61267pt too wide) in paragraph at lines 1987--1987
+[]|\TU/Tahoma(0)/m/n/10 คุณภาพน้ำไม่ผ่านมาตรฐาน|  
+ []
+
+
+Overfull \hbox (20.44775pt too wide) in paragraph at lines 1987--1987
+[]|\TU/Tahoma(0)/m/n/10 กระทบต่อสุขภาพผู้ใช้น้ำ|  
+ []
+
+
+Overfull \hbox (120.8434pt too wide) in paragraph at lines 1988--1989
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบคุณภาพน้ำอย่างสม่ำเสมอและปรับกระบวนการผลิต|  
+ []
+
+
+Overfull \hbox (6.88806pt too wide) in paragraph at lines 1989--1989
+[]|\TU/Tahoma(0)/m/n/10 เครื่องสูบน้ำขัดข้อง|  
+ []
+
+
+Overfull \hbox (2.1128pt too wide) in paragraph at lines 1989--1989
+[]|\TU/Tahoma(0)/m/n/10 ระบบผลิตหยุดชะงัก|  
+ []
+
+
+Overfull \hbox (100.06703pt too wide) in paragraph at lines 1990--1991
+[]|\TU/Tahoma(0)/m/n/10 ดำเนินการบำรุงรักษาเชิงป้องกันและเตรียมเครื่องสำรอง|  
+ []
+
+
+Overfull \hbox (1.78552pt too wide) in paragraph at lines 1991--1991
+[]|\TU/Tahoma(0)/m/n/10 ขาดแคลนสารเคมี|  
+ []
+
+
+Overfull \hbox (49.34912pt too wide) in paragraph at lines 1991--1991
+[]|\TU/Tahoma(0)/m/n/10 ไม่สามารถควบคุมคุณภาพน้ำได้|  
+ []
+
+
+Overfull \hbox (41.01918pt too wide) in paragraph at lines 1992--1993
+[]|\TU/Tahoma(0)/m/n/10 จัดทำแผนสำรองและควบคุมคลังสารเคมี|  
+ []
+
+
+Overfull \hbox (186.21017pt too wide) in paragraph at lines 1998--2000
+[]\TU/Tahoma(0)/m/n/10 จุดควบคุมวิกฤตเป็นขั้นตอนสำคัญในกระบวนการผลิตน้ำที่ต้องค
+วบคุมอย่างใกล้ชิด เพื่อป้องกันความเสี่ยงที่อาจส่งผลต่อคุณภาพน้ำและความปลอดภัยขอ
+งผู้ใช้น้ำ
+ []
+
+
+Overfull \hbox (27.36331pt too wide) in paragraph at lines 2012--2013
+ []\TU/Tahoma(0)/b/n/10 ขั้นตอนกระบวนการผลิต 
+ []
+
+
+Overfull \hbox (22.21727pt too wide) in paragraph at lines 2026--2026
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบค่าความขุ่นและค่า 
+ []
+
+
+Overfull \hbox (42.32436pt too wide) in paragraph at lines 2026--2027
+[]|\TU/Tahoma(0)/m/n/10 อยู่ในเกณฑ์มาตรฐานที่กำหนด|  
+ []
+
+
+Overfull \hbox (11.01955pt too wide) in paragraph at lines 2027--2028
+[]|\TU/Tahoma(0)/m/n/10 ตรวจวัดและบันทึกผล|  
+ []
+
+
+Overfull \hbox (25.91844pt too wide) in paragraph at lines 2028--2028
+[]|\TU/Tahoma(0)/m/n/10 ควบคุมปริมาณสารส้มจากผล 
+ []
+
+
+Overfull \hbox (17.46596pt too wide) in paragraph at lines 2029--2029
+[]|\TU/Tahoma(0)/m/n/10 ปริมาณสารเคมีเหมาะสม|  
+ []
+
+
+Overfull \hbox (32.1133pt too wide) in paragraph at lines 2029--2030
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบผลการตกตะกอน|  
+ []
+
+
+Overfull \hbox (15.12813pt too wide) in paragraph at lines 2030--2030
+[]|\TU/Tahoma(0)/m/n/10 ประสิทธิภาพระบบกรอง|  
+ []
+
+
+Overfull \hbox (50.52293pt too wide) in paragraph at lines 2030--2030
+[]|\TU/Tahoma(0)/m/n/10 ตรวจสอบความขุ่นของน้ำหลังกรอง|  
+ []
+
+
+Overfull \hbox (43.69643pt too wide) in paragraph at lines 2031--2031
+[]|\TU/Tahoma(0)/m/n/10 ความขุ่นไม่เกินเกณฑ์มาตรฐาน|  
+ []
+
+
+Overfull \hbox (1.53712pt too wide) in paragraph at lines 2031--2032
+[]|\TU/Tahoma(0)/m/n/10 ตรวจวัดค่าความขุ่น|  
+ []
+
+
+Overfull \hbox (7.45235pt too wide) in paragraph at lines 2032--2032
+[]|\TU/Tahoma(0)/m/n/10 ปริมาณคลอรีนตกค้าง|  
+ []
+
+
+Overfull \hbox (49.58998pt too wide) in paragraph at lines 2032--2033
+[]|\TU/Tahoma(0)/m/n/10 คลอรีนอิสระตามเกณฑ์มาตรฐาน|  
+ []
+
+
+Overfull \hbox (17.86057pt too wide) in paragraph at lines 2039--2041
+[]\TU/Tahoma(0)/m/n/10 เพื่อให้ระบบการผลิตน้ำประปาของมหาวิทยาลัยมีความทันสมัยแล
+ะมีประสิทธิภาพมากยิ่งขึ้น ควรมีการพัฒนาในด้านต่าง
+ []
+
+
+Overfull \hbox (132.84756pt too wide) in paragraph at lines 2044--2047
+\TU/Tahoma(0)/m/n/10 คุณภาพน้ำ และสถานะการทำงานของเครื่องจักรแบบ Real-time ซึ่ง
+จะช่วยให้ผู้ปฏิบัติงานสามารถติดตามสถานการณ์และแก้ไขปัญหาได้อย่างรวดเร็ว 
+ []
+
+
+Underfull \hbox (badness 4765) in paragraph at lines 2050--2053
+[]\TU/Tahoma(0)/m/n/10 ควรจัดทำฐานข้อมูลการปฏิบัติงาน เช่น ข้อมูลคุณภาพน้ำ ประว
+ัติการซ่อมบำรุงเครื่องจักร และข้อมูลการใช้น้ำ
+ []
+
+
+Overfull \hbox (56.90842pt too wide) in paragraph at lines 2056--2059
+[]\TU/Tahoma(0)/m/n/10 ควรนำเทคโนโลยีวิเคราะห์ข้อมูลและเซนเซอร์ตรวจสอบสภาพเครื่
+องจักรมาใช้ เพื่อคาดการณ์การเสื่อมสภาพของอุปกรณ์ล่วงหน้า
+ []
+
+
+
+[22]
+Underfull \hbox (badness 10000) in paragraph at lines 2062--2065
+[]\TU/Tahoma(0)/m/n/10 ควรส่งเสริมให้บุคลากรได้รับการฝึกอบรมเกี่ยวกับเทคโนโลยีก
+ารผลิตน้ำสมัยใหม่ การบริหารจัดการระบบน้ำ
+ []
+
+Missing character: There is no  in font Tahoma/OT:script=latn;language=dflt;ma
+pping=tex-text;!
+Missing character: There is no  in font Tahoma/OT:script=latn;language=dflt;ma
+pping=tex-text;!
+Missing character: There is no  in font Tahoma/OT:script=latn;language=dflt;ma
+pping=tex-text;!
+LaTeX Font Info:    Font shape `TU/Tahoma(0)/m/it' will be
+(Font)              scaled to size 10.0pt on input line 2100.
+File: my_workbook_media/media/image4.png Graphic file (type bmp)
+<my_workbook_media/media/image4.png>
+
+
+[23]
+File: my_workbook_media/media/image5.png Graphic file (type bmp)
+<my_workbook_media/media/image5.png>
+
+
+[24]
+File: my_workbook_media/media/image6.png Graphic file (type bmp)
+<my_workbook_media/media/image6.png>
+
+
+[25]
+File: my_workbook_media/media/image7.png Graphic file (type bmp)
+<my_workbook_media/media/image7.png>
+
+
+[26]
+File: my_workbook_media/media/image8.png Graphic file (type bmp)
+<my_workbook_media/media/image8.png>
+
+
+[27]
+Missing character: There is no  in font Tahoma/OT:script=latn;language=dflt;ma
+pping=tex-text;!
+Missing character: There is no  in font Tahoma/OT:script=latn;language=dflt;ma
+pping=tex-text;!
+Missing character: There is no  in font Tahoma/OT:script=latn;language=dflt;ma
+pping=tex-text;!
+
+Overfull \hbox (351.31436pt too wide) in paragraph at lines 2147--2150
+[]\TU/Tahoma(0)/b/n/10 ภาคผนวก ข \TU/Tahoma(0)/m/it/10 ประกาศกระทรวงทรัพยากรธรร
+มชาติและสิ่งแวดล้อม เรื่อง กำหนดหลักเกณฑและมาตรการในทางวิชาการสำหรับการปองกัน
+ดานสาธารณสุขและการปองกันในเรื่องสิ่งแวดลอมเป็นพิษ
+ []
+
+File: my_workbook_media/media/image9.png Graphic file (type bmp)
+<my_workbook_media/media/image9.png>
+
+
+[28]
+File: my_workbook_media/media/image10.png Graphic file (type bmp)
+<my_workbook_media/media/image10.png>
+
+
+[29]
+File: my_workbook_media/media/image11.png Graphic file (type bmp)
+<my_workbook_media/media/image11.png>
+
+
+[30]
+File: my_workbook_media/media/image12.png Graphic file (type bmp)
+<my_workbook_media/media/image12.png>
+
+
+[31]
+File: my_workbook_media/media/image13.png Graphic file (type bmp)
+<my_workbook_media/media/image13.png>
+
+
+[32]
+File: my_workbook_media/media/image14.png Graphic file (type bmp)
+<my_workbook_media/media/image14.png>
+
+
+[33]
+File: my_workbook_media/media/image15.png Graphic file (type bmp)
+<my_workbook_media/media/image15.png>
+
+
+[34]
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
+(Font)              scaled to size 8.8581pt on input line 2187.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(1)/m/n' will be
+(Font)              scaled to size 6.32721pt on input line 2187.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 2
+187.
+ (C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/lm\omllmm.fd
+File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(2)/m/n' will be
+(Font)              scaled to size 12.65579pt on input line 2187.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(2)/m/n' will be
+(Font)              scaled to size 8.85905pt on input line 2187.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(2)/m/n' will be
+(Font)              scaled to size 6.3279pt on input line 2187.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
+(Font)              scaled to size 12.6532pt on input line 2187.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
+(Font)              scaled to size 8.85724pt on input line 2187.
+LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
+(Font)              scaled to size 6.3266pt on input line 2187.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 218
+7.
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/microtype\mt-msa.cfg
+File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 218
+7.
+
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX1\tex/latex/microtype\mt-msb.cfg
+File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
+)
+Overfull \hbox (56.87126pt too wide) in paragraph at lines 2239--2240
+[]|\TU/Tahoma(0)/m/it/10 กองกายภาพและสิ่งแวดล้อมวิทยาเขตปัตตานี  
+ []
+
+
+
+[35]
+Overfull \hbox (20.28082pt too wide) in paragraph at lines 2250--2253
+[]\TU/Tahoma(0)/m/it/10 ควบคุมและบริหารจัดการระบบผลิต–จ่ายน้ำประปา และระบบสุขาภ
+ิบาล ให้มีประสิทธิภาพและเป็นไปตามมาตรฐาน 
+ []
+
+
+Overfull \hbox (5.30688pt too wide) in paragraph at lines 2257--2260
+[]\TU/Tahoma(0)/m/it/10 ศึกษา สำรวจ ออกแบบ เขียนแบบ และควบคุมงานก่อสร้างหรือซ่อ
+มบำรุงด้านวิศวกรรมโยธาและสาธารณูปโภค 
+ []
+
+
+Overfull \hbox (38.03635pt too wide) in paragraph at lines 2260--2263
+[]\TU/Tahoma(0)/m/it/10 ประสานงานและให้คำปรึกษาด้านวิศวกรรม รวมทั้งปฏิบัติหน้าท
+ี่คณะกรรมการตรวจการจ้างและตรวจรับพัสดุและงานอื่น
+ []
+
+
+
+[36] (my_workbook.aux)
+ ***********
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+ ***********
+
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 19017 strings out of 408644
+ 345248 string characters out of 5744686
+ 941681 words of memory out of 5000000
+ 41840 multiletter control sequences out of 15000+600000
+ 562454 words of font info for 78 fonts, out of 8000000 for 9000
+ 1348 hyphenation exceptions out of 8191
+ 90i,7n,116p,1019b,520s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+Output written on my_workbook.pdf (36 pages).

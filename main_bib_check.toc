@@ -1,0 +1,65 @@
+\contentsline {chapter}{คำนำ}{ก}{chapter*.1}%
+\contentsline {chapter}{กิตติกรรมประกาศ}{ข}{chapter*.2}%
+\contentsline {chapter}{สารบัญ}{ค}{section*.3}%
+\contentsline {chapter}{สารบัญตาราง}{ง}{section*.4}%
+\contentsline {chapter}{สารบัญภาพ}{จ}{section*.5}%
+\contentsline {chapter}{สารบัญภาคผนวก}{ฉ}{chapter*.7}%
+\contentsline {chapter}{\numberline {1}บทนำ}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}ความเป็นมา/ความจำเป็น/ความสำคัญ}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}วัตถุประสงค์}{2}{section.1.2}%
+\contentsline {section}{\numberline {1.3}ขอบเขต}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}นิยามศัพท์เฉพาะ/คำจำกัดความ}{3}{section.1.4}%
+\contentsline {chapter}{\numberline {2}บทบาทหน้าที่ความรับผิดชอบ}{5}{chapter.2}%
+\contentsline {section}{\numberline {2.1}บทบาทหน้าที่ความรับผิดชอบของตำแหน่ง}{5}{section.2.1}%
+\contentsline {section}{\numberline {2.2}ลักษณะงานที่ปฏิบัติ}{6}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}ด้านการปฏิบัติการ}{6}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}ด้านการวางแผน}{6}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}ด้านการประสานงาน}{7}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.2.4}ด้านการบริการ}{7}{subsection.2.2.4}%
+\contentsline {section}{\numberline {2.3}โครงสร้างการบริหารจัดการ}{7}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}โครงสร้างองค์กร}{8}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}โครงสร้างการบริหาร}{8}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}โครงสร้างการปฏิบัติงาน}{9}{subsection.2.3.3}%
+\contentsline {chapter}{\numberline {3}หลักเกณฑ์วิธีการปฏิบัติงานและเงื่อนไข}{11}{chapter.3}%
+\contentsline {section}{\numberline {3.1}หลักเกณฑ์การปฏิบัติงาน}{11}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}มาตรฐานคุณภาพน้ำประปา (เกณฑ์กรมอนามัย พ.ศ. 2563)}{11}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}มาตรฐานน้ำบาดาลเพื่อการบริโภค}{11}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.3}มาตรฐานการจัดซื้อจัดจ้างและการบริหารพัสดุ ในการดำเนินงานผลิตและบำรุงรักษา}{12}{subsection.3.1.3}%
+\contentsline {subsection}{\numberline {3.1.4}มาตรฐานจรรยาบรรณและระเบียบปฏิบัติของบุคลากร (ข้อบังคับ ม.อ. พ.ศ. 2559)}{12}{subsection.3.1.4}%
+\contentsline {subsection}{\numberline {3.1.5}มาตรฐานความปลอดภัยและอาชีวอนามัยในการทำงาน}{12}{subsection.3.1.5}%
+\contentsline {section}{\numberline {3.2}วิธีการปฏิบัติงาน}{12}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}การบำรุงรักษา}{12}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}การปฏิบัติงานผลิตน้ำประปา}{13}{subsection.3.2.2}%
+\contentsline {section}{\numberline {3.3}เงื่อนไข/ข้อสังเกต/ข้อควรระวัง/สิ่งที่ควรคำนึงถึงในการปฏิบัติงาน}{14}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}เงื่อนไขและข้อสังเกตด้านกระบวนการผลิต}{14}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}ข้อควรระวังด้านการบำรุงรักษาและอุปกรณ์}{14}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}สิ่งที่ควรคำนึงถึงด้านความปลอดภัยและอาชีวอนามัย}{14}{subsection.3.3.3}%
+\contentsline {subsection}{\numberline {3.3.4}การรับมือกับความเสี่ยงและสถานการณ์ฉุกเฉิน}{14}{subsection.3.3.4}%
+\contentsline {section}{\numberline {3.4}แนวคิด/งานวิจัยที่เกี่ยวข้อง}{15}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}แนวคิดเกี่ยวกับกระบวนการผลิตและปรับปรุงคุณภาพน้ำ}{15}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}มาตรฐานและเกณฑ์อ้างอิงที่เกี่ยวข้อง}{15}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}แนวคิดการพัฒนางานประจำสู่นวัตกรรมการให้บริการ}{15}{subsection.3.4.3}%
+\contentsline {subsection}{\numberline {3.4.4}งานวิจัยและสถิติที่เกี่ยวข้อง}{16}{subsection.3.4.4}%
+\contentsline {chapter}{\numberline {4}เทคนิคในการปฏิบัติงาน}{17}{chapter.4}%
+\contentsline {section}{\numberline {4.1}กิจกรรม/แผนปฏิบัติงาน}{17}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}กิจกรรมและแผนด้านการบำรุงรักษา}{17}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}กิจกรรมและแผนด้านการปฏิบัติงานผลิตน้ำประปา}{18}{subsection.4.1.2}%
+\contentsline {section}{\numberline {4.2}ขั้นตอนการปฏิบัติงาน}{24}{section.4.2}%
+\contentsline {section}{\numberline {4.3}วิธีการติดตามและประเมินผลการปฏิบัติงาน}{31}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}การติดตามและประเมินผลงานด้านการผลิตน้ำประปา}{31}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}การติดตามและประเมินผลงานด้านการบำรุงรักษา}{32}{subsection.4.3.2}%
+\contentsline {section}{\numberline {4.4}จรรยาบรรณ/คุณธรรม/จริยธรรมในการปฏิบัติงาน}{33}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}จรรยาบรรณของผู้ปฏิบัติงานในมหาวิทยาลัย พ.ศ.2559}{33}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}คุณธรรมและจริยธรรมในการทำงาน}{34}{subsection.4.4.2}%
+\contentsline {chapter}{\numberline {5}ปัญหาอุปสรรคและแนวทางในการแก้ไขและพัฒนางาน}{36}{chapter.5}%
+\contentsline {section}{\numberline {5.1}ปัญหาอุปสรรคในการปฏิบัติงาน และแนวทางแก้ไขและพัฒนา}{36}{section.5.1}%
+\contentsline {section}{\numberline {5.2}ข้อเสนอแนะเพื่อการพัฒนาระบบการจัดการน้ำประปา}{37}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}ข้อเสนอแนะสำหรับผู้บริหาร}{37}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}ข้อเสนอแนะสำหรับผู้ปฏิบัติงาน}{38}{subsection.5.2.2}%
+\contentsline {section}{\numberline {5.3}การวิเคราะห์สาเหตุเชิงลึกของปัญหา}{38}{section.5.3}%
+\contentsline {section}{\numberline {5.4}การประเมินความเสี่ยงของระบบผลิตน้ำประปา (Risk Assessment)}{39}{section.5.4}%
+\contentsline {section}{\numberline {5.5}จุดควบคุมวิกฤตของระบบผลิตน้ำประปา}{39}{section.5.5}%
+\contentsline {section}{\numberline {5.6}แนวทางการพัฒนาระบบผลิตน้ำประปาในอนาคต}{40}{section.5.6}%
+\contentsline {chapter}{บรรณานุกรม}{41}{chapter*.22}%
+\contentsline {chapter}{ภาคผนวก}{42}{appendix*.23}%
+\contentsline {chapter}{ประวัติผู้เขียน}{69}{appendix*.54}%

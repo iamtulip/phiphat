@@ -1,0 +1,287 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+  10pt,
+  a4paper,
+  oneside,
+  openany,
+]{book}
+\usepackage{xcolor}
+\usepackage[left=1.5in,right=1in,top=1in,bottom=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[
+    Scale=1.6,
+    Path={C:/Users/Admin/AppData/Local/Microsoft/Windows/Fonts/},
+    UprightFont={THSarabun.ttf},
+    BoldFont={THSarabun Bold.ttf},
+    ItalicFont={THSarabun Italic.ttf},
+    BoldItalicFont={THSarabun BoldItalic.ttf}
+  ]{TH SarabunPSK}
+  \setmonofont[]{Consolas}
+  \XeTeXlinebreaklocale "th"
+  \XeTeXlinebreakskip = 0pt plus 1pt
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\ifPDFTeX
+  \IfFileExists{microtype.sty}{%
+    \usepackage[]{microtype}
+    \UseMicrotypeSet[protrusion]{basicmath}
+  }{}
+\fi
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \setlength{\parindent}{1.5cm}
+  \setlength{\parskip}{0pt}
+}{% if KOMA class
+  \KOMAoptions{parskip=false}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\usepackage{pdfpages}
+\usepackage{float}
+\usepackage{multirow}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{indentfirst}
+\usepackage{setspace}
+\onehalfspacing
+\raggedbottom
+\setlength{\LTpre}{0.5\baselineskip}
+\setlength{\LTpost}{0.5\baselineskip}
+\usepackage{chngcntr}
+\counterwithout{figure}{chapter}
+\renewcommand{\thefigure}{\arabic{figure}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+
+\renewcommand{\contentsname}{สารบัญ}
+\renewcommand{\chaptername}{บทที่}
+\renewcommand{\listtablename}{สารบัญตาราง}
+\renewcommand{\listfigurename}{สารบัญภาพ}
+\renewcommand{\figurename}{ภาพ}
+
+\usepackage{tocloft}
+\setcounter{tocdepth}{1}
+\setlength{\cftbeforechapskip}{0.35em}
+\renewcommand{\cftchappresnum}{บทที่~}
+\setlength{\cftchapnumwidth}{4.5em}
+\renewcommand{\cftfigpresnum}{\bfseries ภาพที่\ }
+\renewcommand{\cftfigaftersnum}{\normalfont}
+\settowidth{\cftfignumwidth}{\bfseries ภาพที่\ 5\ }
+\renewcommand{\cfttabpresnum}{ตารางที่~}
+\setlength{\cfttabnumwidth}{5.5em}
+\renewcommand{\cfttoctitlefont}{\hfill\Large\bfseries}
+\renewcommand{\cftaftertoctitle}{%
+  \hfill\mbox{}\par\normalsize\mbox{}\hfill หน้า\par\vspace{4pt}%
+}
+\renewcommand{\cftlottitlefont}{\hfill\Large\bfseries}
+\renewcommand{\cftafterlottitle}{%
+  \hfill\mbox{}\par\normalsize\mbox{}\hfill หน้า\par\vspace{4pt}%
+}
+\renewcommand{\cftloftitlefont}{\hfill\Large\bfseries}
+\renewcommand{\cftafterloftitle}{%
+  \hfill\mbox{}\par\normalsize\mbox{}\hfill หน้า\par\vspace{4pt}%
+}
+\renewcommand{\contentsname}{สารบัญ}
+\renewcommand{\listtablename}{สารบัญตาราง}
+\renewcommand{\listfigurename}{สารบัญภาพ}
+\newcommand{\centerleftcell}[2][0.78\linewidth]{%
+  \makebox[\linewidth][c]{\parbox[t]{#1}{\raggedright #2}}%
+}
+\makeatletter
+\newcommand{\manualfooter}{%
+  \relax
+}
+\def\ps@headings{%
+  \let\@mkboth\markboth
+  \def\@oddhead{\hfil\thepage}%
+  \def\@evenhead{\hfil\thepage}%
+  \def\@oddfoot{\manualfooter}%
+  \def\@evenfoot{\manualfooter}%
+}
+\def\ps@myheadings{%
+  \let\@mkboth\@gobbletwo
+  \def\@oddhead{\hfil\thepage}%
+  \def\@evenhead{\hfil\thepage}%
+  \def\@oddfoot{\manualfooter}%
+  \def\@evenfoot{\manualfooter}%
+}
+\def\ps@plain{%
+  \let\@mkboth\@gobbletwo
+  \def\@oddhead{\hfil\thepage}%
+  \def\@evenhead{\hfil\thepage}%
+  \def\@oddfoot{\manualfooter}%
+  \def\@evenfoot{\manualfooter}%
+}
+\newcommand{\listappendixname}{สารบัญภาคผนวก}
+\newcommand{\listofappendices}{%
+  \chapter*{\listappendixname}%
+  \addcontentsline{toc}{chapter}{\listappendixname}%
+  \par\normalsize\mbox{}\hfill หน้า\par\vspace{4pt}%
+  \@starttoc{app}%
+}
+\newcommand{\addappendixentry}[1]{%
+  \addcontentsline{app}{section}{#1}%
+}
+\newcommand{\appendixcover}[2]{%
+  \clearpage
+  \phantomsection
+  \addappendixentry{\protect\textbf{#1} #2}%
+  \thispagestyle{plain}%
+  \vspace*{\fill}
+  \begin{center}
+    {\Large\bfseries #1\par}
+    \vspace{0.8cm}
+    {\normalsize #2\par}
+  \end{center}
+  \vspace*{\fill}
+  \clearpage
+}
+\patchcmd{\@chapter}{\addtocontents{lof}{\protect\addvspace{10\p@}}}{}{}{}
+\patchcmd{\@chapter}{\addtocontents{lot}{\protect\addvspace{10\p@}}}{}{}{}
+\def\@makechapterhead#1{%
+  \vspace*{20pt}%
+  {\parindent \z@ \centering \normalfont
+    \ifnum \c@secnumdepth >\m@ne
+      \fontsize{12.5pt}{15pt}\selectfont\bfseries \@chapapp\space \thechapter
+      \par\nobreak
+      \vskip 12pt
+    \fi
+    \fontsize{13.75pt}{16.5pt}\selectfont\bfseries #1\par\nobreak
+    \vskip 24pt
+  }%
+}
+\def\@makeschapterhead#1{%
+  \vspace*{20pt}%
+  {\parindent \z@ \centering
+    \normalfont\fontsize{13.75pt}{16.5pt}\selectfont\bfseries #1\par\nobreak
+    \vskip 24pt
+  }%
+}
+\renewcommand\section{\@startsection {section}{1}{\z@}%
+  {-2.5ex \@plus -1ex \@minus -.2ex}%
+  {1.5ex \@plus .2ex}%
+  {\normalfont\fontsize{11.25pt}{13.5pt}\selectfont\bfseries}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+  {-2ex \@plus -1ex \@minus -.2ex}%
+  {1.25ex \@plus .2ex}%
+  {\normalfont\fontsize{10.625pt}{12.75pt}\selectfont\bfseries}}
+\makeatother
+
+\newcommand{\thaialph}[1]{%
+  \ifcase#1%
+  \or ก\or ข\or ค\or ง\or จ%
+  \or ฉ\or ช\or ซ\or ญ\or ด%
+  \or ต\or ถ\or ท\or น\or บ%
+  \or ป\or ผ\or พ\or ฝ\or ฟ%
+  \or ภ\or ม\or ย\or ร\or ล%
+  \or ว\or ส\or ห\or อ\or ฮ%
+  \fi%
+}
+
+\begin{document}
+\pagestyle{plain}
+
+\frontmatter
+\input{frontmatter/titlepage}
+
+\setcounter{page}{1}
+\renewcommand{\thepage}{\thaialph{\value{page}}}
+\input{frontmatter/preface}
+\input{frontmatter/acknowledgement}
+
+\clearpage\phantomsection
+\addcontentsline{toc}{chapter}{สารบัญ}
+\tableofcontents
+\clearpage\phantomsection
+\addcontentsline{toc}{chapter}{สารบัญตาราง}
+\begingroup
+\renewcommand{\addvspace}[1]{}
+\listoftables
+\endgroup
+\clearpage\phantomsection
+\addcontentsline{toc}{chapter}{สารบัญภาพ}
+\begingroup
+\renewcommand{\addvspace}[1]{}
+\listoffigures
+\endgroup
+\clearpage\phantomsection
+\listofappendices
+
+\mainmatter
+\input{chapters/chapter01}
+\input{chapters/chapter02}
+\input{chapters/chapter03}
+\input{chapters/chapter04}
+\input{chapters/chapter05}
+
+\backmatter
+\clearpage
+\pagestyle{plain}
+\markboth{}{}
+\input{backmatter/bibliography}
+\appendix
+\input{backmatter/appendix}
+\newpage
+\input{backmatter/appendix_reportform}
+\newpage
+\input{backmatter/appendix_weekly}
+\newpage
+\input{backmatter/appendix_monthly}
+\newpage
+\input{backmatter/appendix_yearly}
+\newpage
+\input{backmatter/appendix_note}
+\newpage
+\input{backmatter/appendix_jartest}
+\newpage
+\input{backmatter/author}
+
+\end{document}

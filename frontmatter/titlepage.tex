@@ -1,0 +1,54 @@
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  \definecolor{psunavy}{HTML}{1F5B96}
+  \definecolor{psudark}{HTML}{172843}
+  \definecolor{psublue}{HTML}{4A9BDD}
+  \definecolor{psulight}{HTML}{DCECF8}
+  \definecolor{psupale}{HTML}{EEF7FC}
+  \definecolor{psutext}{HTML}{1D2B42}
+  \definecolor{psugray}{HTML}{777F89}
+
+  \node[anchor=south west,inner sep=0pt] at (current page.south west)
+    {\includegraphics[width=\paperwidth,height=\paperheight]{frontmatter/plain4.png}};
+
+  % Bottom university band
+  \fill[psunavy] (current page.south west) rectangle ([yshift=1.28cm]current page.south east);
+
+  % Official PSU badge
+  \node at ([yshift=-4.50cm]current page.north)
+    {\includegraphics[width=4.20cm]{frontmatter/psu_logo_official.png}};
+
+  % Main title block
+  \node[align=center,text=psutext] at ([yshift=-9.65cm]current page.north) {%
+    {\fontsize{24}{30}\selectfont\bfseries คู่มือปฏิบัติงาน}\\[0.45cm]
+    {\fontsize{34}{42}\selectfont\bfseries การจัดการการผลิตน้ำประปา}\\[0.35cm]
+    {\fontsize{24}{30}\selectfont มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี}%
+  };
+
+  % Center divider from the cover reference
+  \node at ([yshift=-13.45cm]current page.north)
+    {\includegraphics[width=8.80cm]{frontmatter/cover_center_divider.png}};
+
+  % Author block
+  \node[align=center,text=psutext] at ([yshift=-16.55cm]current page.north) {%
+    {\fontsize{20}{25}\selectfont\color{psugray} โดย}\\[0.82cm]
+    {\fontsize{25}{32}\selectfont\bfseries นายพิพัฒน์ โพธิ์แก้ว}\\[0.55cm]
+    {\fontsize{21}{27}\selectfont\color{psutext} วิศวกร}%
+  };
+
+  \node[align=center,text=psutext] at ([yshift=8.00cm]current page.south)
+    {{\fontsize{19}{23}\selectfont\bfseries งานสาธารณูปการ หน่วยประปา}};
+  \draw[psugray!35,line width=.55pt]
+    ([xshift=-1.78cm,yshift=6.78cm]current page.south) --
+    ([xshift=1.78cm,yshift=6.78cm]current page.south);
+  \node[align=center,text=psutext] at ([yshift=6.14cm]current page.south)
+    {{\bfseries\fontsize{18}{22}\selectfont พ.ศ. 2569}};
+  \draw[psugray!35,line width=.55pt]
+    ([xshift=-1.78cm,yshift=5.50cm]current page.south) --
+    ([xshift=1.78cm,yshift=5.50cm]current page.south);
+
+  \node[text=white] at ([yshift=0.74cm]current page.south)
+    {{\fontsize{21}{28}\selectfont\bfseries กองกายภาพและสิ่งแวดล้อม วิทยาเขตปัตตานี}};
+\end{tikzpicture}
+\end{titlepage}
